@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Write arcane-registry.json, the Arcane template registry of ScaleTail.
 
-Run it from the repository root, after git add, whenever a stack is added,
-renamed, or removed, its row in README.md changes, or it gains or loses a file
-other than compose.yaml, .env, and README.md. Name, description, and category
-come from the service rows in README.md. Templates point to the files on main,
-so changes to compose.yaml and .env reach Arcane without a new registry.
-Arcane copies only compose.yaml and .env into a project, so stacks that need
-other files are left out, and so are the Arcane stacks themselves.
+Run it from the repository root, after git add, whenever you change a stack
+or README.md, and commit the file when it changed. Name, description, and
+category come from the service rows in README.md, and the icon from the
+x-arcane block in compose.yaml. Templates point to the files on main, so other
+changes to compose.yaml and .env reach Arcane without a new registry. Arcane
+copies only compose.yaml and .env into a project, so stacks that need other
+files are left out, and so are the Arcane stacks themselves.
 """
 import hashlib
 import json
@@ -33,6 +33,8 @@ TAGS = {
 }
 ROW = re.compile(r"^\| \*\*(.+?)\*\* *\| *(.+?) *\| .*\]\(/?services/([^)/]+)/?\)")
 SLUG = re.compile(r"^[a-z0-9-]+$")
+# The icon line of the x-arcane block at the top of compose.yaml.
+ICON = re.compile(r"^x-arcane:\n(?:  .*\n)*?  icon: *(\S+)", re.M)
 
 
 def fail(message):
@@ -75,9 +77,12 @@ for name in sorted(files):
     if category not in TAGS:
         fail(f'README.md category "{category}" has no tag. Add it to TAGS in .github/scripts/build-arcane-registry.py')
     tags = ["tailscale", TAGS[category]]
+    icon = match[1] if (match := ICON.search(compose)) else ""
+    if icon and (not icon.startswith("https://") or "/my-service." in icon):
+        fail(f"services/{name}/compose.yaml: set the icon in the x-arcane block to the https link of an icon")
     # Required by the registry schema, unused by Arcane. It covers the entry only,
-    # so that edits to compose.yaml and .env leave this file unchanged.
-    digest = hashlib.sha256("\n".join([name, title, description, *tags]).encode()).hexdigest()
+    # so that other edits to compose.yaml and .env leave this file unchanged.
+    digest = hashlib.sha256("\n".join([name, title, description, icon, *tags]).encode()).hexdigest()
     templates.append({
         "id": name,
         "name": title,
@@ -87,6 +92,7 @@ for name in sorted(files):
         "compose_url": f"{RAW}/{name}/compose.yaml",
         "env_url": f"{RAW}/{name}/.env",
         "documentation_url": f"{REPO}/tree/main/services/{name}",
+        **({"icon_url": icon} if icon else {}),
         "content_hash": digest,
         "tags": tags,
     })

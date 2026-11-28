@@ -1,3 +1,8 @@
+# Icon of the stack in Arcane, from https://selfh.st/icons. Docker Compose ignores x- blocks.
+# Replace my-service with the name of the icon on selfh.st, or remove this block when selfh.st has none.
+x-arcane:
+  icon: https://cdn.jsdelivr.net/gh/selfhst/icons/png/my-service.png
+
 configs:
   ts-serve:
     content: |

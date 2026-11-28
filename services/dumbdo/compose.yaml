@@ -1,3 +1,7 @@
+# Icon of the stack in Arcane, from https://selfh.st/icons. Docker Compose ignores x- blocks.
+x-arcane:
+  icon: https://cdn.jsdelivr.net/gh/selfhst/icons/png/dumbdo.png
+
 configs:
   ts-serve:
     content: |

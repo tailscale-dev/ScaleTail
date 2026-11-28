@@ -15,7 +15,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/actual-budget/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/actual-budget/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/actual-budget",
-      "content_hash": "eba52470e61f41db3850b38c2bf3f33bdfcf54a0b9c5758e0089581a85ab0703",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/actual-budget.png",
+      "content_hash": "4d4fb29ea0da03eb2d2280fe9d35eb8ba9728afefd4c1814fedd28522dc9464f",
       "tags": [
         "tailscale",
         "productivity"
@@ -30,7 +31,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/adguardhome/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/adguardhome/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/adguardhome",
-      "content_hash": "4242b065761bc65a1314fd059cd675c9df2d39e8a40e9f869c9ee0ecc8b6aeca",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/adguard-home.png",
+      "content_hash": "19e0fcc2db4d5448b883c284695ade8504d5235c4960843989f088c5631b94c4",
       "tags": [
         "tailscale",
         "networking"
@@ -45,7 +47,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/adguardhome-sync/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/adguardhome-sync/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/adguardhome-sync",
-      "content_hash": "09a2ae0259de9b13018c4b94c4fbee7d9976ae755b85deb1d9439cc94c713fe7",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/adguardhome-sync.png",
+      "content_hash": "3f3e245972b06f03f3c731a08ee73f39a2c7f218bddfec845babca6bff147d55",
       "tags": [
         "tailscale",
         "networking"
@@ -60,7 +63,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/affine/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/affine/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/affine",
-      "content_hash": "6557b6e03ae0f48614233b9c661b16cddfedd7655985f483ccebe286d8417194",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/affine.png",
+      "content_hash": "9583b4dc87a30e7cb0fbfcc0842b1e6ea1e69e00c5579eb0dab56c956c2c1917",
       "tags": [
         "tailscale",
         "productivity"
@@ -75,7 +79,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/anchor/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/anchor/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/anchor",
-      "content_hash": "7275c2d58e47ff4d432d3a7509109085e127549238a8755c403179798073da52",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/anchor-notes.png",
+      "content_hash": "ac5e9963d335691de86e284ddd99fe737a80022b15b69ada2f66481937c4b9ed",
       "tags": [
         "tailscale",
         "productivity"
@@ -90,7 +95,7 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/artisttrackarr/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/artisttrackarr/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/artisttrackarr",
-      "content_hash": "7653c4382a57ee100cd2d621b5d211391d9519c47942637f5316f2725532f9f2",
+      "content_hash": "4d59e8310975bc979e2bf10eb9235d90eaa7cda099b7761e54b9c879b287df44",
       "tags": [
         "tailscale",
         "media"
@@ -105,7 +110,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/audiobookshelf/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/audiobookshelf/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/audiobookshelf",
-      "content_hash": "ca053deee1e98f2fe3cb4cf2657168f069a4f49efad2fd6955228fc242136a23",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/audiobookshelf.png",
+      "content_hash": "acf5e5420ffb38fab88f147b6fa12ff50dc8d308f18260ba1f1e78e702c32298",
       "tags": [
         "tailscale",
         "media"
@@ -120,7 +126,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/audiomuse-ai/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/audiomuse-ai/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/audiomuse-ai",
-      "content_hash": "f87e2622fc64954a440b30d97d0630dc123f325a0b92143e9dfc0d248a4f9133",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/audiomuse-ai.png",
+      "content_hash": "0cb3ec58cc365d20a1c5adf9d1a7e7167fb05de4ca1f5ade7451eecdeffe1c0e",
       "tags": [
         "tailscale",
         "media"
@@ -135,7 +142,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/bazarr/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/bazarr/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/bazarr",
-      "content_hash": "e8cd036f82164bfad278726057aadab8994763443c965e1e9ff0bf8b1c19a529",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/bazarr.png",
+      "content_hash": "5c289f2ca18528222ec675d58e999e6c9b8d6deec6d0e723cab02b6a273b308e",
       "tags": [
         "tailscale",
         "media"
@@ -150,7 +158,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/bentopdf/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/bentopdf/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/bentopdf",
-      "content_hash": "c297152f40a092c5b9ec6eab9705ed1776018f25e204726b9f3e19e9f6c02820",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/bentopdf.png",
+      "content_hash": "5be9ec529a009143519630eae4fbdcb62dda3e8472a56d7a4ad414171c235da1",
       "tags": [
         "tailscale",
         "productivity"
@@ -165,7 +174,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/beszel-agent/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/beszel-agent/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/beszel-agent",
-      "content_hash": "3aa4e30e0c4bde5db39e3e8bf954fe327f0455a578b96ed8c5cc02809a143c35",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/beszel.png",
+      "content_hash": "29465d65940dad99302401a3033ed514c156de9641240bfd5a7fa8dcc80b754b",
       "tags": [
         "tailscale",
         "monitoring"
@@ -180,7 +190,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/beszel-hub/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/beszel-hub/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/beszel-hub",
-      "content_hash": "ec143291ff21ba32f8e03f63cf2d4efc16d1e86bbf69d6ab84090f3218202546",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/beszel.png",
+      "content_hash": "26d12c0362cea8ada9518cf113a7fbb0219e242ddf457a04c9472017bfcab1f6",
       "tags": [
         "tailscale",
         "monitoring"
@@ -195,7 +206,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/booklore/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/booklore/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/booklore",
-      "content_hash": "b0742be4a956463c3c93dee99e1fdca837df9a65cdcdd1d3ce64e59d42723b93",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/booklore.png",
+      "content_hash": "fae0500769f921ecc597af18fac4f230ce7ce510e707c5e86ed749bd2723ede2",
       "tags": [
         "tailscale",
         "media"
@@ -210,7 +222,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/changedetection/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/changedetection/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/changedetection",
-      "content_hash": "ec8f1ec7ca55dd790a89ed32fc3c6ab4fda0a0ad466456250ded5511a1872910",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/changedetection.png",
+      "content_hash": "6b571f0c1607bc68d5b13a8466fabaf7188f98b94b53bde0244c2c5521ccc41a",
       "tags": [
         "tailscale",
         "monitoring"
@@ -225,7 +238,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/cleanslate/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/cleanslate/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/cleanslate",
-      "content_hash": "5038965deeb9606c3f98750b043ae4426e1bfcaff6728bcdcfd1d36323783509",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/clean-slate.png",
+      "content_hash": "ce4593b3adac85c1e15b5bb0f2cdcd1e73f822b170c1252d0d633f428a219a41",
       "tags": [
         "tailscale",
         "household"
@@ -240,7 +254,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/clipcascade/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/clipcascade/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/clipcascade",
-      "content_hash": "692fb02153f22119b475dafda3459fe6c154615c32ddf74c12e622d2d70ac41f",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/clipcascade.png",
+      "content_hash": "b4b9a512c76982ebcf0ca3834d6f3400fa829559069f1225c05aaf7f9b547f54",
       "tags": [
         "tailscale",
         "productivity"
@@ -255,7 +270,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/coder/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/coder/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/coder",
-      "content_hash": "854aecef12f241d09d520d3d3d84ede267e85499d49ea1d41c69d2c8652cee33",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/coder.png",
+      "content_hash": "42b1b88f8e8936711c153a98ff2051285754a8c7e7b4218a95dd197ea85ba17f",
       "tags": [
         "tailscale",
         "development"
@@ -270,7 +286,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/configarr/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/configarr/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/configarr",
-      "content_hash": "e1f41857a7ae64f1cbe36eeeebbe8fb01d6719b0db84e6ef858323bd919d3132",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/configarr.png",
+      "content_hash": "a2ed29b43c52020863cf905bb9d95709dd84bc168920e1ecf5b03e8571b54953",
       "tags": [
         "tailscale",
         "media"
@@ -285,7 +302,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/convertx/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/convertx/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/convertx",
-      "content_hash": "aba320d0cc99c269892d6ef38528209566cd0b1e2afce7026d4b210a76e6f81e",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/convertx.png",
+      "content_hash": "abe8cb4574d51d38bf0fe8522c0676e24bd71cfbe6b449dd92c4a96c70941881",
       "tags": [
         "tailscale",
         "tools"
@@ -300,7 +318,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/copyparty/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/copyparty/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/copyparty",
-      "content_hash": "15a083e1c1f556085f9939f6f78fc8a284b7ddb0e663f34e14043fd258696e8a",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/copyparty.png",
+      "content_hash": "0cdf50bf6ea3707924b9619aec01d95618c709f80fd880e0e6f25dab13dad31a",
       "tags": [
         "tailscale",
         "productivity"
@@ -315,7 +334,7 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/cozy/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/cozy/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/cozy",
-      "content_hash": "ebfffb5307184b9596f3439ad359c5b126c826a541238092ba577a76e8bb414e",
+      "content_hash": "013e66f966680a72516fb94077bd11e8166548143e6064f4b47f72ac1ad9a6c3",
       "tags": [
         "tailscale",
         "productivity"
@@ -330,7 +349,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/cyberchef/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/cyberchef/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/cyberchef",
-      "content_hash": "53d2cb0e06397a5a99b65401d893d0ee2ae505a5ed33431d4cd9bdda6ed20232",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/cyberchef.png",
+      "content_hash": "4627018f0c979ae81318c0191c127b3c16952a530cf94753ed2ecb4d0d6c1a21",
       "tags": [
         "tailscale",
         "development"
@@ -345,7 +365,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/ddns-updater/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/ddns-updater/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/ddns-updater",
-      "content_hash": "0b031b86e2b1900c8db5ede836056773c0a1f49c92c17a8f419afdeed7b88d5d",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/ddns-updater.png",
+      "content_hash": "ddbc8eb36b644d7e2ec4d2b1f897ba5ae4ec2c0f1b62cb4efbbddc91b27a494b",
       "tags": [
         "tailscale",
         "networking"
@@ -360,7 +381,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dockge/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dockge/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/dockge",
-      "content_hash": "9f5f2a0b6793e8992c8323d878f53bd33679d83689b399f6f5ff734e72a3a843",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/dockge.png",
+      "content_hash": "fdf36bc76e032ea56725ae6b298798dba3f98c738114d157021eadda55f9b818",
       "tags": [
         "tailscale",
         "development"
@@ -375,7 +397,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dockhand/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dockhand/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/dockhand",
-      "content_hash": "9876b83ba0c4de3c62fdbc6cedb04ed1731743977ae7568e574efbcbf891b8c5",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/dockhand.png",
+      "content_hash": "c6c66f95707bb6861582dde3ae6e99a9e65d433b02a5fd419c58cb8c4b27a3b1",
       "tags": [
         "tailscale",
         "development"
@@ -390,7 +413,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/docmost/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/docmost/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/docmost",
-      "content_hash": "fde5b6fd0ffb30a4ec46972c55b8ebfe9285a14184468bf969d7f96dfde871eb",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/docmost.png",
+      "content_hash": "d1b5c5d61ca60bfe491d5dee191347df0ddae117e120500ee5031643d0a309b8",
       "tags": [
         "tailscale",
         "productivity"
@@ -405,7 +429,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/donetick/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/donetick/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/donetick",
-      "content_hash": "750b6846d151265bdbbdcd4f9ca6dae091b36006652a49c973f40b13c204058f",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/donetick.png",
+      "content_hash": "9348a26fc1960d95416756e05fd40cda265cb74fabde25a733be87f9964d86c0",
       "tags": [
         "tailscale",
         "productivity"
@@ -420,7 +445,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dumbdo/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dumbdo/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/dumbdo",
-      "content_hash": "8a6cb9ef525b7e8a1ed0862ac7011c8c33e1b29ad470700a2a7c51c755052c29",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/dumbdo.png",
+      "content_hash": "25b62c1dc55ab8335753b329ab88dce8d79e02537e62b8c20dcab8878ef027a2",
       "tags": [
         "tailscale",
         "productivity"
@@ -435,7 +461,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/eigenfocus/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/eigenfocus/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/eigenfocus",
-      "content_hash": "bf0e60d20062faf3f3ae4009db2a879344e46c7dec59f3dead85f5db49cee3bf",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/eigenfocus.png",
+      "content_hash": "958e6da953b72436b182fd56bbd5fd4c086cd677329002bd060f51c7718ea649",
       "tags": [
         "tailscale",
         "productivity"
@@ -450,7 +477,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/espocrm/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/espocrm/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/espocrm",
-      "content_hash": "e669d0854a95beeb4501301d3a94e7b7154e5cf3af53191998f453116e4cbaf9",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/espocrm.png",
+      "content_hash": "73fed1ccb735fda4421bc29fa4aafc37a6de8cecb05ff479998cd1f8cb2d8fb0",
       "tags": [
         "tailscale",
         "productivity"
@@ -465,7 +493,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/excalidraw/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/excalidraw/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/excalidraw",
-      "content_hash": "6ae798fd20d30e22aa2b1019847a739a4886a7bba38e69e5804583b7dd34aca6",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/excalidraw.png",
+      "content_hash": "b58c5da6fbadcfbf34cdfbc1709d0becee02e27d493aebcc33a39fe929fb029c",
       "tags": [
         "tailscale",
         "productivity"
@@ -480,7 +509,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/filebrowser/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/filebrowser/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/filebrowser",
-      "content_hash": "1e479f4292033dfba1d451280cb3f472068ab816f07d4a3c09fceac64c281414",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/file-browser.png",
+      "content_hash": "c7a4043516a0be80d0ca8e3eeaa856dd9baaa9c510c19312895bb6e3973019c0",
       "tags": [
         "tailscale",
         "productivity"
@@ -495,7 +525,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/flaresolverr/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/flaresolverr/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/flaresolverr",
-      "content_hash": "bb4e851e6b90211fb2d66a80dee82d4a22c9d84012ce30318f38aec49fe03160",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/flaresolverr.png",
+      "content_hash": "85131357c557693f8e3662780c21f8520a0a268446629a5df5be997e73f61fb2",
       "tags": [
         "tailscale",
         "networking"
@@ -510,7 +541,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/flatnotes/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/flatnotes/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/flatnotes",
-      "content_hash": "be9c77e32bf37d217691c92ddf7160b5fe22a3fcbf65d2a87844b45e707c0e59",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/flatnotes.png",
+      "content_hash": "3835d345746d9c3a78dfb68db22afbaa4fb6e653b0061a77a649769252256731",
       "tags": [
         "tailscale",
         "productivity"
@@ -525,7 +557,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/forgejo/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/forgejo/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/forgejo",
-      "content_hash": "b6404941e34dd191c04d6831c719b86c1e0d61c4ae480280f8fe626de9adc952",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/forgejo.png",
+      "content_hash": "04c61fc61542be511dafaabfb4ccd1960f6098557e9faefff0039161ba7c3a21",
       "tags": [
         "tailscale",
         "development"
@@ -540,7 +573,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/formbricks/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/formbricks/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/formbricks",
-      "content_hash": "68335671d860f33f2c3af34b9b867e884aa27b4bedabb6e9cdf28b3549f45241",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/formbricks.png",
+      "content_hash": "3cf66fd89ed2ff4a1ac5b7488cf634787f938ef039c43788a9f954ba46ac567c",
       "tags": [
         "tailscale",
         "productivity"
@@ -555,7 +589,7 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/fossflow/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/fossflow/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/fossflow",
-      "content_hash": "a6a846b2ed2f4d2962a7717f4088e354481274daef8973c9ed3bf54a8f63ad6a",
+      "content_hash": "c8174fee5731f323582d158da30a26c47aaa0383ce18cb333b2b3cddee3e5fec",
       "tags": [
         "tailscale",
         "development"
@@ -570,7 +604,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/freshrss/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/freshrss/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/freshrss",
-      "content_hash": "d311555f1ac10c38441a27550390aaf396369b54b216ae65b0074695435f0a8c",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/freshrss.png",
+      "content_hash": "b3a0d34a3ea6e683b71aba83fe992293b939eeb422c924757856b57f0af74b8f",
       "tags": [
         "tailscale",
         "media"
@@ -585,7 +620,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/frigate/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/frigate/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/frigate",
-      "content_hash": "a9304d5d1c798f238f7fda5a2183559ba5000dbafd11ad27d251e33b66680bcb",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/frigate.png",
+      "content_hash": "f52b67542a10927a922a8b4eb41bc9258578170644a8413e85326f600e61eec4",
       "tags": [
         "tailscale",
         "home-automation"
@@ -600,7 +636,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/fusion/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/fusion/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/fusion",
-      "content_hash": "6b8eb44b64b86d5c7cbc659ce05cddec08c01e61d40e1b776e01359afb22c20a",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/fusion-rss.png",
+      "content_hash": "99ad37d0354a4126af76a60bd1a1e3ad4d77e0f24c868a014a74fc814043a5bc",
       "tags": [
         "tailscale",
         "media"
@@ -615,7 +652,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/ghost/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/ghost/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/ghost",
-      "content_hash": "24c70ae44bdccee267358e54fd9a05cab0cb893693decd1dded0a558c49d2714",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/ghost.png",
+      "content_hash": "e5d4561a60cfee3482e01b7da69f00a49b81565990184b2f0f7c60a9b94341df",
       "tags": [
         "tailscale",
         "productivity"
@@ -630,7 +668,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/gitea/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/gitea/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/gitea",
-      "content_hash": "e2a415df38a6c0639c674a2d8903710bbac4e497d04456b65d5e441b9c1bd6ca",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/gitea.png",
+      "content_hash": "a82ec9ad8ccaaf1adaf6be892a0751c2329c8de69482871bacee6ddd5859cc21",
       "tags": [
         "tailscale",
         "development"
@@ -645,7 +684,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/gitsave/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/gitsave/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/gitsave",
-      "content_hash": "a85393c143d90c70dd6d0e8e8a25a6acf4786f20245fca25f23d7728771a64a2",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/gitsave.png",
+      "content_hash": "9f86c0ba711745f4fbf2635670bd8cf947949e12186354296c019b3b910aeb7a",
       "tags": [
         "tailscale",
         "development"
@@ -660,7 +700,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/glance/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/glance/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/glance",
-      "content_hash": "36aac02e499fcb2e8b68adb05dc3c367080790c94da0b79dd831e6a72a21bd55",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/glance.png",
+      "content_hash": "838f003717817691f05adfd772488def212dd1c1591f8b581345ea0d43345b19",
       "tags": [
         "tailscale",
         "dashboard"
@@ -675,7 +716,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/gokapi/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/gokapi/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/gokapi",
-      "content_hash": "da97db620a64b2e3b2ee678e473ed5d3caf4a99719108a8f315e598847be1f7b",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/gokapi.png",
+      "content_hash": "91ae9b66790033fa3c30f8363b3a9d739b0355146292cb5166f23f5dcc877753",
       "tags": [
         "tailscale",
         "productivity"
@@ -690,7 +732,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/gotify/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/gotify/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/gotify",
-      "content_hash": "3b3f8a82b1ab164488db9d0e92e4d6c92247bc5871e7f26b042e1cb1fd33f9d6",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/gotify.png",
+      "content_hash": "8226515c57a648ea92befcbc22b881a464bb067ead5bdcc9aea62cc7ec04a9da",
       "tags": [
         "tailscale",
         "tools"
@@ -705,7 +748,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/grafana/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/grafana/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/grafana",
-      "content_hash": "7fc31ec2aa3b9ff2ea63c570d7e83c09e0eba77f7b096b33810920b4cfc6c3fd",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/grafana.png",
+      "content_hash": "ec5356070ed14ebd714807f856e8790e1543f3900b56e862e7cec8ddb72ba924",
       "tags": [
         "tailscale",
         "monitoring"
@@ -720,7 +764,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/grampsweb/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/grampsweb/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/grampsweb",
-      "content_hash": "fd1a7d5fa02a4a26da88670dea85ddf7fff51307963ad2d05e81422f25580d60",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/gramps.png",
+      "content_hash": "bee41e77f39a53760906d9e6a323367f8a9a120bd0dc476d9c83bbfc7163ccf4",
       "tags": [
         "tailscale",
         "productivity"
@@ -735,7 +780,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/haptic/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/haptic/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/haptic",
-      "content_hash": "2e5dc9b472271a771385e0af1fd2544869eb53528e0da546f253bc0d02935720",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/haptic.png",
+      "content_hash": "0c4d96cd52220fa1e15dc9e994c03c5edd453a30137edac1030bcc14e9e1a7dc",
       "tags": [
         "tailscale",
         "productivity"
@@ -750,7 +796,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/hemmelig/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/hemmelig/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/hemmelig",
-      "content_hash": "2eee66a8a8f3b80a208c4599bda72d715b2e76da5a3faae6448daa2358ad1665",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/hemmelig.png",
+      "content_hash": "7467011d92b460917df5a4c80f046695864d46cedf64f0fb8aaeb31e2ab9d208",
       "tags": [
         "tailscale",
         "tools"
@@ -765,7 +812,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homarr/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homarr/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/homarr",
-      "content_hash": "8f0b6bee5d2ba2a0f972c56e184e7d0d2f0220e6d560415180d13190c9e17334",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/homarr.png",
+      "content_hash": "e570c7152265d1207ceb3dafd74ba7c10756f8d81e3114c63040e4291cb12b07",
       "tags": [
         "tailscale",
         "dashboard"
@@ -780,7 +828,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/home-assistant/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/home-assistant/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/home-assistant",
-      "content_hash": "2a2949ccb429761f94b08c9cecb234f55c63b6e037d1edb6fa454de1e7c5323f",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/home-assistant.png",
+      "content_hash": "2abcdcbd70e3debeeb22bf23558d650c94d315176136f416891a5b82389f50bc",
       "tags": [
         "tailscale",
         "home-automation"
@@ -795,7 +844,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homebox/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homebox/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/homebox",
-      "content_hash": "128251bf02a24911921621eb6108250bd9e3e3aa76e8677479a418c9c8b9aae7",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/homebox.png",
+      "content_hash": "0bcb37dd3393e7dc6e194f3ca716c20dc100c904826d40d90d4b36e9d514af23",
       "tags": [
         "tailscale",
         "tools"
@@ -810,7 +860,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homepage/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homepage/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/homepage",
-      "content_hash": "b679f092a0865da96ed2f8211ee860b2d20c0d234c1e631aa9c1e160505fe3bd",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/homepage.png",
+      "content_hash": "f52c2588d0bc961a60ecc2a83facc1ef683fd6f66b79fdebf1577800e7698adb",
       "tags": [
         "tailscale",
         "dashboard"
@@ -825,7 +876,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homer/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homer/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/homer",
-      "content_hash": "e5012bacee6980181ab6bee5a34e358cef480d83622cc0f056041fe41435b017",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/homer.png",
+      "content_hash": "c3acbcd0a6d44503de664fa1d12922ffa5cf158161b14ec1d93d091b5e51f6f4",
       "tags": [
         "tailscale",
         "dashboard"
@@ -840,7 +892,7 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/hytale/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/hytale/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/hytale",
-      "content_hash": "f05ddd4af99d1345af19447e52a9f289230c11fdff1cd5f87725622136c5c4b4",
+      "content_hash": "60281eff5588bce1036f9382a5a8f0f76121fca69f95184818537e2df34412d0",
       "tags": [
         "tailscale",
         "media"
@@ -855,7 +907,7 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/imagemaid/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/imagemaid/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/imagemaid",
-      "content_hash": "06e7a5e227779f3aea62cfb6728c89a687fa567059afc2b248b1862b224d597a",
+      "content_hash": "689f2ba5d5706678fd05e385a79a2105519e9c820e9de6afb3bbe1bfd33d5319",
       "tags": [
         "tailscale",
         "media"
@@ -870,7 +922,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/immich/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/immich/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/immich",
-      "content_hash": "5528cf1b2f448d9c617b1b308b93182ffdadba41604991579ce2a7ab38657d2c",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/immich.png",
+      "content_hash": "5a6f61e3922d8bbe86590182afe1e7cdb5acc35bc5252774d25fc4fe04abfef9",
       "tags": [
         "tailscale",
         "media"
@@ -885,7 +938,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/invoiceninja/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/invoiceninja/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/invoiceninja",
-      "content_hash": "a64621ff7e794ad4c935b5fe0db49ad734cd1a2ed6b76858ecfc97e96d02b7be",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/invoice-ninja.png",
+      "content_hash": "78ddca273de7abfd27d4efb11b4862dccfbaa33cf6b07ab144101c6aa993bb84",
       "tags": [
         "tailscale",
         "productivity"
@@ -900,7 +954,7 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/isley/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/isley/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/isley",
-      "content_hash": "6516c3b2410611d04a1ae6ce988477f3da3dbeff7f307c512c7070b9f3743cd2",
+      "content_hash": "1f090ef5e567a28bc874dea874b44e49938d32ca40b09c17c9434435fdacb599",
       "tags": [
         "tailscale",
         "productivity"
@@ -915,7 +969,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/it-tools/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/it-tools/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/it-tools",
-      "content_hash": "3f22108cb7c928811063cddacdc3ea8e310105a7ec300dcef1811f647a09da3a",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/it-tools.png",
+      "content_hash": "07f294dceaceaf1ea28f89a47f5aea6050b83026ab1f197ba1764bdb65a7305d",
       "tags": [
         "tailscale",
         "development"
@@ -930,7 +985,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/jellyfin/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/jellyfin/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/jellyfin",
-      "content_hash": "3af7fa60b209ff905f0d06b442c748cba5526602ada0b7e74844cff2cfe1e5b6",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/jellyfin.png",
+      "content_hash": "2481ba35570eb788f5db10a6bace3241959c1d348317b70d0a0edb0cdbbb67b7",
       "tags": [
         "tailscale",
         "media"
@@ -945,7 +1001,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/joplin/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/joplin/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/joplin",
-      "content_hash": "df7f92808addc2e218b642382864dd88c283a1bf26e1a6a1b5c4be51cf040026",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/joplin.png",
+      "content_hash": "a57230447600e5d433cba41481955198d333d24452800723df89e478590850d4",
       "tags": [
         "tailscale",
         "productivity"
@@ -960,7 +1017,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kaneo/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kaneo/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/kaneo",
-      "content_hash": "070f0e6716a3ce2d031730edb83acb204ecaac4244fc5631e9a56dc131cc750e",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/kaneo.png",
+      "content_hash": "477c14b178724a6b6a3d6c4a1db995b015bb942521fd8be3f2470b49199ef14b",
       "tags": [
         "tailscale",
         "productivity"
@@ -975,7 +1033,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/karakeep/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/karakeep/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/karakeep",
-      "content_hash": "13086d997a68669196e06b92e8cac5281e12e096a8fe205327d17a48185c7b79",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/karakeep.png",
+      "content_hash": "66b75347028641919ac11fde31affa15dc8798e2a7661eedfbf9739d981561cc",
       "tags": [
         "tailscale",
         "productivity"
@@ -990,7 +1049,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kasm/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kasm/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/kasm",
-      "content_hash": "1cb162c9ce98ed48233d58f549a2c2f880f5711e3956e9bf38c6daad741a4fe6",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/kasm-workspaces.png",
+      "content_hash": "2bdbb3d6e2d7af7115b5909aa847ae9b7259e0a7d539a31079c3a1164f4fdb0e",
       "tags": [
         "tailscale",
         "tools"
@@ -1005,7 +1065,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kavita/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kavita/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/kavita",
-      "content_hash": "fcaa81c72d30a77adbb65f5398d62fd34a70b98037cdc7f2cfe23ebcddae99b2",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/kavita.png",
+      "content_hash": "c63ac4c6c303a70d307dc7d48a38d670aa1df55c8a3e86f8ade2657047b6f62a",
       "tags": [
         "tailscale",
         "media"
@@ -1020,7 +1081,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kitchenowl/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kitchenowl/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/kitchenowl",
-      "content_hash": "b8db507724868752f216f4783a0fc4bdaf7f0c78c176382d74265e50862b55f3",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/kitchenowl.png",
+      "content_hash": "364d3b942a05e3876e37a5a6bd0f483eab0ff1e4d69eaf9beef3e8dfc6f09c80",
       "tags": [
         "tailscale",
         "household"
@@ -1035,7 +1097,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/languagetool/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/languagetool/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/languagetool",
-      "content_hash": "297acb41e8006526c4af52516df03724354bd1644c81db888b4e966848aa9244",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/languagetool.png",
+      "content_hash": "c9d75fa4042a46138d23a6efb6bd2a4d9375c90bbc41c0dfb6758f5443dff204",
       "tags": [
         "tailscale",
         "productivity"
@@ -1050,7 +1113,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/libretranslate/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/libretranslate/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/libretranslate",
-      "content_hash": "f202aaa7c354e1518bfa8820927b1d47ab8ca780f47bf937a1d1da2bc05cf34e",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/libretranslate.png",
+      "content_hash": "60227157ce14e900a71632db0ac9b054423256549cba7d67d96ae7b8f784e718",
       "tags": [
         "tailscale",
         "tools"
@@ -1065,7 +1129,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/logchef/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/logchef/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/logchef",
-      "content_hash": "51bccc2df24523f09077b4bb0a5cd1aaec8ff8d0a0b47ad55065830d90d1c20b",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/logchef.png",
+      "content_hash": "76a9720b7b90b3841a8176b84acde51699f7bc39859aa993ad6062cea5517209",
       "tags": [
         "tailscale",
         "monitoring"
@@ -1080,7 +1145,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/lube-logger/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/lube-logger/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/lube-logger",
-      "content_hash": "32d41d99e228ab629702c90446e647c501ff53f7ee9e701e4c0ab5762d2188d4",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/lubelogger.png",
+      "content_hash": "811fbe19f8c61033f1a880fdbb08bdb8914f6a787f84c0a5e84ced64081efe73",
       "tags": [
         "tailscale",
         "tools"
@@ -1095,7 +1161,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/mail-archiver/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/mail-archiver/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/mail-archiver",
-      "content_hash": "957b3bb9d90b0585ba5ec86d56a3800aaa736806e710ff1758131f6885ba9c74",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/mail-archiver.png",
+      "content_hash": "4f2a27e00d1e07bc9df4d5b3182815a91552a255cbfb9c977b3162afba031a51",
       "tags": [
         "tailscale",
         "productivity"
@@ -1110,7 +1177,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/mailpit/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/mailpit/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/mailpit",
-      "content_hash": "e0b32c6e1c10d4db597754a9bea5a48702d2874692752c836a759683a139324c",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/mailpit.png",
+      "content_hash": "9c4aa71006cd86d363a6ffdb0d05912a258c0265776d9b4b9e715d2c4602b490",
       "tags": [
         "tailscale",
         "development"
@@ -1125,7 +1193,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/mattermost/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/mattermost/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/mattermost",
-      "content_hash": "e137ff729ab00db4ad2398d518802d26a9a39af25d3cc7e515d6ff21409a68a4",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/mattermost.png",
+      "content_hash": "ac238f93530d6e091d3e389b6bb21577dd54681d6a1117c5cfd9c764e2dcf82b",
       "tags": [
         "tailscale",
         "productivity"
@@ -1140,7 +1209,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/mealie/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/mealie/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/mealie",
-      "content_hash": "8be011debecfd8a94673c3d7c37576475b0dc0b6d9f648b420af47e6b9b694d8",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/mealie.png",
+      "content_hash": "268f8e7461653e0cd7116fc19902b14e54a5d187c379c330875461e3bdc50853",
       "tags": [
         "tailscale",
         "household"
@@ -1155,7 +1225,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/memos/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/memos/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/memos",
-      "content_hash": "2d37ef436bbabfe155390edf9079578398ce2c87225c062b3528839ddc12cce0",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/memos.png",
+      "content_hash": "799b918cf1334890e6c6d06ae8cd5af8f2a661a37789818b2d79ca9b7c4ca306",
       "tags": [
         "tailscale",
         "productivity"
@@ -1170,7 +1241,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/metube/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/metube/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/metube",
-      "content_hash": "71470d43a111bf23b4e130419af188578f53ced4d3d861f015720797f0143d80",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/metube.png",
+      "content_hash": "9d4bdd199a96bcff343ba1d9c44fba5605012506a44de9416a905a622e430a81",
       "tags": [
         "tailscale",
         "media"
@@ -1185,7 +1257,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/minecraft/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/minecraft/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/minecraft",
-      "content_hash": "d93a0b8a960e19bc2da41802adfc05497b9484d65fbacd8c42a9d471729d4764",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/minecraft.png",
+      "content_hash": "4a035eb441dbe3d0124cbff99f9a6201d795e98654e18381f88cccd5c221a1d9",
       "tags": [
         "tailscale",
         "media"
@@ -1200,7 +1273,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/miniflux/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/miniflux/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/miniflux",
-      "content_hash": "a6d50f0abd62fa56543a964ca7f1508bf63053dee0b3bbaacef2819b1faf7930",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/miniflux.png",
+      "content_hash": "7191a547f8d179524ffe1ea5df0d587e5d2d063ecbde146bbf457ce3f20225b3",
       "tags": [
         "tailscale",
         "media"
@@ -1215,7 +1289,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/miniqr/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/miniqr/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/miniqr",
-      "content_hash": "221fa4e57dbb4b5d05b046e16723f1d120b43ae367590cad322dab0909a91d0a",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/mini-qr.png",
+      "content_hash": "6567f11c60317e54abc30f92ed341a2097a82ed98df926d513d6937beba2c39f",
       "tags": [
         "tailscale",
         "tools"
@@ -1230,7 +1305,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/nanote/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/nanote/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/nanote",
-      "content_hash": "07d57167c01548019f60eee7f65ec41614b4231df692406cde7d74b01e6071d0",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/nanote.png",
+      "content_hash": "0d2e8b0692d737cc808829f95d131b3f880bf589b3f30381ab9bc43de70c5138",
       "tags": [
         "tailscale",
         "productivity"
@@ -1245,7 +1321,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/navidrome/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/navidrome/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/navidrome",
-      "content_hash": "da3f7a3ada0cdb5688d56c617dee9e8f54fcbfa18bcdf088fc53caa569a99c1f",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/navidrome.png",
+      "content_hash": "7caf725e8ef42162033635d002726a918f21c527e7f15b5ab021036bea2f7fbc",
       "tags": [
         "tailscale",
         "media"
@@ -1260,7 +1337,7 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/nessus/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/nessus/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/nessus",
-      "content_hash": "2af77e18779f8974406c02a69b3d93f090802923337b073872ae5f370e6ef8a5",
+      "content_hash": "3a28d8b345b4c7117cbae0b671f312efcb772a03f4223a8272eb1474bef7f52e",
       "tags": [
         "tailscale",
         "networking"
@@ -1275,7 +1352,7 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/newwallpaperwhodis/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/newwallpaperwhodis/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/newwallpaperwhodis",
-      "content_hash": "93bd79422f8ef87a39b90c3a0d5b83e4a5683bc28af067042787973b7d8c8f1a",
+      "content_hash": "0cf4e2f7ff53737a1558b00197d7639ab133a46b22223fd60c0742ced3c7ef30",
       "tags": [
         "tailscale",
         "dashboard"
@@ -1290,7 +1367,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/next-explorer/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/next-explorer/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/next-explorer",
-      "content_hash": "134b237b1b260f9012ea041c59ab3d7c97fd79b31bfca170cbf59298c1bba20b",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/nextexplorer.png",
+      "content_hash": "860e8eb1ebe2fc19f442853b0e4185f8293096f9e65ca20bba77c3e1b8fa6928",
       "tags": [
         "tailscale",
         "productivity"
@@ -1305,7 +1383,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/nodered/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/nodered/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/nodered",
-      "content_hash": "cec2fbece796d2aa9830aa7a0427659cd9901cb6131fe2b433263a03f87033b1",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/node-red.png",
+      "content_hash": "ab7149344f70d1c344ed36e534cd1c98dbad2730c7b72674d77f735b6f6a8de7",
       "tags": [
         "tailscale",
         "development"
@@ -1320,7 +1399,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/ntfy/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/ntfy/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/ntfy",
-      "content_hash": "92ae834c96542a1ff451ae574eeb379500ae12f332194cd94e8323a0e531daca",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/ntfy.png",
+      "content_hash": "83d92b7f5b28f6933a6b35b62769f2873e12a267347cfaca1b5358897ae26238",
       "tags": [
         "tailscale",
         "tools"
@@ -1335,7 +1415,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/ollama/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/ollama/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/ollama",
-      "content_hash": "53e2150d2d34ab3d29c4b30558d8b839dd825f341151e469ffca9cd071efa4d0",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/ollama.png",
+      "content_hash": "d0d6f272ce670efe52a931ea18b26c7899bc2618362e7d3fff95ece8cf8c2277",
       "tags": [
         "tailscale",
         "development"
@@ -1350,7 +1431,7 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/open-notebook/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/open-notebook/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/open-notebook",
-      "content_hash": "7e245d1f72f41f460364618df6e8f7ddcab858a70a4d45fe0e774c682e96679b",
+      "content_hash": "b029aadd9060aa8d5d343777d4a7aeee18e3126516ec2ede06ac0d583566a7a5",
       "tags": [
         "tailscale",
         "productivity"
@@ -1365,7 +1446,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/open-webui/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/open-webui/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/open-webui",
-      "content_hash": "94a44491aabf9613dff051903181b08c235da206617f60709a8e73a425cba2fb",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/open-webui.png",
+      "content_hash": "6393bc10457ead1fe018bf70331e4dbf57124d11969e86c0cfa1e901d70500d1",
       "tags": [
         "tailscale",
         "productivity"
@@ -1380,7 +1462,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/openclaw/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/openclaw/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/openclaw",
-      "content_hash": "338245a4de18f31a7223d7aa894fe8071a5d8b7c806a24d879c672a818949bd7",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/openclaw.png",
+      "content_hash": "5c3392863b6b2f5175387045d98f93b8b2be20ceeefc8016801c7d7a6bfef58f",
       "tags": [
         "tailscale",
         "productivity"
@@ -1395,7 +1478,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/opencloud/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/opencloud/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/opencloud",
-      "content_hash": "b0b27153097a3c1a864a75ce06536ec413cd83e86775bd23bc876cf39af4a336",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/opencloud.png",
+      "content_hash": "bfeca1cd53971688930964894a86e40e5ab37bf0af63bd69757baa2625abb22b",
       "tags": [
         "tailscale",
         "productivity"
@@ -1410,7 +1494,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/opengym/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/opengym/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/opengym",
-      "content_hash": "d5263df2e636c96e4c5f74ef3e81210d5cda911381ed9f76f01010857bee2ec1",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/opengym.png",
+      "content_hash": "e13b46aa9a38d49a9de2af9ff5f98c6f7d199b86419f3fa967b5429c446d69b8",
       "tags": [
         "tailscale",
         "household"
@@ -1425,7 +1510,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/outline/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/outline/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/outline",
-      "content_hash": "768c278682e71b0db115d1b1c474f2ffeb4f8886d52d5a50844c6378fa26766c",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/outline.png",
+      "content_hash": "d807e06a55f4767ce3be2ff8960d42f5f4ad4e213c5b314c9cfd515bb1ee0b2e",
       "tags": [
         "tailscale",
         "productivity"
@@ -1440,7 +1526,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/oxicloud/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/oxicloud/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/oxicloud",
-      "content_hash": "77bedf0e1e72a5aba312a11b8dc9c17977041affbe5c4bbe5b4b969dd164ad40",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/oxicloud.png",
+      "content_hash": "09a2378b49297f30b6f5cc6df90d754a2efc5841299b420f7fa3741199ef8a87",
       "tags": [
         "tailscale",
         "productivity"
@@ -1455,7 +1542,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/paperless/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/paperless/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/paperless",
-      "content_hash": "41af3bc115d0524563bb0a0e05e0e89d1455d6bda80ba6fb88c68b30e0550f01",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/paperless-ngx.png",
+      "content_hash": "8994eff319b788e9921481522727d8ccbdbb4e2c575c611790ae11eda68de370",
       "tags": [
         "tailscale",
         "productivity"
@@ -1470,7 +1558,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/picard/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/picard/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/picard",
-      "content_hash": "b546796358f32f24cf886dbd23d5598b538ed404cd005e85b52d7647fb944d0c",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/musicbrainz-picard.png",
+      "content_hash": "8b6a6fcb62a8353166c400ff1b405fd0ba95d690559089913132c4d9b280ba1b",
       "tags": [
         "tailscale",
         "media"
@@ -1485,7 +1574,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pihole/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pihole/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/pihole",
-      "content_hash": "ef5fb47e75c7edec2c866e9e1947116b5bbf984adabbe4698a973dde817ef507",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/pi-hole.png",
+      "content_hash": "ff2fd2a42acde742a981be9daf931b85372829bd685af5f1da6884b89092d65b",
       "tags": [
         "tailscale",
         "networking"
@@ -1500,7 +1590,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pingvin-share/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pingvin-share/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/pingvin-share",
-      "content_hash": "af68dee0795d8bf73dd826e10161cc8995ff9c74035ab7b4436f0b570f7f6202",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/pingvin-share.png",
+      "content_hash": "7a3708a3c70899ba1fa07e1b6ba23d3305c3c963164d2e7c9d267a5b06c21b15",
       "tags": [
         "tailscale",
         "productivity"
@@ -1515,7 +1606,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/plex/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/plex/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/plex",
-      "content_hash": "4042d7ac474764ee0db5bd9b5a14fee1b0b75d2900144365bea3e0927b12f75b",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/plex.png",
+      "content_hash": "e18beb2f47b706ab4b498941ce1b47ec52862ceee09520942cc3e4be8551d02a",
       "tags": [
         "tailscale",
         "media"
@@ -1530,7 +1622,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pocket-id/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pocket-id/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/pocket-id",
-      "content_hash": "f9cf8cee559fa08ef540ebdad0ce88ba53e6be1a133e572e585ef2b45109e1b6",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/pocket-id.png",
+      "content_hash": "7054ee37566fbdbec3fb67952147720faf46997073b870a74c25d001106d8f42",
       "tags": [
         "tailscale",
         "networking"
@@ -1545,7 +1638,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/portainer/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/portainer/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/portainer",
-      "content_hash": "8252ca9e2343bf341c11a4b0fa7f493d9e7ccbe3d421b941098e77ad72d76cda",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/portainer.png",
+      "content_hash": "5cb8bc235c3424771d84c2381603d217e77656583ad3d75e71de3989c9d97fed",
       "tags": [
         "tailscale",
         "development"
@@ -1560,7 +1654,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/portracker/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/portracker/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/portracker",
-      "content_hash": "bca4c509fe68224b0ab0e4ede059ed7b4c563e6d22bf7c92b9bff1b656a00899",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/portracker.png",
+      "content_hash": "b055758ddd3155b49731680a0c68af9080c63f4a6f9319d2a1617e2c92b0922e",
       "tags": [
         "tailscale",
         "monitoring"
@@ -1575,7 +1670,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/posterizarr/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/posterizarr/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/posterizarr",
-      "content_hash": "8bd433f5560f8131a0d2ac074480bba0a7443ac5fa94e78274ca3fa505e598bb",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/posterizarr.png",
+      "content_hash": "31b644c762b961058ca7535870a84f4a9330b452bc33a72320cb63a4911f2d30",
       "tags": [
         "tailscale",
         "media"
@@ -1590,7 +1686,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/prowlarr/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/prowlarr/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/prowlarr",
-      "content_hash": "296628b09c50beff7387741d5dccebe6e0a123d7f7074e14968f44a44aae8fe2",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/prowlarr.png",
+      "content_hash": "ff0f0ca42ba4873286d440b72c0eb9be0c01249abc8dd6ca21a0a6a4425c53c1",
       "tags": [
         "tailscale",
         "media"
@@ -1605,7 +1702,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/qbittorrent/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/qbittorrent/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/qbittorrent",
-      "content_hash": "ab1e558ad0568b55b627f5aa8cc64e27fcea528dc82fe0a32f9ef47f8d3c491a",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/qbittorrent.png",
+      "content_hash": "4f7cebbd507b24a7e4f14511d052768730e50ffb785ea0c816f5d7bb802d2c0b",
       "tags": [
         "tailscale",
         "media"
@@ -1620,7 +1718,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/qui/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/qui/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/qui",
-      "content_hash": "0d2ab9948618f59ab698bd6f6efc992f7b25bb3e9eaee4b5a9008b4043a6d978",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/qui.png",
+      "content_hash": "5df6dcdd6073df6e3b422d5ac1590fb0ee15aaa070b5a9be37a8d21b2f55f4cd",
       "tags": [
         "tailscale",
         "media"
@@ -1635,7 +1734,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/radarr/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/radarr/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/radarr",
-      "content_hash": "c762564f9d54b80d2475fe539562516f96a8b92889ca829feab1a08737850e19",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/radarr.png",
+      "content_hash": "6a73e36f6eb107d38ea8431422fc2aae9bbf493f6c86e42b14a7af80283ea36e",
       "tags": [
         "tailscale",
         "media"
@@ -1650,7 +1750,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/radicale/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/radicale/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/radicale",
-      "content_hash": "2371d07f2b5e7055d6020183e2e025b128aae308807e402cb59cb0211fc2f9ef",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/radicale.png",
+      "content_hash": "de450fa982d9c30b1c5a50d9825bf24c73295eb3e08c74a93af8960712197235",
       "tags": [
         "tailscale",
         "productivity"
@@ -1665,7 +1766,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/recyclarr/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/recyclarr/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/recyclarr",
-      "content_hash": "91d95f6236f620d84b9e0618810b699ed7374d199bc1822e64bb8fff74810bed",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/recyclarr.png",
+      "content_hash": "19c74ce9c49a8a2f11e810bb84051c55a6fd3c4f28ebca8e02517712b3092223",
       "tags": [
         "tailscale",
         "media"
@@ -1680,7 +1782,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/resilio-sync/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/resilio-sync/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/resilio-sync",
-      "content_hash": "6fe55927289f4f08784f22ebd50e2f119a26c1c7c1caae9a171a2b561a77b12b",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/resilio-sync.png",
+      "content_hash": "f1efeb85a06eee9010872a6c60227108576f8ce6fbbb631743278127798c70bc",
       "tags": [
         "tailscale",
         "productivity"
@@ -1695,7 +1798,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/rustdesk-server/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/rustdesk-server/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/rustdesk-server",
-      "content_hash": "adbf3def104d026871516170efdec9ebaafd3f2db494377d49e9edd8af863a4d",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/rustdesk.png",
+      "content_hash": "d776d44eabd4d5ff8e55e1ee25f583869de77ccbde516de4ad3eeee48b793330",
       "tags": [
         "tailscale",
         "networking"
@@ -1710,7 +1814,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/seafile/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/seafile/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/seafile",
-      "content_hash": "fbe5609c1baa15923e40a09f87a6fef61f0a9a2f301204b5aa00ee43b3a59d74",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/seafile.png",
+      "content_hash": "d003d94c1eb4e0efe1e0b0ac4c896254027953b98e27610c510fd9e799ec2a2f",
       "tags": [
         "tailscale",
         "productivity"
@@ -1725,7 +1830,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/seerr/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/seerr/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/seerr",
-      "content_hash": "6e194d601bee1a0a403aece3136aa8495328d4e559d47888dc51f5c96dbda34a",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/seerr.png",
+      "content_hash": "df628b5efe959c3e3b7564d2c761d381932690a0a63ca775f532df72a93cc136",
       "tags": [
         "tailscale",
         "media"
@@ -1740,7 +1846,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/semaphore/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/semaphore/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/semaphore",
-      "content_hash": "8bd53ee5e6aec0ddbd195ae7ae241e3631dc8da910c162e17f52d5624894a1b8",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/semaphore.png",
+      "content_hash": "89548d62f3722e673ee5a61997dd1f2a62cc49f9aabf5d523cf4c3c3ae7b02fa",
       "tags": [
         "tailscale",
         "development"
@@ -1755,7 +1862,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/slink/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/slink/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/slink",
-      "content_hash": "f1c600d7abc0721506a2ede2388ce86201cea86a3aeea51c6ba0b01a72a4e3c4",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/slink.png",
+      "content_hash": "a3986551f1fe58ccaf516afb126d967cc5c4c918b607d52f1b5822faf5b868ac",
       "tags": [
         "tailscale",
         "media"
@@ -1770,7 +1878,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/sonarr/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/sonarr/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/sonarr",
-      "content_hash": "0343bec98a7fb5504aeda7f7b24e977c46e62ec0f7361958ced8e3dd5b174d6a",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/sonarr.png",
+      "content_hash": "1e8bb1dfbe63f95ee796a51227bb25a8dcf311f2df167a2b39b929febe0cb212",
       "tags": [
         "tailscale",
         "media"
@@ -1785,7 +1894,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/stirlingpdf/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/stirlingpdf/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/stirlingpdf",
-      "content_hash": "34e22cbf214f09421f4501cd90f85f642b3cdfd2773d4d46bfda4d1015c0007b",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/stirling-pdf.png",
+      "content_hash": "4ae36b3ec182e1bb833683c2e389cdb2a68f144a5b7b545aba8fb013d95b9b9a",
       "tags": [
         "tailscale",
         "productivity"
@@ -1800,7 +1910,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/storyteller/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/storyteller/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/storyteller",
-      "content_hash": "8239253ea23e8b85bf1010b9bb29aa51ef48c1918b5c092cfe0b1c8160f6e6e2",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/storyteller.png",
+      "content_hash": "69767d00194c96f4406b65ad08fa944ad5fc7d212f943ecd4b35491bdcc47be8",
       "tags": [
         "tailscale",
         "media"
@@ -1815,7 +1926,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/subtrackr/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/subtrackr/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/subtrackr",
-      "content_hash": "fea322965980cf28173f4f44d53d62e7f56ed706758515a64be9baf8e4f386a2",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/subtrackr.png",
+      "content_hash": "0b16169200e3c2f0c5248a4d8562a96fea853cc3012c6203df8caa3292345c0a",
       "tags": [
         "tailscale",
         "productivity"
@@ -1830,7 +1942,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/sure/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/sure/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/sure",
-      "content_hash": "ec875b51f00941180f624c2498c511ab9a4bd24bad65a4921676119015811d22",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/sure-finance.png",
+      "content_hash": "fbf5ed4a073f9ab360efebab35093265d4eeba6a5caf553a70723a0ff50ec8d4",
       "tags": [
         "tailscale",
         "productivity"
@@ -1845,7 +1958,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/swingmx/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/swingmx/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/swingmx",
-      "content_hash": "c6fb431ab7423898343a06bd2a5c37f587483244c57e7ba62dfc3c2ce6ee87ae",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/swing-music.png",
+      "content_hash": "30925439d71365aa4dc22e150cfd67cb1090ab99ebf7136dd0052ac58178e304",
       "tags": [
         "tailscale",
         "media"
@@ -1860,7 +1974,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/syncthing/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/syncthing/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/syncthing",
-      "content_hash": "4b762c209f04456944d99b9d1ae7f5374e34345d9ea35f22af637a6540579aed",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/syncthing.png",
+      "content_hash": "42b107aab7be26d1163d2726b6171c3d0ed93082073d1b3dfda5b95b6e64f89b",
       "tags": [
         "tailscale",
         "productivity"
@@ -1875,7 +1990,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tailscale-app-connector-node/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tailscale-app-connector-node/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/tailscale-app-connector-node",
-      "content_hash": "b6250dbe408a7f381c7098a6858212723354ff0fcce6725a405f21e38ebe5b00",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/tailscale.png",
+      "content_hash": "4b5c9c8476278d58a91751f273adbfa0ad4a3feceaa58bf9330f3dd859d6bfd1",
       "tags": [
         "tailscale",
         "networking"
@@ -1890,7 +2006,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tailscale-exit-node/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tailscale-exit-node/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/tailscale-exit-node",
-      "content_hash": "c243cf3c126ed96bb11787e7591d5d5ea9ad508e29afea357f464ec4037f55f4",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/tailscale.png",
+      "content_hash": "0cdb59f60ebc52885b760d982e3799f8fa46272a7f7082887f2b96a13caf21d2",
       "tags": [
         "tailscale",
         "networking"
@@ -1905,7 +2022,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tailscale-subnet-router-node/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tailscale-subnet-router-node/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/tailscale-subnet-router-node",
-      "content_hash": "44286d7aec4af15e41d99e0d4c3a3c38504e3fb2f7b8af7d7effff4af63181c8",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/tailscale.png",
+      "content_hash": "d5e658005baa5ab35c7579b909ef7fb7ef7deef2e60129ed6237d583dfa889f5",
       "tags": [
         "tailscale",
         "networking"
@@ -1920,7 +2038,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tandoor/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tandoor/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/tandoor",
-      "content_hash": "cf15947ef129d16c0ffe8558f2339d5bff16ff807419c56e9f67c9bdfa5df9e3",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/tandoor-recipes.png",
+      "content_hash": "b1e8a9570c61ba136cd99e4a4a007982913aa9289f2be6b85b2f8bff0b2963f8",
       "tags": [
         "tailscale",
         "household"
@@ -1935,7 +2054,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tautulli/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tautulli/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/tautulli",
-      "content_hash": "1ebcf7a71759a46f4fa265671d6177aed1dca08694dc547e806ac6a9b4f7fdf5",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/tautulli.png",
+      "content_hash": "b4bab67e9e4df77f34b5be179a5c0ab56e837286b60380737312418b90e34795",
       "tags": [
         "tailscale",
         "media"
@@ -1950,7 +2070,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/technitium/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/technitium/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/technitium",
-      "content_hash": "0d55da67f3569116be41ee4a16dbfc3ec324ef6ff975d7f256f7a28a083a74ee",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/technitium.png",
+      "content_hash": "cd7c6b0c947f46643e5e8d1bf97ad599cef6294fffc2d45a67bec285e4297fe2",
       "tags": [
         "tailscale",
         "networking"
@@ -1965,7 +2086,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tracktor/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tracktor/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/tracktor",
-      "content_hash": "00b5b46b6ea92520c9acd630603a2f3bb9a6734f2ff6ed6438fdf1f192ed89fd",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/tracktor.png",
+      "content_hash": "83c0c7cf8819760d8f2c40b9896c5a3ffbd4294867094287a7234a7c2cad5b57",
       "tags": [
         "tailscale",
         "tools"
@@ -1980,7 +2102,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/traefik/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/traefik/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/traefik",
-      "content_hash": "8933657a6eab1439eba6064b3c3382377c034be256fb78e48ed5e4891ebac608",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/traefik.png",
+      "content_hash": "78d86bdb483f78bdfd013618d97c7f339ed7cee01b7ee3587070b481ef6211e3",
       "tags": [
         "tailscale",
         "networking"
@@ -1995,7 +2118,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/transmute/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/transmute/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/transmute",
-      "content_hash": "98272e9aa9d11a1509d66c47c426ac9ceacfb07675f49983714f2a8d4354c146",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/transmute.png",
+      "content_hash": "d65e4f2f38942f9f331195d81aeae0d630a62259371bb716e977123e05b9018a",
       "tags": [
         "tailscale",
         "tools"
@@ -2010,7 +2134,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/umami/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/umami/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/umami",
-      "content_hash": "8046c574e6567e665facb5985a6276eadff47fc979ded581be530a43bc76a731",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/umami.png",
+      "content_hash": "988bcc174d4b8aef629e480a4b73cdf76bc86800a0c6ad7f6a485cbd5d977ee1",
       "tags": [
         "tailscale",
         "monitoring"
@@ -2025,7 +2150,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/uptime-kuma/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/uptime-kuma/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/uptime-kuma",
-      "content_hash": "b1029f195be29c5902f28a8c1a7eee3f4abab26f11b12e81f99b4311119bb189",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/uptime-kuma.png",
+      "content_hash": "9464a828de5a1ee894b8769626313e16699f5ac8cc0286f6a979a1c2df48787c",
       "tags": [
         "tailscale",
         "monitoring"
@@ -2040,7 +2166,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/vaultwarden/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/vaultwarden/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/vaultwarden",
-      "content_hash": "bdf0a3a53219600343c70d7cb2dd1d5892334520bf4fb2a57ab3be0d823320d6",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/vaultwarden.png",
+      "content_hash": "12491a66620b071598e7c41a069549d72ead50faac3ed59f80660d0aee699d9d",
       "tags": [
         "tailscale",
         "networking"
@@ -2055,7 +2182,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/wallabag/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/wallabag/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/wallabag",
-      "content_hash": "7af3e89896aad0b3b3435cf0a45697c8eb5f784ccbca4013ee70a77a1c138f9a",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/wallabag.png",
+      "content_hash": "5fe31a4e053e6490f36bfc87bea900341345922b77bb58c4d7cf67b424ddca00",
       "tags": [
         "tailscale",
         "productivity"
@@ -2070,7 +2198,8 @@
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/wallos/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/wallos/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/wallos",
-      "content_hash": "8e98e0cce7836868be7d154f9fe03cdf599260a835aa4b9563ab52a8059203c9",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/wallos.png",
+      "content_hash": "57f03a6790a6f69c68ff50875be18955fd7bc1b517b199d1701a7c0987d68b29",
       "tags": [
         "tailscale",
         "productivity"
