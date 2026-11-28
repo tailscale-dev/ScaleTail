@@ -1,6 +1,6 @@
 # Homer
 
-[Homer](https://github.com/bastienwirtz/homer) is a static start page for your services, set up in one YAML file. It has groups, links, search, and optional widgets that show the status of some apps.
+[Homer](https://github.com/homer-dashboard/homer) is a static start page for your services, set up in one YAML file. It has groups, links, search, and optional widgets that show the status of some apps.
 
 This stack runs Homer with a Tailscale sidecar, as described in [the standard setup](../../documentation/standard-setup.md).
 
@@ -33,11 +33,11 @@ None.
 
 ## Configuration
 
-- **Your services.** See [Configuration](https://github.com/bastienwirtz/homer/blob/main/docs/configuration.md) for the options, and [Custom services](https://github.com/bastienwirtz/homer/blob/main/docs/customservices.md) for widgets that show the status of apps.
+- **Your services.** See [Configuration](https://github.com/homer-dashboard/homer/blob/main/docs/configuration.md) for the options, and [Custom services](https://github.com/homer-dashboard/homer/blob/main/docs/customservices.md) for widgets that show the status of apps.
 - **Tailnet links.** Links open in the browser of the visitor, so the MagicDNS names of your other services work, such as `https://jellyfin.<tailnet>.ts.net`.
 
 ## Links
 
-- [Homer documentation](https://github.com/bastienwirtz/homer/tree/main/docs)
-- [Homer source code](https://github.com/bastienwirtz/homer)
+- [Homer documentation](https://github.com/homer-dashboard/homer/tree/main/docs)
+- [Homer source code](https://github.com/homer-dashboard/homer)
 - [Homer on Docker Hub](https://hub.docker.com/r/b4bz/homer)
