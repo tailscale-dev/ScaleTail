@@ -6,13 +6,13 @@ This stack runs Joplin Server with a Tailscale sidecar, as described in [the sta
 
 ## At a glance
 
-| Item          | Value                                       |
-| ------------- | ------------------------------------------- |
-| Web interface | `https://joplin.<tailnet>.ts.net`           |
-| Service port  | `22300`                                     |
-| Images        | `joplin/server`                             |
-|               | `postgres:16`                               |
-| Data          | `./joplin-data/db` (PostgreSQL database)    |
+| Item          | Value                                           |
+| ------------- | ----------------------------------------------- |
+| Web interface | `https://joplin-server.<tailnet>.ts.net`        |
+| Service port  | `22300`                                         |
+| Images        | `joplin/server`                                 |
+|               | `postgres:16`                                   |
+| Data          | `./joplin-server-data/db` (PostgreSQL database) |
 
 ## Before you start
 
@@ -32,12 +32,16 @@ Open the web interface and log in with the default administrator account, `admin
 
 Joplin recommends a separate user for syncing. Open the Users page and create one.
 
-To sync a Joplin app, open its synchronisation settings and choose Joplin Server as the synchronisation target. Enter `https://joplin.<tailnet>.ts.net` as the URL, and the email address and password of your user. The device must be connected to your Tailnet.
+To sync a Joplin app, open its synchronisation settings and choose Joplin Server as the synchronisation target. Enter `https://joplin-server.<tailnet>.ts.net` as the URL, and the email address and password of your user. The device must be connected to your Tailnet.
 
 ## Troubleshooting
 
 - **`db: Could not connect ... host.docker.internal` in the logs.** `POSTGRES_HOST` is set to `localhost` or `127.0.0.1`. Joplin Server in Docker replaces those values with `host.docker.internal`, which does not exist in this stack. Remove the variable from `compose.yaml`, so that Joplin Server connects to `localhost`.
 - **`Invalid origin` when you open the service.** You used an address other than `APP_BASE_URL`, such as the IP address of the Docker host. Use `https://<SERVICE>.<TAILNET_NAME>.ts.net`.
+
+## Upgrading
+
+This stack moved from `services/joplin` to `services/joplin-server`, and the default `SERVICE` changed from `joplin` to `joplin-server`. To keep your device, its address, and your data, keep `SERVICE=joplin` in your `.env`. [Renamed stacks](../../documentation/renamed-stacks.md) describes how to move a stack that you run in the clone.
 
 ## Links
 

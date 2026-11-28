@@ -6,13 +6,13 @@ This stack runs MusicBrainz Picard with a Tailscale sidecar, as described in [th
 
 ## At a glance
 
-| Item          | Value                                                           |
-| ------------- | --------------------------------------------------------------- |
-| Web interface | `https://picard.<tailnet>.ts.net`                               |
-| Service port  | `5800`                                                          |
-| Image         | `mikenye/picard:latest`                                                |
-| Data          | `./picard-data/config` (Picard settings)                        |
-|               | `./picard-data/music` (your music, `/storage` in the container) |
+| Item          | Value                                                                       |
+| ------------- | --------------------------------------------------------------------------- |
+| Web interface | `https://musicbrainz-picard.<tailnet>.ts.net`                               |
+| Service port  | `5800`                                                                      |
+| Image         | `mikenye/picard:latest`                                                     |
+| Data          | `./musicbrainz-picard-data/config` (Picard settings)                        |
+|               | `./musicbrainz-picard-data/music` (your music, `/storage` in the container) |
 
 ## Before you start
 
@@ -25,6 +25,10 @@ Point the `/storage` volume in `compose.yaml` at the folder with your music. Pic
 ## First run
 
 Open the web interface. It shows the Picard window and has no login. Add files from `/storage` to start tagging.
+
+## Upgrading
+
+This stack moved from `services/picard` to `services/musicbrainz-picard`, and the default `SERVICE` changed from `picard` to `musicbrainz-picard`. To keep your device, its address, and your data, keep `SERVICE=picard` in your `.env`. [Renamed stacks](../../documentation/renamed-stacks.md) describes how to move a stack that you run in the clone.
 
 ## Links
 

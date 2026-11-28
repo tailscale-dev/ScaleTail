@@ -6,19 +6,19 @@ This stack runs Paperless-ngx with a Tailscale sidecar, as described in [the sta
 
 ## At a glance
 
-| Item          | Value                                                                            |
-| ------------- | -------------------------------------------------------------------------------- |
-| Web interface | `https://paperless.<tailnet>.ts.net`                                             |
-| Service port  | `80`                                                                             |
-| Images        | `ghcr.io/paperless-ngx/paperless-ngx`                                            |
-|               | `docker.io/library/postgres`                                                     |
-|               | `docker.io/library/redis`                                                        |
-| Data          | `./paperless-data/consume` (inbox: Paperless-ngx imports files from this folder) |
-|               | `./paperless-data/media` (your documents)                                        |
-|               | `./paperless-data/data` (search index and logs)                                  |
-|               | `./paperless-data/export` (exports)                                              |
-|               | `./paperless-data/pgdata` (PostgreSQL database)                                  |
-|               | `./paperless-data/redisdata` (Redis data)                                        |
+| Item          | Value                                                                                |
+| ------------- | ------------------------------------------------------------------------------------ |
+| Web interface | `https://paperless-ngx.<tailnet>.ts.net`                                             |
+| Service port  | `80`                                                                                 |
+| Images        | `ghcr.io/paperless-ngx/paperless-ngx`                                                |
+|               | `docker.io/library/postgres`                                                         |
+|               | `docker.io/library/redis`                                                            |
+| Data          | `./paperless-ngx-data/consume` (inbox: Paperless-ngx imports files from this folder) |
+|               | `./paperless-ngx-data/media` (your documents)                                        |
+|               | `./paperless-ngx-data/data` (search index and logs)                                  |
+|               | `./paperless-ngx-data/export` (exports)                                              |
+|               | `./paperless-ngx-data/pgdata` (PostgreSQL database)                                  |
+|               | `./paperless-ngx-data/redisdata` (Redis data)                                        |
 
 ## Before you start
 
@@ -38,9 +38,15 @@ Change these values in `.env`:
 
 ## First run
 
-Open the web interface and log in with the administrator account from `.env`. To import documents, upload them in the web interface or put them in `./paperless-data/consume`.
+Open the web interface and log in with the administrator account from `.env`. To import documents, upload them in the web interface or put them in `./paperless-ngx-data/consume`.
 
 ## Upgrading
+
+### New folder name
+
+This stack moved from `services/paperless` to `services/paperless-ngx`, and the default `SERVICE` changed from `paperless` to `paperless-ngx`. To keep your device, its address, and your data, keep `SERVICE=paperless` in your `.env`. [Renamed stacks](../../documentation/renamed-stacks.md) describes how to move a stack that you run in the clone.
+
+### Secrets in `.env`
 
 Earlier versions of this stack had sample values for `PAPERLESS_SECRET_KEY`, `PAPERLESS_ADMIN_PASSWORD`, and `POSTGRES_PASSWORD` in `.env`. They are now empty, and Compose stops with an error until you set them. If you already run the stack, keep the values that you use now. This is required for the database password, because the database applies it only at the first start. If you kept the sample value, set `POSTGRES_PASSWORD=paperless` again. The database still uses it.
 

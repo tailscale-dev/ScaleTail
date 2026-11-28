@@ -6,13 +6,13 @@ This stack runs Technitium DNS Server with a Tailscale sidecar, as described in 
 
 ## At a glance
 
-| Item          | Value                                                                                      |
-| ------------- | ------------------------------------------------------------------------------------------ |
-| Web interface | `https://technitium.<tailnet>.ts.net`                                                      |
-| Service port  | `5380`                                                                                     |
-| DNS           | Port `53` (TCP and UDP) on the Tailscale IP address of `technitium` and on the Docker host |
-| Image         | `technitium/dns-server`                                                                    |
-| Data          | `./technitium-data/app/config` (settings, zones, logs, and statistics)                     |
+| Item          | Value                                                                                                 |
+| ------------- | ----------------------------------------------------------------------------------------------------- |
+| Web interface | `https://technitium-dns-server.<tailnet>.ts.net`                                                      |
+| Service port  | `5380`                                                                                                |
+| DNS           | Port `53` (TCP and UDP) on the Tailscale IP address of `technitium-dns-server` and on the Docker host |
+| Image         | `technitium/dns-server`                                                                               |
+| Data          | `./technitium-dns-server-data/app/config` (settings, zones, logs, and statistics)                     |
 
 ## Before you start
 
@@ -34,9 +34,15 @@ This stack runs Technitium DNS Server with a Tailscale sidecar, as described in 
 
 ### Use Technitium as the DNS server of your Tailnet
 
-In the Tailscale admin console, open the **DNS** page. Add the Tailscale IP address of the `technitium` device as a custom nameserver and enable **Override DNS servers**.
+In the Tailscale admin console, open the **DNS** page. Add the Tailscale IP address of the `technitium-dns-server` device as a custom nameserver and enable **Override DNS servers**.
 
 ## Upgrading
+
+### New folder name
+
+This stack moved from `services/technitium` to `services/technitium-dns-server`, and the default `SERVICE` changed from `technitium` to `technitium-dns-server`. To keep your device, its address, and your data, keep `SERVICE=technitium` in your `.env`. [Renamed stacks](../../documentation/renamed-stacks.md) describes how to move a stack that you run in the clone.
+
+### Data folder
 
 Earlier versions of this stack mounted the data folder at `/config`, which Technitium does not use. Technitium kept its settings and zones inside the container, and they were lost when the container was recreated. The stack now mounts the folder at `/etc/dns`.
 
@@ -48,7 +54,7 @@ If you run an earlier version, copy your settings to the host before you start t
    docker compose stop application
    ```
 
-2. Copy the settings from the container to the data folder. Docker created this folder as user `root`, so the command needs `sudo`:
+2. Copy the settings from the container to the data folder. Docker created this folder as user `root`, so the command needs `sudo`. An earlier version has `SERVICE=technitium`, so the container is `app-technitium` and the data folder `./technitium-data`:
 
    ```bash
    sudo docker cp app-technitium:/etc/dns/. ./technitium-data/app/config/

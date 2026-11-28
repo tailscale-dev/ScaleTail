@@ -6,15 +6,15 @@ This stack runs Tandoor Recipes with a Tailscale sidecar, as described in [the s
 
 ## At a glance
 
-| Item          | Value                                                     |
-| ------------- | --------------------------------------------------------- |
-| Web interface | `https://tandoor.<tailnet>.ts.net`                        |
-| Service port  | `9001`                                                    |
-| Images        | `vabene1111/recipes:latest`                                      |
-|               | `postgres:16-alpine`                                      |
-| Data          | `./tandoor-data/mediafiles` (uploaded images and files)   |
-|               | `./tandoor-data/staticfiles` (files of the web interface) |
-|               | `./tandoor-data/database` (PostgreSQL database)           |
+| Item          | Value                                                             |
+| ------------- | ----------------------------------------------------------------- |
+| Web interface | `https://tandoor-recipes.<tailnet>.ts.net`                        |
+| Service port  | `9001`                                                            |
+| Images        | `vabene1111/recipes:latest`                                       |
+|               | `postgres:16-alpine`                                              |
+| Data          | `./tandoor-recipes-data/mediafiles` (uploaded images and files)   |
+|               | `./tandoor-recipes-data/staticfiles` (files of the web interface) |
+|               | `./tandoor-recipes-data/database` (PostgreSQL database)           |
 
 ## Before you start
 
@@ -22,7 +22,7 @@ Set these values in `.env`:
 
 - **`SECRET_KEY`.** A long random value. Generate one with `openssl rand -hex 32`. Compose stops with an error if it is empty.
 - **`POSTGRES_PASSWORD`.** A random password of letters and digits. Compose stops with an error if it is empty.
-- **`ALLOWED_HOSTS`.** The name of the device on your Tailnet, `tandoor.<tailnet>.ts.net`. Tandoor answers requests for other host names with error `400`.
+- **`ALLOWED_HOSTS`.** The name of the device on your Tailnet, `tandoor-recipes.<tailnet>.ts.net`. Tandoor answers requests for other host names with error `400`.
 
 ## Deviations from the standard setup
 
@@ -35,6 +35,12 @@ Set these values in `.env`:
 The first start can take a few minutes, because Tandoor prepares its database. Then open the web interface. Tandoor sends you to the setup page, where you create the first account.
 
 ## Upgrading
+
+### New folder name
+
+This stack moved from `services/tandoor` to `services/tandoor-recipes`, and the default `SERVICE` changed from `tandoor` to `tandoor-recipes`. To keep your device, its address, and your data, keep `SERVICE=tandoor` in your `.env`. [Renamed stacks](../../documentation/renamed-stacks.md) describes how to move a stack that you run in the clone.
+
+### Secrets in `.env`
 
 Earlier versions of this stack had sample values for `SECRET_KEY` and `POSTGRES_PASSWORD` in `.env`. They are now empty, and Compose stops with an error until you set them. If you already run the stack, keep the values that you use now. This is required for the database password, because the database applies it only at the first start. If you kept the sample value, set `POSTGRES_PASSWORD=REPLACE_WITH_RANDOM_ALPHANUMERIC_PASSWORD` again. The database still uses it.
 

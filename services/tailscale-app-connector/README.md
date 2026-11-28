@@ -6,12 +6,12 @@ This stack runs only the Tailscale container from [the standard setup](../../doc
 
 ## At a glance
 
-| Item           | Value                 |
-| -------------- | --------------------- |
-| Web interface  | None                  |
-| Tailnet device | `app-connector`       |
-| Image          | `tailscale/tailscale` |
-| Data           | `./ts/state`          |
+| Item           | Value                     |
+| -------------- | ------------------------- |
+| Web interface  | None                      |
+| Tailnet device | `tailscale-app-connector` |
+| Image          | `tailscale/tailscale`     |
+| Data           | `./ts/state`              |
 
 ## Before you start
 
@@ -31,6 +31,10 @@ An app connector needs a tag and matching rules in your Tailnet policy. Follow t
 ## First run
 
 Add your applications on the **Apps** page of the Tailscale admin console and assign them to the tag of the connector.
+
+## Upgrading
+
+This stack moved from `services/tailscale-app-connector-node` to `services/tailscale-app-connector`, and the default `SERVICE` changed from `app-connector` to `tailscale-app-connector`. To keep your device, its address, and your data, keep `SERVICE=app-connector` in your `.env`. [Renamed stacks](../../documentation/renamed-stacks.md) describes how to move a stack that you run in the clone.
 
 ## Links
 

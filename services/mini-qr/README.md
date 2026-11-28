@@ -19,12 +19,15 @@ Nothing beyond the [Quick Start](../../README.md#quickstart).
 
 ## Deviations from the standard setup
 
-- **Device name.** `SERVICE` in `.env` is `mini-qr`, which differs from the name of this directory.
 - **No data folder.** Mini QR runs in your browser and stores nothing on the server, so the stack has no application data.
 
 ## First run
 
 Nothing to set up. Open the web interface.
+
+## Upgrading
+
+This stack moved from `services/miniqr` to `services/mini-qr`. `SERVICE` stays `mini-qr`. [Renamed stacks](../../documentation/renamed-stacks.md) describes how to move a stack that you run in the clone.
 
 ## Links
 

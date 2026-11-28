@@ -6,15 +6,15 @@ This stack runs AdGuard Home with a Tailscale sidecar, as described in [the stan
 
 ## At a glance
 
-| Item          | Value                                                                                       |
-| ------------- | ------------------------------------------------------------------------------------------- |
-| Web interface | `https://adguardhome.<tailnet>.ts.net` (after the setup wizard)                             |
-| Setup wizard  | `http://<Tailscale IP address of adguardhome>:3000` (first start only)                      |
-| Service port  | `80`                                                                                        |
-| DNS           | Port `53` (TCP and UDP) on the Tailscale IP address of `adguardhome` and on the Docker host |
-| Image         | `adguard/adguardhome`                                                                       |
-| Data          | `./adguardhome-data/configdir` (configuration)                                              |
-|               | `./adguardhome-data/workdir` (filters, statistics, and query log)                           |
+| Item          | Value                                                                                        |
+| ------------- | -------------------------------------------------------------------------------------------- |
+| Web interface | `https://adguard-home.<tailnet>.ts.net` (after the setup wizard)                             |
+| Setup wizard  | `http://<Tailscale IP address of adguardhome>:3000` (first start only)                       |
+| Service port  | `80`                                                                                         |
+| DNS           | Port `53` (TCP and UDP) on the Tailscale IP address of `adguard-home` and on the Docker host |
+| Image         | `adguard/adguardhome`                                                                        |
+| Data          | `./adguard-home-data/configdir` (configuration)                                              |
+|               | `./adguard-home-data/workdir` (filters, statistics, and query log)                           |
 
 ## Before you start
 
@@ -31,21 +31,25 @@ The stack publishes port `53` on the Docker host. On a host that runs `systemd-r
 1. Find the Tailscale IP address of the device:
 
    ```bash
-   docker exec tailscale-adguardhome tailscale ip -4
+   docker exec tailscale-adguard-home tailscale ip -4
    ```
 
 2. Open `http://<Tailscale IP address>:3000` and follow the setup wizard. Keep port `80` for the web interface and port `53` for the DNS server, and create the administrator account.
-3. Open the web interface at `https://adguardhome.<tailnet>.ts.net` and log in.
+3. Open the web interface at `https://adguard-home.<tailnet>.ts.net` and log in.
 
 ## Configuration
 
 ### Use AdGuard Home as the DNS server of your Tailnet
 
-In the Tailscale admin console, open the **DNS** page. Add the Tailscale IP address of the `adguardhome` device as a custom nameserver and enable **Override DNS servers**.
+In the Tailscale admin console, open the **DNS** page. Add the Tailscale IP address of the `adguard-home` device as a custom nameserver and enable **Override DNS servers**.
 
 ### Use AdGuard Home in your local network
 
 Point your devices or your router at the IP address of the Docker host as DNS server.
+
+## Upgrading
+
+This stack moved from `services/adguardhome` to `services/adguard-home`, and the default `SERVICE` changed from `adguardhome` to `adguard-home`. To keep your device, its address, and your data, keep `SERVICE=adguardhome` in your `.env`. [Renamed stacks](../../documentation/renamed-stacks.md) describes how to move a stack that you run in the clone.
 
 ## Links
 

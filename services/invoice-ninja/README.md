@@ -6,17 +6,17 @@ This stack runs Invoice Ninja with a Tailscale sidecar, as described in [the sta
 
 ## At a glance
 
-| Item          | Value                                                           |
-| ------------- | --------------------------------------------------------------- |
-| Web interface | `https://invoiceninja.<tailnet>.ts.net`                         |
-| API           | `https://invoiceninja.<tailnet>.ts.net/api/v1`                  |
-| Service port  | `80`                                                            |
-| Images        | `invoiceninja/invoiceninja-octane:5`                            |
-|               | `mysql:8.4`                                                     |
-|               | `redis:8-alpine`                                                |
-| Data          | `./invoiceninja-data/storage` (uploads, logos, logs, and cache) |
-|               | `./invoiceninja-data/db` (MySQL database)                       |
-|               | `./invoiceninja-data/redis` (Redis data)                        |
+| Item          | Value                                                            |
+| ------------- | ---------------------------------------------------------------- |
+| Web interface | `https://invoice-ninja.<tailnet>.ts.net`                         |
+| API           | `https://invoice-ninja.<tailnet>.ts.net/api/v1`                  |
+| Service port  | `80`                                                             |
+| Images        | `invoiceninja/invoiceninja-octane:5`                             |
+|               | `mysql:8.4`                                                      |
+|               | `redis:8-alpine`                                                 |
+| Data          | `./invoice-ninja-data/storage` (uploads, logos, logs, and cache) |
+|               | `./invoice-ninja-data/db` (MySQL database)                       |
+|               | `./invoice-ninja-data/redis` (Redis data)                        |
 
 ## Before you start
 
@@ -31,8 +31,8 @@ Set these values in `.env`. Compose stops with an error if one of them is empty.
 Create the storage folder before the first start, and give it to the user that runs Invoice Ninja inside the container, `ninja` with the ID `999`. Docker would otherwise create it as `root`, and Invoice Ninja could not write to it:
 
 ```sh
-mkdir -p invoiceninja-data/storage
-sudo chown 999:999 invoiceninja-data/storage
+mkdir -p invoice-ninja-data/storage
+sudo chown 999:999 invoice-ninja-data/storage
 ```
 
 ## Deviations from the standard setup
@@ -55,8 +55,12 @@ Open the web interface and log in with `IN_USER_EMAIL` and `IN_PASSWORD` from `.
 
 ## Configuration
 
-- **Email.** By default, `MAIL_MAILER=log` writes each email to `./invoiceninja-data/storage/logs/laravel.log` instead of sending it. To send emails, set `MAIL_MAILER=smtp`, and set `MAIL_HOST`, `MAIL_PORT`, `MAIL_USERNAME`, `MAIL_PASSWORD`, `MAIL_ENCRYPTION`, `MAIL_FROM_ADDRESS`, and `MAIL_FROM_NAME` in `.env`. Then run `docker compose up -d` to recreate the containers.
+- **Email.** By default, `MAIL_MAILER=log` writes each email to `./invoice-ninja-data/storage/logs/laravel.log` instead of sending it. To send emails, set `MAIL_MAILER=smtp`, and set `MAIL_HOST`, `MAIL_PORT`, `MAIL_USERNAME`, `MAIL_PASSWORD`, `MAIL_ENCRYPTION`, `MAIL_FROM_ADDRESS`, and `MAIL_FROM_NAME` in `.env`. Then run `docker compose up -d` to recreate the containers.
 - **Clients outside your Tailnet.** The web interface and the client portal are reachable only on your Tailnet. By default, an email to a client links to the client portal, so a client who is not on your Tailnet cannot open the invoice or pay it online. To send the invoice itself, enable "Attach PDF" under Settings > Email Settings in the web interface. Payment gateways and email providers cannot reach Invoice Ninja with webhooks either, so features that depend on them, such as payment updates from a gateway, do not work.
+
+## Upgrading
+
+This stack moved from `services/invoiceninja` to `services/invoice-ninja`, and the default `SERVICE` changed from `invoiceninja` to `invoice-ninja`. To keep your device, its address, and your data, keep `SERVICE=invoiceninja` in your `.env`. [Renamed stacks](../../documentation/renamed-stacks.md) describes how to move a stack that you run in the clone.
 
 ## Links
 

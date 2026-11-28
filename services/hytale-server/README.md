@@ -6,12 +6,12 @@ This stack runs Hytale Server with a Tailscale sidecar, as described in [the sta
 
 ## At a glance
 
-| Item          | Value                                                   |
-| ------------- | ------------------------------------------------------- |
-| Web interface | None                                                    |
-| Game server   | `hytale.<tailnet>.ts.net`, UDP port `5520`              |
-| Image         | `deinfreu/hytale-server:experimental`                   |
-| Data          | `./hytale-data` (game files, worlds, and configuration) |
+| Item          | Value                                                          |
+| ------------- | -------------------------------------------------------------- |
+| Web interface | None                                                           |
+| Game server   | `hytale-server.<tailnet>.ts.net`, UDP port `5520`              |
+| Image         | `deinfreu/hytale-server:experimental`                          |
+| Data          | `./hytale-server-data` (game files, worlds, and configuration) |
 
 ## Before you start
 
@@ -34,7 +34,11 @@ Nothing beyond the [Quick Start](../../README.md#quickstart).
 
 2. Follow the authentication steps that the server prints. See the [installation notes of the image](https://deinfreu.github.io/hytale-server-container/installation/container_installation/).
 3. Stop the stack with `Ctrl+C` and start it in the background with `docker compose up -d`.
-4. In the game, connect to `hytale.<tailnet>.ts.net`. All players must be on your Tailnet, or you must share the device with them.
+4. In the game, connect to `hytale-server.<tailnet>.ts.net`. All players must be on your Tailnet, or you must share the device with them.
+
+## Upgrading
+
+This stack moved from `services/hytale` to `services/hytale-server`, and the default `SERVICE` changed from `hytale` to `hytale-server`. To keep your device, its address, and your data, keep `SERVICE=hytale` in your `.env`. [Renamed stacks](../../documentation/renamed-stacks.md) describes how to move a stack that you run in the clone.
 
 ## Links
 

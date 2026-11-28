@@ -6,12 +6,12 @@ This stack runs Minecraft Server with a Tailscale sidecar, as described in [the 
 
 ## At a glance
 
-| Item          | Value                                                       |
-| ------------- | ----------------------------------------------------------- |
-| Web interface | None                                                        |
-| Game server   | `minecraft.<tailnet>.ts.net`, TCP port `25565`              |
-| Image         | `itzg/minecraft-server`                                     |
-| Data          | `./minecraft-data` (world, configuration, and server files) |
+| Item          | Value                                                              |
+| ------------- | ------------------------------------------------------------------ |
+| Web interface | None                                                               |
+| Game server   | `minecraft-server.<tailnet>.ts.net`, TCP port `25565`              |
+| Image         | `itzg/minecraft-server`                                            |
+| Data          | `./minecraft-server-data` (world, configuration, and server files) |
 
 ## Before you start
 
@@ -34,13 +34,17 @@ The defaults work without changes. You can adjust these values in `.env`:
 ## First run
 
 1. Start the stack. The first start takes a while, because the image downloads the server.
-2. In Minecraft, select **Multiplayer** > **Add Server** and enter `minecraft.<tailnet>.ts.net`.
+2. In Minecraft, select **Multiplayer** > **Add Server** and enter `minecraft-server.<tailnet>.ts.net`.
 
 All players must be on your Tailnet, or you must share the device with them.
 
 ## Configuration
 
 - **Bedrock Edition.** Bedrock uses UDP port `19132` and another server type, which this stack does not set up.
+
+## Upgrading
+
+This stack moved from `services/minecraft` to `services/minecraft-server`, and the default `SERVICE` changed from `minecraft` to `minecraft-server`. To keep your device, its address, and your data, keep `SERVICE=minecraft` in your `.env`. [Renamed stacks](../../documentation/renamed-stacks.md) describes how to move a stack that you run in the clone.
 
 ## Links
 

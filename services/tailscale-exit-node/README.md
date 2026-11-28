@@ -9,7 +9,7 @@ This stack runs only the Tailscale container from [the standard setup](../../doc
 | Item           | Value                 |
 | -------------- | --------------------- |
 | Web interface  | None                  |
-| Tailnet device | `exit-node`           |
+| Tailnet device | `tailscale-exit-node` |
 | Image          | `tailscale/tailscale` |
 | Data           | `./ts/state`          |
 
@@ -27,9 +27,13 @@ Nothing beyond the [Quick Start](../../README.md#quickstart).
 
 ## First run
 
-1. In the Tailscale admin console, open the **Machines** page and find the `exit-node` device.
+1. In the Tailscale admin console, open the **Machines** page and find the `tailscale-exit-node` device.
 2. Open its menu, select **Edit route settings**, and enable **Use as exit node**.
 3. On each device that should use the exit node, select it in the Tailscale client. On Linux, run `sudo tailscale set --exit-node=<exit-node-ip>`.
+
+## Upgrading
+
+The default `SERVICE` changed from `exit-node` to `tailscale-exit-node`, the name of this folder. To keep your device, its address, and your data, keep `SERVICE=exit-node` in your `.env`. [Renamed stacks](../../documentation/renamed-stacks.md) lists all renamed stacks.
 
 ## Links
 

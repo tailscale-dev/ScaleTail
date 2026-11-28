@@ -20,13 +20,16 @@ Set `LUBELOGGER_DOMAIN` in `.env` to the name of the device on your Tailnet, `lu
 
 ## Deviations from the standard setup
 
-- **Device name.** `SERVICE` in `.env` is `lubelogger`, which differs from the name of this directory.
 - **The container reads the whole `.env` file.** The `application` container loads `.env` through `env_file`. Every variable in that file is therefore present in its environment, except `TS_AUTHKEY`. `compose.yaml` sets it to an empty value for it, because only the `tailscale` container uses the auth key.
 - **Language settings.** `LC_ALL` and `LANG` in `.env` set the locale, which LubeLogger uses for dates and numbers.
 
 ## First run
 
 Open the web interface. LubeLogger has no login by default, so everyone who can reach the device on your Tailnet can see and change your data. To require a login, enable authentication in the settings of LubeLogger.
+
+## Upgrading
+
+This stack moved from `services/lube-logger` to `services/lubelogger`. `SERVICE` stays `lubelogger`. [Renamed stacks](../../documentation/renamed-stacks.md) describes how to move a stack that you run in the clone.
 
 ## Links
 

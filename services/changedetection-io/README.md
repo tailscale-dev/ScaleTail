@@ -6,12 +6,12 @@ This stack runs changedetection.io with a Tailscale sidecar, as described in [th
 
 ## At a glance
 
-| Item          | Value                                      |
-| ------------- | ------------------------------------------ |
-| Web interface | `https://changedetection.<tailnet>.ts.net` |
-| Service port  | `5000`                                     |
-| Image         | `ghcr.io/dgtlmoon/changedetection.io:latest`      |
-| Data          | `./changedetection-data/datastore`         |
+| Item          | Value                                         |
+| ------------- | --------------------------------------------- |
+| Web interface | `https://changedetection-io.<tailnet>.ts.net` |
+| Service port  | `5000`                                        |
+| Image         | `ghcr.io/dgtlmoon/changedetection.io:latest`  |
+| Data          | `./changedetection-io-data/datastore`         |
 
 ## Before you start
 
@@ -24,6 +24,10 @@ None.
 ## First run
 
 changedetection.io has no password by default. Open the web interface and add the first page to watch. To require a password, set one under **Settings**.
+
+## Upgrading
+
+This stack moved from `services/changedetection` to `services/changedetection-io`, and the default `SERVICE` changed from `changedetection` to `changedetection-io`. To keep your device, its address, and your data, keep `SERVICE=changedetection` in your `.env`. [Renamed stacks](../../documentation/renamed-stacks.md) describes how to move a stack that you run in the clone.
 
 ## Links
 

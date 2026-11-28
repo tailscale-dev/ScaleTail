@@ -51,6 +51,29 @@ while IFS= read -r name; do
   status=1
 done < <(sort <<<"$links" | uniq -d)
 
+# Names (AGENTS.md, "Files that change together"): the bold name of a row is
+# the name as its makers write it and the title of the service README. The
+# directory and SERVICE in .env are that name in lowercase, with a hyphen
+# between the words and for every other character.
+while IFS=$'\t' read -r name dir; do
+  slug=$(tr '[:upper:]' '[:lower:]' <<<"$name" | sed -E 's/[^a-z0-9]+/-/g; s/^-+//; s/-+$//')
+  if [ "$dir" != "$slug" ]; then
+    echo "::error file=README.md::The directory of \"${name}\" must be services/${slug}, not services/${dir}. See documentation/renamed-stacks.md to rename a stack."
+    status=1
+  fi
+  [ -d "services/${dir}" ] || continue
+  service=$(sed -nE 's/^SERVICE=([^ #]*).*/\1/p' "services/${dir}/.env" 2>/dev/null | head -n 1)
+  if [ "$service" != "$dir" ]; then
+    echo "::error file=services/${dir}/.env::SERVICE must be ${dir}, the name of the directory, not ${service:-empty}"
+    status=1
+  fi
+  title=$(sed -nE '1s/^# //p' "services/${dir}/README.md" 2>/dev/null)
+  if [ "$title" != "$name" ]; then
+    echo "::error file=services/${dir}/README.md::The title must be \"${name}\", the name in README.md, not \"${title}\""
+    status=1
+  fi
+done < <(grep -E '^\| \*\*' README.md | sed -nE 's/^\| \*\*([^*]+)\*\*.*\]\(\/?services\/([^)/]+)\/?\).*/\1\t\2/p')
+
 while IFS= read -r line; do
   echo "::error file=README.md::${line}"
   status=1

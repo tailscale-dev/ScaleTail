@@ -8,13 +8,13 @@ This stack runs Clean Slate with a Tailscale sidecar, as described in [the stand
 
 | Item          | Value                                                         |
 | ------------- | ------------------------------------------------------------- |
-| Web interface | `https://cleanslate.<tailnet>.ts.net`                         |
+| Web interface | `https://clean-slate.<tailnet>.ts.net`                        |
 | Service port  | `3000` (client), `3001` (authentication), `8080` (Hasura API) |
 | Images        | `ghcr.io/successible/cleanslate/client:latest`                |
 |               | `ghcr.io/successible/cleanslate/graphql-server:latest`        |
 |               | `ghcr.io/successible/cleanslate/authentication-server:latest` |
 |               | `postgres:15`                                                 |
-| Data          | `./cleanslate-data/db` (PostgreSQL database)                  |
+| Data          | `./clean-slate-data/db` (PostgreSQL database)                 |
 
 ## Before you start
 
@@ -37,16 +37,20 @@ Set these values in `.env`. Compose stops with an error if one of them is empty.
 
 Create a profile in the Hasura console. Clean Slate has no sign-up page.
 
-1. Open `https://cleanslate.<tailnet>.ts.net/console` and enter the value of `HASURA_GRAPHQL_ADMIN_SECRET`.
+1. Open `https://clean-slate.<tailnet>.ts.net/console` and enter the value of `HASURA_GRAPHQL_ADMIN_SECRET`.
 2. Go to **Data**, then **default**, then **public**, then **profiles**, and select **Insert Row**. Select **Save** without changing anything.
 3. Select **Browse Rows** and copy the `apiToken` of the new row. This long token is your password.
-4. Open `https://cleanslate.<tailnet>.ts.net` and log in with the token.
+4. Open `https://clean-slate.<tailnet>.ts.net` and log in with the token.
 
 Repeat these steps to create a profile for another person. Do not share a token: anyone who has it can use that account. To replace a token, edit the `apiToken` of the row in the console.
 
 ## Configuration
 
-- **`HASURA_GRAPHQL_CORS_DOMAIN`.** The origin that may call the API from a browser. The default `*` allows any origin. To restrict it, set the exact address of the web interface, such as `https://cleanslate.<tailnet>.ts.net`. Browsers then block API calls from other origins, and Hasura refuses their websocket connections. Recreate the stack after you change the value.
+- **`HASURA_GRAPHQL_CORS_DOMAIN`.** The origin that may call the API from a browser. The default `*` allows any origin. To restrict it, set the exact address of the web interface, such as `https://clean-slate.<tailnet>.ts.net`. Browsers then block API calls from other origins, and Hasura refuses their websocket connections. Recreate the stack after you change the value.
+
+## Upgrading
+
+This stack moved from `services/cleanslate` to `services/clean-slate`, and the default `SERVICE` changed from `cleanslate` to `clean-slate`. To keep your device, its address, and your data, keep `SERVICE=cleanslate` in your `.env`. [Renamed stacks](../../documentation/renamed-stacks.md) describes how to move a stack that you run in the clone.
 
 ## Links
 

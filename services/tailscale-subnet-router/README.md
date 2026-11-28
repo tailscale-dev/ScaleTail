@@ -6,12 +6,12 @@ This stack runs only the Tailscale container from [the standard setup](../../doc
 
 ## At a glance
 
-| Item           | Value                 |
-| -------------- | --------------------- |
-| Web interface  | None                  |
-| Tailnet device | `subnet-router`       |
-| Image          | `tailscale/tailscale` |
-| Data           | `./ts/state`          |
+| Item           | Value                     |
+| -------------- | ------------------------- |
+| Web interface  | None                      |
+| Tailnet device | `tailscale-subnet-router` |
+| Image          | `tailscale/tailscale`     |
+| Data           | `./ts/state`              |
 
 ## Before you start
 
@@ -27,9 +27,13 @@ Set `SUBNET_ROUTES` in `.env` to the networks that the router should offer, as a
 
 ## First run
 
-1. In the Tailscale admin console, open the **Machines** page and select the `subnet-router` device.
+1. In the Tailscale admin console, open the **Machines** page and select the `tailscale-subnet-router` device.
 2. In the **Subnets** section, select **Edit**. Under **Subnet routes**, select the routes to approve and select **Save**.
 3. Linux devices do not use subnet routes by default. Run `sudo tailscale set --accept-routes` on each Linux device that should use them.
+
+## Upgrading
+
+This stack moved from `services/tailscale-subnet-router-node` to `services/tailscale-subnet-router`, and the default `SERVICE` changed from `subnet-router` to `tailscale-subnet-router`. To keep your device, its address, and your data, keep `SERVICE=subnet-router` in your `.env`. [Renamed stacks](../../documentation/renamed-stacks.md) describes how to move a stack that you run in the clone.
 
 ## Links
 
