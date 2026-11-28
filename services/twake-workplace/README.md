@@ -62,6 +62,7 @@ To use another app, such as `photos` or `notes`, give it a device and install it
 - **A device is named `twakeworkplace-1`.** An older device with the same name is still in your Tailnet. Remove it in the admin console, delete the `./ts/state*` folders, and start the stack again.
 - **`Domain name contains illegal characters`.** The instance name has a hyphen in its first part. Use a `SERVICE` without a hyphen.
 - **The browser shows a certificate error on the first visit.** Wait up to a minute for each device and reload the page. Each of the four devices requests its own certificate.
+- **`instances add` cannot install the apps.** `cozy-stack` downloads them from `apps-registry.cozycloud.cc`. A DNS filter such as AdGuard Home or Pi-hole can block that domain. Allow it in the filter, or uncomment the `dns` block of the `tailscale` service in `compose.yaml` to use the server from `DNS_SERVER`.
 - **The certificate error stays, and the Tailscale log shows `rateLimited`.** Let's Encrypt limits new registrations to 10 per 3 hours for each IP address, and every device that starts without `./ts/state*` uses one, so this stack uses four. Keep the `./ts/state*` folders when you recreate the stack, and retry at the time the log gives.
 
 ## Upgrading
