@@ -31,6 +31,7 @@ ScaleTail writes the name of each stack as its makers write it. The folder of th
 | `services/tailscale-subnet-router-node` | `services/tailscale-subnet-router` | `subnet-router`      | `tailscale-subnet-router` |
 | `services/tandoor`                      | `services/tandoor-recipes`         | `tandoor`            | `tandoor-recipes`         |
 | `services/technitium`                   | `services/technitium-dns-server`   | `technitium`         | `technitium-dns-server`   |
+| `services/cozy`                         | `services/twake-workplace`         | `cozy`               | `twakeworkplace`          |
 
 ## What a new `SERVICE` changes
 

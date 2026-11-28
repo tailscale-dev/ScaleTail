@@ -23,10 +23,13 @@ do not have to fix the rest of a stack that you touch.
 
 2. Update `.env`.
 
-   Set `SERVICE` to the directory name, and set `IMAGE_URL`,
-   `SERVICEPORT`, and the application variables. Define every variable that
-   `compose.yaml` uses, unless it has a default such as `${VAR:-value}`. Put
-   comments on their own line: `VAR= # note` sets `VAR` to `# note`.
+   Set `SERVICE` to the directory name. When the application rejects a hyphen
+   in it, leave the hyphens out, add the directory to `no_hyphen_service` in
+   `.github/scripts/check-service-list.sh`, and document it as a deviation, as
+   for Twake Workplace. Set `IMAGE_URL`, `SERVICEPORT`, and the application
+   variables. Define every variable that `compose.yaml` uses, unless it has a
+   default such as `${VAR:-value}`. Put comments on their own line:
+   `VAR= # note` sets `VAR` to `# note`.
 
    `.env` is published with the repository. Never commit a working auth key,
    password, token, or other credential. Leave each secret empty. When the stack

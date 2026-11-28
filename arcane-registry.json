@@ -326,21 +326,6 @@
       ]
     },
     {
-      "id": "cozy",
-      "name": "Cozy",
-      "description": "Personal cloud (now Twake Workplace) for files, photos, notes, and contacts.",
-      "version": "1.0.0",
-      "author": "ScaleTail",
-      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/cozy/compose.yaml",
-      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/cozy/.env",
-      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/cozy",
-      "content_hash": "013e66f966680a72516fb94077bd11e8166548143e6064f4b47f72ac1ad9a6c3",
-      "tags": [
-        "tailscale",
-        "productivity"
-      ]
-    },
-    {
       "id": "cyberchef",
       "name": "CyberChef",
       "description": "Web app for encoding, decoding, encrypting, compressing, and analyzing data.",
@@ -2186,6 +2171,21 @@
       "tags": [
         "tailscale",
         "tools"
+      ]
+    },
+    {
+      "id": "twake-workplace",
+      "name": "Twake Workplace",
+      "description": "Personal cloud, formerly Cozy, for files, photos, notes, and contacts.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/twake-workplace/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/twake-workplace/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/twake-workplace",
+      "content_hash": "6a09a53bb2dfed9939c890100cc24519448a06f6c7f303428d2bdf8e3f37a80c",
+      "tags": [
+        "tailscale",
+        "productivity"
       ]
     },
     {
