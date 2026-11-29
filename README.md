@@ -244,6 +244,7 @@ Every stack starts from the same [standard setup](documentation/standard-setup.m
 | **changedetection.io** | Monitor that watches web pages and notifies you when their content changes.           | [Details](services/changedetection)   |
 | **Gatus**              | Status page and scheduled health checks for websites and services.                   | [Details](services/gatus)             |
 | **Grafana**            | Dashboards and alerts for metrics, logs, and traces from many data sources.           | [Details](services/grafana)           |
+| **Homelable**          | Canvas that maps your homelab, with network scans and live status checks of devices.  | [Details](services/homelable)         |
 | **Logchef**            | Log analytics interface for logs that already live in ClickHouse or VictoriaLogs.     | [Details](services/logchef)           |
 | **Portracker**         | Port tracker that discovers the services on your systems and maps the ports they use. | [Details](services/portracker)        |
 | **Speedtest Tracker**  | Tool that runs scheduled internet speed tests and charts the results over time.       | [Details](services/speedtest-tracker) |
