@@ -804,6 +804,22 @@
       ]
     },
     {
+      "id": "holyarrs",
+      "name": "HolyArrs",
+      "description": "Manager for shows, movies, and music, from requests and downloads to your library, in one app.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/holyarrs/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/holyarrs/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/holyarrs",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/holyarrs.png",
+      "content_hash": "1ba791a63b516295b0906ed861e7c3fdde65d46c946c293207fca86b45e1cc31",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
       "id": "homarr",
       "name": "Homarr",
       "description": "Dashboard with user accounts that shows live data from the apps you connect.",
@@ -1086,6 +1102,22 @@
       "tags": [
         "tailscale",
         "household"
+      ]
+    },
+    {
+      "id": "kometa",
+      "name": "Kometa",
+      "description": "Tool that builds collections, overlays, and playlists in Plex from a YAML file, on a schedule.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kometa/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kometa/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/kometa",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/kometa.png",
+      "content_hash": "276649e7c2bbf2c92ae663c854ad804b7ffb91ea5f432ce61ebbb3c602a41f66",
+      "tags": [
+        "tailscale",
+        "media"
       ]
     },
     {
@@ -1851,6 +1883,21 @@
       "tags": [
         "tailscale",
         "development"
+      ]
+    },
+    {
+      "id": "sitewatcher",
+      "name": "SiteWatcher",
+      "description": "Monitor for website uptime, response times, and expiring certificates and domains.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/sitewatcher/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/sitewatcher/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/sitewatcher",
+      "content_hash": "ac65d2298f47b9f2792353240830d3b334afabe344b4854587ebd545614fc72d",
+      "tags": [
+        "tailscale",
+        "monitoring"
       ]
     },
     {
