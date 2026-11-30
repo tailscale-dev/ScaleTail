@@ -1,8 +1,8 @@
-# Mail Archiver
+# Mail-Archiver
 
-[Mail Archiver](https://mail-archiver.org/) is an open-source, self-hosted email archiver. It collects mail from IMAP accounts, Microsoft 365, and imported files, and offers full-text search across message metadata and content. Pairing it with Tailscale keeps your email archive off the public internet and reachable only from devices on your Tailnet.
+[Mail-Archiver](https://mail-archiver.org/) is an open-source, self-hosted email archiver. It collects mail from IMAP accounts, Microsoft 365, and imported files, and offers full-text search across message metadata and content. Pairing it with Tailscale keeps your email archive off the public internet and reachable only from devices on your Tailnet.
 
-This stack runs Mail Archiver with a Tailscale sidecar, as described in [the standard setup](../../documentation/standard-setup.md).
+This stack runs Mail-Archiver with a Tailscale sidecar, as described in [the standard setup](../../documentation/standard-setup.md).
 
 ## At a glance
 
@@ -26,13 +26,13 @@ In addition:
 
 ## Deviations from the standard setup
 
-The stack adds a `db` service (container `app-mail-archiver-db`) that runs PostgreSQL, because Mail Archiver keeps its data in a database. The `db` service shares the network namespace of the sidecar, so Mail Archiver reaches it at `127.0.0.1`, and PostgreSQL listens on localhost only.
+The stack adds a `db` service (container `app-mail-archiver-db`) that runs PostgreSQL, because Mail-Archiver keeps its data in a database. The `db` service shares the network namespace of the sidecar, so Mail-Archiver reaches it at `127.0.0.1`, and PostgreSQL listens on localhost only.
 
 ## First run
 
-The first run can take a few seconds while Tailscale issues the certificate. Open the web interface and log in with `APP_USER` and `APP_PW`. Mail Archiver then asks you to change the password. The new one needs at least 10 characters, with an uppercase letter, a lowercase letter, a digit, and a special character.
+The first run can take a few seconds while Tailscale issues the certificate. Open the web interface and log in with `APP_USER` and `APP_PW`. Mail-Archiver then asks you to change the password. The new one needs at least 10 characters, with an uppercase letter, a lowercase letter, a digit, and a special character.
 
 ## Links
 
-- [Mail Archiver documentation](https://github.com/s1t5/mail-archiver/blob/main/doc/index.md)
-- [Mail Archiver source code](https://github.com/s1t5/mail-archiver/)
+- [Mail-Archiver documentation](https://github.com/s1t5/mail-archiver/blob/main/doc/index.md)
+- [Mail-Archiver source code](https://github.com/s1t5/mail-archiver/)

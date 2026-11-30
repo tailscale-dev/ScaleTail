@@ -25,7 +25,7 @@ The application uses `network_mode: service:tailscale` and starts only after the
 
 | Variable      | Purpose                                                                                      |
 | ------------- | -------------------------------------------------------------------------------------------- |
-| `SERVICE`     | Name of the Tailnet device, the containers, and the data folder.                             |
+| `SERVICE`     | Name of the Tailnet device, the containers, and the data folder. Its default is the name of the service directory. |
 | `IMAGE_URL`   | Image of the application.                                                                    |
 | `SERVICEPORT` | Port used by the optional `ports` block. The port for Tailscale Serve is set in `compose.yaml`. |
 | `DNS_SERVER`  | DNS server used by the optional `dns` block.                                                 |

@@ -1,8 +1,8 @@
-# AdGuard Home Sync
+# AdGuardHome sync
 
-[AdGuard Home Sync](https://github.com/bakito/adguardhome-sync) synchronises one AdGuard Home configuration to other instances.
+[AdGuardHome sync](https://github.com/bakito/adguardhome-sync) synchronises one AdGuard Home configuration to other instances.
 
-This stack runs AdGuard Home Sync with a Tailscale sidecar, as described in [the standard setup](../../documentation/standard-setup.md).
+This stack runs AdGuardHome sync with a Tailscale sidecar, as described in [the standard setup](../../documentation/standard-setup.md).
 
 ## At a glance
 
@@ -47,4 +47,4 @@ Earlier versions of this stack had the sample value `password` for `ORIGIN_PASSW
 
 ## Links
 
-- [AdGuard Home Sync documentation and source code](https://github.com/bakito/adguardhome-sync)
+- [AdGuardHome sync documentation and source code](https://github.com/bakito/adguardhome-sync)

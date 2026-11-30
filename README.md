@@ -93,21 +93,21 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 
 | Service                          | Description                                                                             | Link                                             |
 | -------------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------ |
-| **AdGuard Home**                 | DNS server that blocks ads and trackers on every device that uses it.                   | [Details](services/adguardhome)                  |
-| **AdGuard Home Sync**            | Tool that copies the configuration of one AdGuard Home instance to replicas.            | [Details](services/adguardhome-sync)             |
+| **AdGuard Home**                 | DNS server that blocks ads and trackers on every device that uses it.                   | [Details](services/adguard-home)                 |
+| **AdGuardHome sync**             | Tool that copies the configuration of one AdGuard Home instance to replicas.            | [Details](services/adguardhome-sync)             |
 | **Caddy**                        | Web server and reverse proxy with automatic HTTPS.                                      | [Details](services/caddy)                        |
 | **DDNS Updater**                 | Updater that keeps DNS records pointed at your current public IP address.               | [Details](services/ddns-updater)                 |
 | **EdgeWatch**                    | Scanner that watches your internet-facing ports and alerts you when they change.        | [Details](services/edgewatch)                    |
 | **FlareSolverr**                 | Proxy that solves Cloudflare and DDoS-GUARD challenges.                                 | [Details](services/flaresolverr)                 |
 | **Nessus**                       | Vulnerability scanner from Tenable, with the limited free Nessus Essentials license.    | [Details](services/nessus)                       |
 | **NetBox**                       | Network documentation tool for IP addresses, racks, devices, connections, and circuits. | [Details](services/netbox)                       |
-| **Pi-hole**                      | DNS sinkhole that blocks ads and trackers for every device that uses it.                | [Details](services/pihole)                       |
+| **Pi-hole**                      | DNS sinkhole that blocks ads and trackers for every device that uses it.                | [Details](services/pi-hole)                      |
 | **Pocket ID**                    | OpenID Connect provider that signs users in to your services with passkeys.             | [Details](services/pocket-id)                    |
 | **RustDesk Server**              | Your own ID and relay server for RustDesk clients, so they skip the public servers.     | [Details](services/rustdesk-server)              |
-| **Tailscale App Connector Node** | App connector that sends tailnet traffic for chosen domains through this host.          | [Details](services/tailscale-app-connector-node) |
+| **Tailscale App Connector**      | App connector that sends tailnet traffic for chosen domains through this host.          | [Details](services/tailscale-app-connector)      |
 | **Tailscale Exit Node**          | Exit node that routes the internet traffic of other tailnet devices through this host.  | [Details](services/tailscale-exit-node)          |
-| **Tailscale Subnet Router Node** | Subnet router that gives your tailnet access to a local network.                        | [Details](services/tailscale-subnet-router-node) |
-| **Technitium DNS**               | Authoritative and recursive DNS server with ad blocking and your own zones.             | [Details](services/technitium)                   |
+| **Tailscale Subnet Router**      | Subnet router that gives your tailnet access to a local network.                        | [Details](services/tailscale-subnet-router)      |
+| **Technitium DNS Server**        | Authoritative and recursive DNS server with ad blocking and your own zones.             | [Details](services/technitium-dns-server)        |
 | **Traefik**                      | Reverse proxy and load balancer that routes requests to Docker containers by label.     | [Details](services/traefik)                      |
 | **Vaultwarden**                  | Unofficial password manager server for the Bitwarden apps and extensions.               | [Details](services/vaultwarden)                  |
 
@@ -124,17 +124,17 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **FreshRSS**       | RSS and Atom feed reader that uses SQLite, with no separate database server.                         | [Details](services/freshrss)       |
 | **Fusion**         | Lightweight feed reader for RSS, Atom, and JSON feeds, with a Fever API.                             | [Details](services/fusion)         |
 | **HolyArrs**       | Manager for shows, movies, and music, from requests and downloads to your library, in one app.       | [Details](services/holyarrs)       |
-| **Hytale**         | Hytale game server in a community image, for players on your tailnet.                                | [Details](services/hytale)         |
+| **Hytale Server**  | Hytale game server in a community image, for players on your tailnet.                                | [Details](services/hytale-server)  |
 | **ImageMaid**      | Cleaner that removes unused poster and background images from the Plex metadata folder.              | [Details](services/imagemaid)      |
 | **Immich**         | Photo and video library that backs up mobile media, with search and sharing.                         | [Details](services/immich)         |
 | **Jellyfin**       | Media server that organizes and streams your movies, series, and music.                              | [Details](services/jellyfin)       |
 | **Kavita**         | Digital library for comics, manga, and books, with progress synced across devices.                   | [Details](services/kavita)         |
 | **Kometa**         | Tool that builds collections, overlays, and playlists in Plex from a YAML file, on a schedule.       | [Details](services/kometa)         |
 | **MeTube**         | Web UI for yt-dlp that downloads videos and audio from YouTube and other sites.                      | [Details](services/metube)         |
-| **Minecraft**      | Minecraft Java Edition server that players reach over your tailnet.                                  | [Details](services/minecraft)      |
+| **Minecraft Server** | Minecraft Java Edition server that players reach over your tailnet.                                  | [Details](services/minecraft-server) |
 | **Miniflux**       | Minimalist feed reader for RSS, Atom, and JSON feeds, with a PostgreSQL database.                    | [Details](services/miniflux)       |
+| **MusicBrainz Picard** | MusicBrainz tag editor that writes tags and cover art, used in your browser.                         | [Details](services/musicbrainz-picard) |
 | **Navidrome**      | Music server that streams your collection to its web player and Subsonic-compatible apps.            | [Details](services/navidrome)      |
-| **Picard**         | MusicBrainz tag editor that writes tags and cover art, used in your browser.                         | [Details](services/picard)         |
 | **Plex**           | Media server that streams your movies, series, and music to Plex apps; needs a Plex account.         | [Details](services/plex)           |
 | **Posterizarr**    | Poster, background, and title card generator for Plex, Jellyfin, and Emby libraries.                 | [Details](services/posterizarr)    |
 | **Prowlarr**       | Indexer manager for Usenet and torrent trackers, used by apps such as Radarr and Sonarr.             | [Details](services/prowlarr)       |
@@ -146,7 +146,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Slink**          | Image hosting platform that shares uploads through links.                                            | [Details](services/slink)          |
 | **Sonarr**         | Series manager that searches Usenet and BitTorrent for new episodes.                                 | [Details](services/sonarr)         |
 | **Storyteller**    | Platform for reading ebooks with synced audiobook narration.                                         | [Details](services/storyteller)    |
-| **Swing Music**    | Music player and streaming server for your local audio files.                                        | [Details](services/swingmx)        |
+| **Swing Music**    | Music player and streaming server for your local audio files.                                        | [Details](services/swing-music)    |
 | **Tautulli**       | Monitoring tool for Plex Media Server, with viewing history, statistics, and notifications.          | [Details](services/tautulli)       |
 
 ### Productivity and collaboration
@@ -158,7 +158,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Anchor**        | Note-taking app that works offline and syncs notes when you are back online.                   | [Details](services/anchor)        |
 | **BentoPDF**      | PDF toolkit that works in your browser, without uploading files.                               | [Details](services/bentopdf)      |
 | **ClipCascade**   | Server that syncs your clipboard across devices, with end-to-end encryption.                   | [Details](services/clipcascade)   |
-| **Copyparty**     | File server with resumable uploads, browser access, and WebDAV.                                | [Details](services/copyparty)     |
+| **copyparty**     | File server with resumable uploads, browser access, and WebDAV.                                | [Details](services/copyparty)     |
 | **Cozy**          | Personal cloud (now Twake Workplace) for files, photos, notes, and contacts.                   | [Details](services/cozy)          |
 | **Docmost**       | Team wiki with real-time collaborative editing.                                                | [Details](services/docmost)       |
 | **Donetick**      | Task and chore manager for households and small groups.                                        | [Details](services/donetick)      |
@@ -166,37 +166,37 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Eigenfocus**    | Project and task manager with boards, time tracking, and focus tools.                          | [Details](services/eigenfocus)    |
 | **EspoCRM**       | Customer relationship manager for contacts, companies, and sales opportunities.                | [Details](services/espocrm)       |
 | **Excalidraw**    | Virtual whiteboard for sketching diagrams in a hand-drawn style.                               | [Details](services/excalidraw)    |
-| **File Browser**  | Archived. Web file manager for one folder on your server, with no further security fixes.      | [Details](services/filebrowser)   |
+| **File Browser**  | Archived. Web file manager for one folder on your server, with no further security fixes.      | [Details](services/file-browser)  |
 | **flatnotes**     | Note-taking app that stores notes as plain Markdown files, with no database.                   | [Details](services/flatnotes)     |
 | **Formbricks**    | Survey and feedback platform for websites, apps, and links.                                    | [Details](services/formbricks)    |
 | **Ghost**         | Publishing platform for blogs and newsletters.                                                 | [Details](services/ghost)         |
 | **Gokapi**        | File sharing server with links that expire after a number of downloads or days.                | [Details](services/gokapi)        |
-| **Gramps Web**    | Genealogy web app for browsing and editing family trees together.                              | [Details](services/grampsweb)     |
+| **Gramps Web**    | Genealogy web app for browsing and editing family trees together.                              | [Details](services/gramps-web)    |
 | **Haptic**        | Markdown note editor that keeps notes in the browser, not on the server.                       | [Details](services/haptic)        |
-| **Invoice Ninja** | Invoicing app for quotes, invoices, expenses, and payments.                                    | [Details](services/invoiceninja)  |
+| **Invoice Ninja** | Invoicing app for quotes, invoices, expenses, and payments.                                    | [Details](services/invoice-ninja) |
 | **Isley**         | Cannabis grow journal for plants, watering, feeding, harvests, and sensors.                    | [Details](services/isley)         |
-| **Joplin Server** | Sync server for the Joplin note-taking apps, for personal non-commercial use.                  | [Details](services/joplin)        |
+| **Joplin Server** | Sync server for the Joplin note-taking apps, for personal non-commercial use.                  | [Details](services/joplin-server) |
 | **Kaneo**         | Open-source project tracker with boards and tasks, an alternative to Trello and Linear.        | [Details](services/kaneo)         |
 | **Karakeep**      | Bookmark manager that archives links, notes, and images, with full-text search and AI tagging. | [Details](services/karakeep)      |
 | **LanguageTool**  | Grammar and spelling checker server for browser extensions, with no web interface.             | [Details](services/languagetool)  |
 | **linkding**      | Bookmark manager to save, tag, and search links.                                               | [Details](services/linkding)      |
-| **Mail Archiver** | Archives incoming mail and makes it searchable from the browser.                               | [Details](services/mail-archiver) |
+| **Mail-Archiver** | Archives incoming mail and makes it searchable from the browser.                               | [Details](services/mail-archiver) |
 | **Mattermost**    | Team chat platform with channels, direct messages, and integrations.                           | [Details](services/mattermost)    |
 | **Memos**         | Note-taking app for short Markdown notes, shown on a timeline.                                 | [Details](services/memos)         |
 | **Nanote**        | Note-taking app that stores notes as Markdown files in folders.                                | [Details](services/nanote)        |
-| **NextExplorer**  | Web file manager for one folder on your server.                                                | [Details](services/next-explorer) |
+| **NextExplorer**  | Web file manager for one folder on your server.                                                | [Details](services/nextexplorer)  |
 | **Open Notebook** | Alternative to NotebookLM for chatting with your sources using AI.                             | [Details](services/open-notebook) |
 | **Open WebUI**    | Chat interface for AI models, through Ollama or OpenAI-compatible APIs.                        | [Details](services/open-webui)    |
 | **OpenClaw**      | Personal AI assistant that connects agents to your chat apps.                                  | [Details](services/openclaw)      |
 | **OpenCloud**     | File sync and sharing platform with desktop and mobile clients.                                | [Details](services/opencloud)     |
 | **Outline**       | Team wiki and knowledge base with real-time collaborative editing.                             | [Details](services/outline)       |
 | **OxiCloud**      | Self-hosted cloud for files, calendars, and contacts, with WebDAV, CalDAV, and CardDAV.        | [Details](services/oxicloud)      |
-| **Paperless-ngx** | Document management system that turns scans and files into a searchable archive.               | [Details](services/paperless)     |
+| **Paperless-ngx** | Document management system that turns scans and files into a searchable archive.               | [Details](services/paperless-ngx) |
 | **Pingvin Share** | Archived. File sharing platform with links that can expire.                                    | [Details](services/pingvin-share) |
 | **Radicale**      | CalDAV and CardDAV server that syncs calendars, to-do lists, and contacts.                     | [Details](services/radicale)      |
 | **Resilio Sync**  | Peer-to-peer tool that syncs folders between your devices, without a central server.           | [Details](services/resilio-sync)  |
 | **Seafile**       | File sync and sharing platform that stores files in libraries.                                 | [Details](services/seafile)       |
-| **Stirling-PDF**  | PDF toolbox that runs on the server. The free plan covers five users.                          | [Details](services/stirlingpdf)   |
+| **Stirling PDF**  | PDF toolbox that runs on the server. The free plan covers five users.                          | [Details](services/stirling-pdf)  |
 | **SubTrackr**     | Subscription tracker that shows monthly and yearly costs and when each one renews.             | [Details](services/subtrackr)     |
 | **Sure**          | Fork of the archived Maybe finance app, for tracking accounts, investments, and net worth.     | [Details](services/sure)          |
 | **Syncthing**     | Peer-to-peer tool that keeps folders in sync between your devices.                             | [Details](services/syncthing)     |
@@ -214,7 +214,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Homarr**             | Dashboard with user accounts that shows live data from the apps you connect.                | [Details](services/homarr)             |
 | **Homepage**           | Dashboard that you set up in YAML files, with bookmarks and live data from apps and Docker. | [Details](services/homepage)           |
 | **Homer**              | Static start page for your services, set up in one YAML file.                               | [Details](services/homer)              |
-| **NewWallpaperWhoDis** | Wallpaper server that rotates your collection on browsers, tablets, TVs, and dashboards.    | [Details](services/newwallpaperwhodis) |
+| **New Wallpaper Who Dis** | Wallpaper server that rotates your collection on browsers, tablets, TVs, and dashboards.    | [Details](services/new-wallpaper-who-dis) |
 
 ### Development tools
 
@@ -233,11 +233,11 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **GitSave**      | Backup tool for your Git repositories, run on a schedule.                               | [Details](services/gitsave)   |
 | **IT-Tools**     | Online tools for developers and IT staff, such as converters and generators.            | [Details](services/it-tools)  |
 | **Mailpit**      | Email testing tool that captures outgoing mail over SMTP for viewing and debugging.     | [Details](services/mailpit)   |
-| **Node-RED**     | Low-code, flow-based tool for event-driven applications.                                | [Details](services/nodered)   |
+| **Node-RED**     | Low-code, flow-based tool for event-driven applications.                                | [Details](services/node-red)  |
 | **Ollama**       | Runtime for large language models, with an OpenAI-compatible API and no login.          | [Details](services/ollama)    |
 | **Portainer**    | Web interface to manage Docker containers, images, volumes, and networks.               | [Details](services/portainer) |
 | **SearXNG**      | Metasearch engine that combines results from many search services without tracking.     | [Details](services/searxng)   |
-| **Semaphore UI** | Web interface to run Ansible playbooks, Terraform, and scripts, with schedules.         | [Details](services/semaphore) |
+| **Semaphore UI** | Web interface to run Ansible playbooks, Terraform, and scripts, with schedules.         | [Details](services/semaphore-ui) |
 
 ### Monitoring and analytics
 
@@ -245,12 +245,12 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | ---------------------- | ------------------------------------------------------------------------------------- | ------------------------------------- |
 | **Beszel Agent**       | Agent that sends system and Docker stats to a Beszel hub.                             | [Details](services/beszel-agent)      |
 | **Beszel Hub**         | Server monitor with history, Docker stats, and alerts.                                | [Details](services/beszel-hub)        |
-| **changedetection.io** | Monitor that watches web pages and notifies you when their content changes.           | [Details](services/changedetection)   |
+| **changedetection.io** | Monitor that watches web pages and notifies you when their content changes.           | [Details](services/changedetection-io) |
 | **Gatus**              | Status page and scheduled health checks for websites and services.                   | [Details](services/gatus)             |
 | **Grafana**            | Dashboards and alerts for metrics, logs, and traces from many data sources.           | [Details](services/grafana)           |
 | **Homelable**          | Canvas that maps your homelab, with network scans and live status checks of devices.  | [Details](services/homelable)         |
 | **Logchef**            | Log analytics interface for logs that already live in ClickHouse or VictoriaLogs.     | [Details](services/logchef)           |
-| **Portracker**         | Port tracker that discovers the services on your systems and maps the ports they use. | [Details](services/portracker)        |
+| **portracker**         | Port tracker that discovers the services on your systems and maps the ports they use. | [Details](services/portracker)        |
 | **SiteWatcher**        | Monitor for website uptime, response times, and expiring certificates and domains.    | [Details](services/sitewatcher)       |
 | **Speedtest Tracker**  | Tool that runs scheduled internet speed tests and charts the results over time.       | [Details](services/speedtest-tracker) |
 | **Umami**              | Web analytics that uses no cookies and collects no personal data.                     | [Details](services/umami)             |
@@ -271,10 +271,10 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Gotify**         | Push notification server that shows messages from your scripts in its web interface and Android app. | [Details](services/gotify)         |
 | **Hemmelig**       | Archived. Encrypted secret sharing by link, with secrets deleted after reading or on expiry.         | [Details](services/hemmelig)       |
 | **Homebox**        | Home inventory for items, with location, quantity, warranty, and purchase details.                   | [Details](services/homebox)        |
-| **Kasm**           | Platform that streams desktops and apps to your browser, each in a container.                        | [Details](services/kasm)           |
+| **Kasm Workspaces** | Platform that streams desktops and apps to your browser, each in a container.                        | [Details](services/kasm-workspaces) |
 | **LibreTranslate** | Machine translation service with a web interface and an API, running on your own server.             | [Details](services/libretranslate) |
-| **LubeLogger**     | Tracker for vehicle maintenance and fuel use.                                                        | [Details](services/lube-logger)    |
-| **Mini QR**        | Web app to create, style, and scan QR codes.                                                         | [Details](services/miniqr)         |
+| **LubeLogger**     | Tracker for vehicle maintenance and fuel use.                                                        | [Details](services/lubelogger)     |
+| **Mini QR**        | Web app to create, style, and scan QR codes.                                                         | [Details](services/mini-qr)        |
 | **ntfy**           | Notification service that lets scripts and apps push messages to phones and browsers over HTTP.      | [Details](services/ntfy)           |
 | **Tracktor**       | Tracker for vehicle fuel use, maintenance, insurance, and documents, with renewal dates.             | [Details](services/tracktor)       |
 | **Transmute**      | Converter and compressor for images, video, audio, and documents, with a web UI and API.             | [Details](services/transmute)      |
@@ -283,11 +283,11 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 
 | Service             | Description                                                                         | Link                           |
 | ------------------- | ----------------------------------------------------------------------------------- | ------------------------------ |
-| **Clean Slate**     | Calorie tracker for food, recipes, and exercise.                                    | [Details](services/cleanslate) |
+| **Clean Slate**     | Calorie tracker for food, recipes, and exercise.                                    | [Details](services/clean-slate) |
 | **KitchenOwl**      | Grocery list and recipe manager for households, with meal planning and expenses.    | [Details](services/kitchenowl) |
 | **Mealie**          | Recipe manager and meal planner with shopping lists and imports from web addresses. | [Details](services/mealie)     |
 | **openGym**         | Gym and body-weight tracker for routines and workouts.                              | [Details](services/opengym)    |
-| **Tandoor Recipes** | Recipe manager and meal planner with shopping lists.                                | [Details](services/tandoor)    |
+| **Tandoor Recipes** | Recipe manager and meal planner with shopping lists.                                | [Details](services/tandoor-recipes) |
 
 ## Update a stack
 
@@ -308,7 +308,7 @@ git stash pop
 
 If `git stash pop` reports a conflict in `.env`, open the file, keep your values, delete the `<<<<<<<`, `=======`, and `>>>>>>>` lines, then run `git reset` and `git stash drop`.
 
-Before you restart the stack, read the "Upgrading" section of the service README, if it has one.
+Before you restart the stack, read the "Upgrading" section of the service README, if it has one. When a stack moved to a new folder, follow [Renamed stacks](documentation/renamed-stacks.md) instead.
 
 ## Keep your changes out of the clone
 
@@ -400,6 +400,7 @@ Funnel is in beta and listens only on ports 443, 8443, and 10000. It requires Ma
 In this repository:
 
 - [The standard ScaleTail setup](documentation/standard-setup.md)
+- [Renamed stacks](documentation/renamed-stacks.md)
 - [Free up port 53 on the Docker host](documentation/free-up-port-53.md)
 - [Install Tailscale on an OpenPLi set-top box (without Docker)](documentation/tailscale-on-arm.md)
 
