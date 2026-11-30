@@ -34,7 +34,7 @@ ScaleTail is a collection of ready-to-run [Docker Compose](https://docs.docker.c
 
 ## Featured by Tailscale
 
-In this video from the Tailscale YouTube channel, [Alex](https://github.com/ironicbadger) deploys a ScaleTail service in under 10 minutes.
+In this video from the Tailscale [YouTube](https://grokipedia.com/page/YouTube) channel, [Alex](https://github.com/ironicbadger) deploys a ScaleTail service in under 10 minutes.
 
 [![Watch "We got self-hosted apps for days with ScaleTail"](https://img.youtube.com/vi/ZoEZ7oHA7Gg/maxresdefault.jpg)](https://www.youtube.com/watch?v=ZoEZ7oHA7Gg)
 
@@ -42,8 +42,8 @@ In this video from the Tailscale YouTube channel, [Alex](https://github.com/iron
 
 You need:
 
-- A Linux host with [Docker Engine](https://docs.docker.com/engine/install/), Docker Compose 2.23.1 or later, and [Git](https://git-scm.com/). Check the Compose version with `docker compose version`.
-- [MagicDNS](https://tailscale.com/docs/features/magicdns) and [HTTPS certificates](https://tailscale.com/docs/how-to/set-up-https-certificates) enabled for your tailnet, on the [DNS](https://console.tailscale.com/admin/dns) page of the admin console. Without them, the `https://` address of a stack does not work. With HTTPS enabled, device names appear in public certificate transparency logs.
+- A [Linux](https://grokipedia.com/page/Linux) host with [Docker Engine](https://docs.docker.com/engine/install/), Docker Compose 2.23.1 or later, and [Git](https://git-scm.com/). Check the Compose version with `docker compose version`.
+- [MagicDNS](https://tailscale.com/docs/features/magicdns) and [HTTPS certificates](https://tailscale.com/docs/how-to/set-up-https-certificates) enabled for your tailnet, on the [DNS](https://console.tailscale.com/admin/dns) page of the admin console. Without them, the `https://` address of a stack does not work. With HTTPS enabled, device names appear in public [certificate transparency](https://grokipedia.com/page/Certificate_Transparency) logs.
 
 1. **Create an auth key** on the [Keys](https://console.tailscale.com/admin/settings/keys) page of the admin console.
 
@@ -85,6 +85,8 @@ You need:
 
 Every stack starts from the same [standard setup](documentation/standard-setup.md), which explains the containers, the tailnet address, the data folders, and the settings in `.env`.
 
+If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also create most stacks from its web interface, without a clone of this repository.
+
 ## Available configurations
 
 ### Networking and security
@@ -121,11 +123,13 @@ Every stack starts from the same [standard setup](documentation/standard-setup.m
 | **Configarr**      | Tool that applies YAML settings and TRaSH Guides profiles to Radarr and Sonarr, then exits.          | [Details](services/configarr)      |
 | **FreshRSS**       | RSS and Atom feed reader that uses SQLite, with no separate database server.                         | [Details](services/freshrss)       |
 | **Fusion**         | Lightweight feed reader for RSS, Atom, and JSON feeds, with a Fever API.                             | [Details](services/fusion)         |
+| **HolyArrs**       | Manager for shows, movies, and music, from requests and downloads to your library, in one app.       | [Details](services/holyarrs)       |
 | **Hytale**         | Hytale game server in a community image, for players on your tailnet.                                | [Details](services/hytale)         |
 | **ImageMaid**      | Cleaner that removes unused poster and background images from the Plex metadata folder.              | [Details](services/imagemaid)      |
 | **Immich**         | Photo and video library that backs up mobile media, with search and sharing.                         | [Details](services/immich)         |
 | **Jellyfin**       | Media server that organizes and streams your movies, series, and music.                              | [Details](services/jellyfin)       |
 | **Kavita**         | Digital library for comics, manga, and books, with progress synced across devices.                   | [Details](services/kavita)         |
+| **Kometa**         | Tool that builds collections, overlays, and playlists in Plex from a YAML file, on a schedule.       | [Details](services/kometa)         |
 | **MeTube**         | Web UI for yt-dlp that downloads videos and audio from YouTube and other sites.                      | [Details](services/metube)         |
 | **Minecraft**      | Minecraft Java Edition server that players reach over your tailnet.                                  | [Details](services/minecraft)      |
 | **Miniflux**       | Minimalist feed reader for RSS, Atom, and JSON feeds, with a PostgreSQL database.                    | [Details](services/miniflux)       |
@@ -247,6 +251,7 @@ Every stack starts from the same [standard setup](documentation/standard-setup.m
 | **Homelable**          | Canvas that maps your homelab, with network scans and live status checks of devices.  | [Details](services/homelable)         |
 | **Logchef**            | Log analytics interface for logs that already live in ClickHouse or VictoriaLogs.     | [Details](services/logchef)           |
 | **Portracker**         | Port tracker that discovers the services on your systems and maps the ports they use. | [Details](services/portracker)        |
+| **SiteWatcher**        | Monitor for website uptime, response times, and expiring certificates and domains.    | [Details](services/sitewatcher)       |
 | **Speedtest Tracker**  | Tool that runs scheduled internet speed tests and charts the results over time.       | [Details](services/speedtest-tracker) |
 | **Umami**              | Web analytics that uses no cookies and collects no personal data.                     | [Details](services/umami)             |
 | **Uptime Kuma**        | Monitor for websites and services that alerts you when they go down.                  | [Details](services/uptime-kuma)       |
@@ -364,7 +369,7 @@ Every stack has two containers that share one network: a Tailscale container and
 
 ### Serve: your tailnet only
 
-1. A device in your tailnet opens `https://<service>.<tailnet>.ts.net`. The traffic travels through Tailscale, encrypted by WireGuard.
+1. A device in your tailnet opens `https://<service>.<tailnet>.ts.net`. The traffic travels through Tailscale, encrypted by [WireGuard](https://grokipedia.com/page/WireGuard).
 2. The Tailscale container receives it on port 443 and ends the HTTPS connection with a certificate for that name.
 3. Serve forwards the request to the application. Both containers share one network namespace, so the application is at `127.0.0.1` and its internal port, for example `127.0.0.1:80`.
 

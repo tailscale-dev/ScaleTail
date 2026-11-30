@@ -20,6 +20,8 @@ ScaleTail is a collection of Docker Compose stacks. Each directory in `services/
 ## Files that change together
 
 - Add, rename, or remove a service: the `services/<name>/` directory and its row in the root `README.md`. Insert a new row in alphabetical order by the bold name, ignoring case and with a space before any letter, and leave the other rows alone.
+- Change a service or the root `README.md`: also `arcane-registry.json`, the template registry for [Arcane](services/arcane/README.md#scaletail-templates). It takes the name, description, and category of each stack from its row in the root `README.md`, and the icon from the `x-arcane` block in `compose.yaml`. Rebuild it from the repository root after `git add` with `python3 .github/scripts/build-arcane-registry.py`, and commit it when it changed. CI fails while it is out of date.
+- Add a service: set the `x-arcane` icon to the PNG link of the service on [selfh.st/icons](https://selfh.st/icons), and check that the link opens. Remove the block when selfh.st has no icon.
 - Make existing users act, such as with a new required secret, a moved volume, or a changed `SERVICE`: add an "Upgrading" section to the service README. `SERVICE` also names the Tailnet device, the containers, and most data folders.
 - Change the template: also update `documentation/standard-setup.md` and `CONTRIBUTING.md` where they describe the same setting. Validate it from `templates/service-template/` with `SERVICE=dummy IMAGE_URL=dummy docker compose config --quiet`, because the template leaves both values empty.
 
@@ -49,6 +51,8 @@ git diff --check origin/main
 ```
 
 Without `uv`, download that version from the [rumdl releases](https://github.com/rvben/rumdl/releases) and run `rumdl check --config .markdownlint.yml .`.
+
+Rebuild `arcane-registry.json` with `python3 .github/scripts/build-arcane-registry.py`, and commit it when it changed.
 
 Lint the whole tree, because renaming a service breaks a link in the root `README.md`. `git diff --check origin/main` also covers staged and committed changes, but not untracked files, so stage new files first. In a fork, compare with the `main` branch of this repository instead, for example `upstream/main`.
 
