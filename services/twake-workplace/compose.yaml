@@ -7,7 +7,7 @@ configs:
           {"Handlers":{"/":
           {"Proxy":"http://127.0.0.1:8080"}}}},
       "AllowFunnel":{"$${TS_CERT_DOMAIN}:443":false}}
-  # Serve configuration of the app devices: forwards to cozy-stack in the network of the main device.
+  # Serve configuration of the app devices: forwards to cozy-stack, the server of Twake Workplace, in the network of the main device.
   ts-serve-app:
     content: |
       {"TCP":{"443":{"HTTPS":true}},

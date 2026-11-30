@@ -159,7 +159,6 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **BentoPDF**      | PDF toolkit that works in your browser, without uploading files.                               | [Details](services/bentopdf)      |
 | **ClipCascade**   | Server that syncs your clipboard across devices, with end-to-end encryption.                   | [Details](services/clipcascade)   |
 | **copyparty**     | File server with resumable uploads, browser access, and WebDAV.                                | [Details](services/copyparty)     |
-| **Cozy**          | Personal cloud (now Twake Workplace) for files, photos, notes, and contacts.                   | [Details](services/cozy)          |
 | **Docmost**       | Team wiki with real-time collaborative editing.                                                | [Details](services/docmost)       |
 | **Donetick**      | Task and chore manager for households and small groups.                                        | [Details](services/donetick)      |
 | **DumbDo**        | To-do list app that keeps its lists in one file, with no database.                             | [Details](services/dumbdo)        |
@@ -200,6 +199,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **SubTrackr**     | Subscription tracker that shows monthly and yearly costs and when each one renews.             | [Details](services/subtrackr)     |
 | **Sure**          | Fork of the archived Maybe finance app, for tracking accounts, investments, and net worth.     | [Details](services/sure)          |
 | **Syncthing**     | Peer-to-peer tool that keeps folders in sync between your devices.                             | [Details](services/syncthing)     |
+| **Twake Workplace** | Personal cloud, formerly Cozy, for files, photos, notes, and contacts.                         | [Details](services/twake-workplace) |
 | **Vikunja**       | To-do and project app with lists, boards, and Gantt charts.                                    | [Details](services/vikunja)       |
 | **Wallabag**      | Read-it-later app that saves web pages as articles.                                            | [Details](services/wallabag)      |
 | **Wallos**        | Subscription tracker with payment reminders and budgets.                                       | [Details](services/wallos)        |

@@ -54,7 +54,10 @@ done < <(sort <<<"$links" | uniq -d)
 # Names (AGENTS.md, "Files that change together"): the bold name of a row is
 # the name as its makers write it and the title of the service README. The
 # directory and SERVICE in .env are that name in lowercase, with a hyphen
-# between the words and for every other character.
+# between the words and for every other character. A stack whose application
+# rejects a hyphen in SERVICE uses the directory name without hyphens instead,
+# and documents it under "Deviations from the standard setup".
+no_hyphen_service="twake-workplace"
 while IFS=$'\t' read -r name dir; do
   slug=$(tr '[:upper:]' '[:lower:]' <<<"$name" | sed -E 's/[^a-z0-9]+/-/g; s/^-+//; s/-+$//')
   if [ "$dir" != "$slug" ]; then
@@ -63,8 +66,16 @@ while IFS=$'\t' read -r name dir; do
   fi
   [ -d "services/${dir}" ] || continue
   service=$(sed -nE 's/^SERVICE=([^ #]*).*/\1/p' "services/${dir}/.env" 2>/dev/null | head -n 1)
-  if [ "$service" != "$dir" ]; then
-    echo "::error file=services/${dir}/.env::SERVICE must be ${dir}, the name of the directory, not ${service:-empty}"
+  expected=$dir
+  what="the name of the directory"
+  case " $no_hyphen_service " in
+    *" $dir "*)
+      expected=${dir//-/}
+      what="the name of the directory without hyphens"
+      ;;
+  esac
+  if [ "$service" != "$expected" ]; then
+    echo "::error file=services/${dir}/.env::SERVICE must be ${expected}, ${what}, not ${service:-empty}"
     status=1
   fi
   title=$(sed -nE '1s/^# //p' "services/${dir}/README.md" 2>/dev/null)
