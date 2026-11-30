@@ -78,9 +78,9 @@ services/copyparty/config/
 services/jellyfin/media/
 services/metube/downloads/
 services/netbox/netbox/
-services/newwallpaperwhodis/data/
-services/newwallpaperwhodis/wallpapers/
-services/next-explorer/cache/
-services/next-explorer/config/
+services/new-wallpaper-who-dis/data/
+services/new-wallpaper-who-dis/wallpapers/
+services/nextexplorer/cache/
+services/nextexplorer/config/
 services/seafile/db/
 services/sure/backups/

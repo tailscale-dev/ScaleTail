@@ -14,11 +14,16 @@ do not have to fix the rest of a stack that you touch.
    cp -R templates/service-template services/my-service
    ```
 
-   This command includes the hidden `.env` file. Use a lowercase directory name.
+   This command includes the hidden `.env` file. Write the name of the service
+   as its makers write it, such as "Pi-hole" or "copyparty", and name the
+   directory after it in lowercase, with a hyphen between the words and for
+   every other character, such as `pi-hole`, `uptime-kuma`, or
+   `changedetection-io`. CI checks that the directory matches the name in the
+   root `README.md`.
 
 2. Update `.env`.
 
-   Set `SERVICE`, usually to the directory name, and set `IMAGE_URL`,
+   Set `SERVICE` to the directory name, and set `IMAGE_URL`,
    `SERVICEPORT`, and the application variables. Define every variable that
    `compose.yaml` uses, unless it has a default such as `${VAR:-value}`. Put
    comments on their own line: `VAR= # note` sets `VAR` to `# note`.
@@ -154,8 +159,10 @@ do not have to fix the rest of a stack that you touch.
 
 7. Add the service to the correct category in the root `README.md`.
 
-   Insert the row in alphabetical order of the bold name, ignoring case. A
-   space sorts before a letter, so "Open WebUI" comes before "OpenClaw".
+   Write the bold name as the makers write it, and use the same name as the
+   title of the service README. Insert the row in alphabetical order of the
+   bold name, ignoring case. A space sorts before a letter, so "Open WebUI"
+   comes before "OpenClaw".
 
 8. Rebuild the Arcane template registry from the repository root, after
    `git add`, and commit `arcane-registry.json`:

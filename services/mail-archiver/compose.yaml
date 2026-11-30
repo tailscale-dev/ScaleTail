@@ -85,7 +85,7 @@ services:
       db:
         condition: service_healthy
     healthcheck:
-      test: ["CMD", "pgrep", "-f", "MailArchiver.dll"] # Check if the Mail Archiver process is running; the image has no HTTP client
+      test: ["CMD", "pgrep", "-f", "MailArchiver.dll"] # Check if the Mail-Archiver process is running; the image has no HTTP client
       interval: 1m # How often to perform the check
       timeout: 10s # Time to wait for the check to succeed
       retries: 3 # Number of retries before marking as unhealthy
