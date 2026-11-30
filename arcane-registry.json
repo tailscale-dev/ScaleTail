@@ -1,0 +1,2256 @@
+{
+  "$schema": "https://registry.getarcane.app/schema.json",
+  "name": "ScaleTail",
+  "description": "Self-hosted applications that join your tailnet through a Tailscale sidecar.",
+  "version": "1.0.0",
+  "author": "ScaleTail",
+  "url": "https://github.com/tailscale-dev/ScaleTail",
+  "templates": [
+    {
+      "id": "actual-budget",
+      "name": "Actual Budget",
+      "description": "Personal finance app for budgeting.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/actual-budget/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/actual-budget/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/actual-budget",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/actual-budget.png",
+      "content_hash": "4d4fb29ea0da03eb2d2280fe9d35eb8ba9728afefd4c1814fedd28522dc9464f",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "adguardhome",
+      "name": "AdGuard Home",
+      "description": "DNS server that blocks ads and trackers on every device that uses it.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/adguardhome/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/adguardhome/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/adguardhome",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/adguard-home.png",
+      "content_hash": "19e0fcc2db4d5448b883c284695ade8504d5235c4960843989f088c5631b94c4",
+      "tags": [
+        "tailscale",
+        "networking"
+      ]
+    },
+    {
+      "id": "adguardhome-sync",
+      "name": "AdGuard Home Sync",
+      "description": "Tool that copies the configuration of one AdGuard Home instance to replicas.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/adguardhome-sync/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/adguardhome-sync/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/adguardhome-sync",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/adguardhome-sync.png",
+      "content_hash": "3f3e245972b06f03f3c731a08ee73f39a2c7f218bddfec845babca6bff147d55",
+      "tags": [
+        "tailscale",
+        "networking"
+      ]
+    },
+    {
+      "id": "affine",
+      "name": "AFFiNE",
+      "description": "Workspace for documents, whiteboards, and databases.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/affine/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/affine/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/affine",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/affine.png",
+      "content_hash": "9583b4dc87a30e7cb0fbfcc0842b1e6ea1e69e00c5579eb0dab56c956c2c1917",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "anchor",
+      "name": "Anchor",
+      "description": "Note-taking app that works offline and syncs notes when you are back online.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/anchor/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/anchor/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/anchor",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/anchor-notes.png",
+      "content_hash": "ac5e9963d335691de86e284ddd99fe737a80022b15b69ada2f66481937c4b9ed",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "artisttrackarr",
+      "name": "ArtistTrackarr",
+      "description": "Tracker for new albums, EPs, singles, and compilations from Spotify.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/artisttrackarr/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/artisttrackarr/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/artisttrackarr",
+      "content_hash": "4d59e8310975bc979e2bf10eb9235d90eaa7cda099b7761e54b9c879b287df44",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "audiobookshelf",
+      "name": "Audiobookshelf",
+      "description": "Server for audiobooks and podcasts, with playback progress synced across devices.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/audiobookshelf/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/audiobookshelf/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/audiobookshelf",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/audiobookshelf.png",
+      "content_hash": "acf5e5420ffb38fab88f147b6fa12ff50dc8d308f18260ba1f1e78e702c32298",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "audiomuse-ai",
+      "name": "AudioMuse-AI",
+      "description": "Tool that analyzes your music library and builds playlists for your media server.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/audiomuse-ai/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/audiomuse-ai/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/audiomuse-ai",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/audiomuse-ai.png",
+      "content_hash": "0cb3ec58cc365d20a1c5adf9d1a7e7167fb05de4ca1f5ade7451eecdeffe1c0e",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "bazarr",
+      "name": "Bazarr",
+      "description": "Subtitle manager for movies and series in Radarr and Sonarr.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/bazarr/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/bazarr/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/bazarr",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/bazarr.png",
+      "content_hash": "5c289f2ca18528222ec675d58e999e6c9b8d6deec6d0e723cab02b6a273b308e",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "bentopdf",
+      "name": "BentoPDF",
+      "description": "PDF toolkit that works in your browser, without uploading files.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/bentopdf/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/bentopdf/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/bentopdf",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/bentopdf.png",
+      "content_hash": "5be9ec529a009143519630eae4fbdcb62dda3e8472a56d7a4ad414171c235da1",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "beszel-agent",
+      "name": "Beszel Agent",
+      "description": "Agent that sends system and Docker stats to a Beszel hub.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/beszel-agent/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/beszel-agent/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/beszel-agent",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/beszel.png",
+      "content_hash": "29465d65940dad99302401a3033ed514c156de9641240bfd5a7fa8dcc80b754b",
+      "tags": [
+        "tailscale",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "beszel-hub",
+      "name": "Beszel Hub",
+      "description": "Server monitor with history, Docker stats, and alerts.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/beszel-hub/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/beszel-hub/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/beszel-hub",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/beszel.png",
+      "content_hash": "26d12c0362cea8ada9518cf113a7fbb0219e242ddf457a04c9472017bfcab1f6",
+      "tags": [
+        "tailscale",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "booklore",
+      "name": "BookLore",
+      "description": "Book manager and browser reader, with Kobo and KOReader sync. In maintenance mode.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/booklore/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/booklore/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/booklore",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/booklore.png",
+      "content_hash": "fae0500769f921ecc597af18fac4f230ce7ce510e707c5e86ed749bd2723ede2",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "changedetection",
+      "name": "changedetection.io",
+      "description": "Monitor that watches web pages and notifies you when their content changes.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/changedetection/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/changedetection/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/changedetection",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/changedetection.png",
+      "content_hash": "6b571f0c1607bc68d5b13a8466fabaf7188f98b94b53bde0244c2c5521ccc41a",
+      "tags": [
+        "tailscale",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "cleanslate",
+      "name": "Clean Slate",
+      "description": "Calorie tracker for food, recipes, and exercise.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/cleanslate/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/cleanslate/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/cleanslate",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/clean-slate.png",
+      "content_hash": "ce4593b3adac85c1e15b5bb0f2cdcd1e73f822b170c1252d0d633f428a219a41",
+      "tags": [
+        "tailscale",
+        "household"
+      ]
+    },
+    {
+      "id": "clipcascade",
+      "name": "ClipCascade",
+      "description": "Server that syncs your clipboard across devices, with end-to-end encryption.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/clipcascade/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/clipcascade/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/clipcascade",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/clipcascade.png",
+      "content_hash": "b4b9a512c76982ebcf0ca3834d6f3400fa829559069f1225c05aaf7f9b547f54",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "coder",
+      "name": "Coder",
+      "description": "Platform for development environments and AI coding agents, from Terraform.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/coder/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/coder/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/coder",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/coder.png",
+      "content_hash": "42b1b88f8e8936711c153a98ff2051285754a8c7e7b4218a95dd197ea85ba17f",
+      "tags": [
+        "tailscale",
+        "development"
+      ]
+    },
+    {
+      "id": "configarr",
+      "name": "Configarr",
+      "description": "Tool that applies YAML settings and TRaSH Guides profiles to Radarr and Sonarr, then exits.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/configarr/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/configarr/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/configarr",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/configarr.png",
+      "content_hash": "a2ed29b43c52020863cf905bb9d95709dd84bc168920e1ecf5b03e8571b54953",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "convertx",
+      "name": "ConvertX",
+      "description": "Web file converter for more than a thousand formats.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/convertx/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/convertx/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/convertx",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/convertx.png",
+      "content_hash": "abe8cb4574d51d38bf0fe8522c0676e24bd71cfbe6b449dd92c4a96c70941881",
+      "tags": [
+        "tailscale",
+        "tools"
+      ]
+    },
+    {
+      "id": "copyparty",
+      "name": "Copyparty",
+      "description": "File server with resumable uploads, browser access, and WebDAV.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/copyparty/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/copyparty/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/copyparty",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/copyparty.png",
+      "content_hash": "0cdf50bf6ea3707924b9619aec01d95618c709f80fd880e0e6f25dab13dad31a",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "cozy",
+      "name": "Cozy",
+      "description": "Personal cloud (now Twake Workplace) for files, photos, notes, and contacts.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/cozy/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/cozy/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/cozy",
+      "content_hash": "013e66f966680a72516fb94077bd11e8166548143e6064f4b47f72ac1ad9a6c3",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "cyberchef",
+      "name": "CyberChef",
+      "description": "Web app for encoding, decoding, encrypting, compressing, and analyzing data.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/cyberchef/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/cyberchef/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/cyberchef",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/cyberchef.png",
+      "content_hash": "4627018f0c979ae81318c0191c127b3c16952a530cf94753ed2ecb4d0d6c1a21",
+      "tags": [
+        "tailscale",
+        "development"
+      ]
+    },
+    {
+      "id": "ddns-updater",
+      "name": "DDNS Updater",
+      "description": "Updater that keeps DNS records pointed at your current public IP address.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/ddns-updater/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/ddns-updater/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/ddns-updater",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/ddns-updater.png",
+      "content_hash": "ddbc8eb36b644d7e2ec4d2b1f897ba5ae4ec2c0f1b62cb4efbbddc91b27a494b",
+      "tags": [
+        "tailscale",
+        "networking"
+      ]
+    },
+    {
+      "id": "dockge",
+      "name": "Dockge",
+      "description": "Web interface to manage Docker Compose stacks.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dockge/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dockge/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/dockge",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/dockge.png",
+      "content_hash": "fdf36bc76e032ea56725ae6b298798dba3f98c738114d157021eadda55f9b818",
+      "tags": [
+        "tailscale",
+        "development"
+      ]
+    },
+    {
+      "id": "dockhand",
+      "name": "Dockhand",
+      "description": "Docker manager for local and remote hosts, free for home use.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dockhand/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dockhand/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/dockhand",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/dockhand.png",
+      "content_hash": "c6c66f95707bb6861582dde3ae6e99a9e65d433b02a5fd419c58cb8c4b27a3b1",
+      "tags": [
+        "tailscale",
+        "development"
+      ]
+    },
+    {
+      "id": "docmost",
+      "name": "Docmost",
+      "description": "Team wiki with real-time collaborative editing.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/docmost/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/docmost/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/docmost",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/docmost.png",
+      "content_hash": "d1b5c5d61ca60bfe491d5dee191347df0ddae117e120500ee5031643d0a309b8",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "donetick",
+      "name": "Donetick",
+      "description": "Task and chore manager for households and small groups.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/donetick/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/donetick/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/donetick",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/donetick.png",
+      "content_hash": "9348a26fc1960d95416756e05fd40cda265cb74fabde25a733be87f9964d86c0",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "dumbdo",
+      "name": "DumbDo",
+      "description": "To-do list app that keeps its lists in one file, with no database.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dumbdo/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dumbdo/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/dumbdo",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/dumbdo.png",
+      "content_hash": "25b62c1dc55ab8335753b329ab88dce8d79e02537e62b8c20dcab8878ef027a2",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "eigenfocus",
+      "name": "Eigenfocus",
+      "description": "Project and task manager with boards, time tracking, and focus tools.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/eigenfocus/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/eigenfocus/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/eigenfocus",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/eigenfocus.png",
+      "content_hash": "958e6da953b72436b182fd56bbd5fd4c086cd677329002bd060f51c7718ea649",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "espocrm",
+      "name": "EspoCRM",
+      "description": "Customer relationship manager for contacts, companies, and sales opportunities.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/espocrm/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/espocrm/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/espocrm",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/espocrm.png",
+      "content_hash": "73fed1ccb735fda4421bc29fa4aafc37a6de8cecb05ff479998cd1f8cb2d8fb0",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "excalidraw",
+      "name": "Excalidraw",
+      "description": "Virtual whiteboard for sketching diagrams in a hand-drawn style.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/excalidraw/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/excalidraw/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/excalidraw",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/excalidraw.png",
+      "content_hash": "b58c5da6fbadcfbf34cdfbc1709d0becee02e27d493aebcc33a39fe929fb029c",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "filebrowser",
+      "name": "File Browser",
+      "description": "Archived. Web file manager for one folder on your server, with no further security fixes.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/filebrowser/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/filebrowser/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/filebrowser",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/file-browser.png",
+      "content_hash": "c7a4043516a0be80d0ca8e3eeaa856dd9baaa9c510c19312895bb6e3973019c0",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "flaresolverr",
+      "name": "FlareSolverr",
+      "description": "Proxy that solves Cloudflare and DDoS-GUARD challenges.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/flaresolverr/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/flaresolverr/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/flaresolverr",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/flaresolverr.png",
+      "content_hash": "85131357c557693f8e3662780c21f8520a0a268446629a5df5be997e73f61fb2",
+      "tags": [
+        "tailscale",
+        "networking"
+      ]
+    },
+    {
+      "id": "flatnotes",
+      "name": "flatnotes",
+      "description": "Note-taking app that stores notes as plain Markdown files, with no database.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/flatnotes/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/flatnotes/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/flatnotes",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/flatnotes.png",
+      "content_hash": "3835d345746d9c3a78dfb68db22afbaa4fb6e653b0061a77a649769252256731",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "forgejo",
+      "name": "Forgejo",
+      "description": "Community-governed fork of Gitea.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/forgejo/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/forgejo/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/forgejo",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/forgejo.png",
+      "content_hash": "04c61fc61542be511dafaabfb4ccd1960f6098557e9faefff0039161ba7c3a21",
+      "tags": [
+        "tailscale",
+        "development"
+      ]
+    },
+    {
+      "id": "formbricks",
+      "name": "Formbricks",
+      "description": "Survey and feedback platform for websites, apps, and links.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/formbricks/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/formbricks/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/formbricks",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/formbricks.png",
+      "content_hash": "3cf66fd89ed2ff4a1ac5b7488cf634787f938ef039c43788a9f954ba46ac567c",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "fossflow",
+      "name": "FossFLOW",
+      "description": "Tool for drawing isometric infrastructure diagrams.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/fossflow/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/fossflow/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/fossflow",
+      "content_hash": "c8174fee5731f323582d158da30a26c47aaa0383ce18cb333b2b3cddee3e5fec",
+      "tags": [
+        "tailscale",
+        "development"
+      ]
+    },
+    {
+      "id": "freshrss",
+      "name": "FreshRSS",
+      "description": "RSS and Atom feed reader that uses SQLite, with no separate database server.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/freshrss/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/freshrss/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/freshrss",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/freshrss.png",
+      "content_hash": "b3a0d34a3ea6e683b71aba83fe992293b939eeb422c924757856b57f0af74b8f",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "frigate",
+      "name": "Frigate",
+      "description": "Network video recorder with real-time AI object detection for IP cameras, using an optional GPU or accelerator.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/frigate/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/frigate/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/frigate",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/frigate.png",
+      "content_hash": "f52b67542a10927a922a8b4eb41bc9258578170644a8413e85326f600e61eec4",
+      "tags": [
+        "tailscale",
+        "home-automation"
+      ]
+    },
+    {
+      "id": "fusion",
+      "name": "Fusion",
+      "description": "Lightweight feed reader for RSS, Atom, and JSON feeds, with a Fever API.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/fusion/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/fusion/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/fusion",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/fusion-rss.png",
+      "content_hash": "99ad37d0354a4126af76a60bd1a1e3ad4d77e0f24c868a014a74fc814043a5bc",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost",
+      "description": "Publishing platform for blogs and newsletters.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/ghost/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/ghost/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/ghost",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/ghost.png",
+      "content_hash": "e5d4561a60cfee3482e01b7da69f00a49b81565990184b2f0f7c60a9b94341df",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "gitea",
+      "name": "Gitea",
+      "description": "Git service with repositories, pull requests, issues, packages, and CI.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/gitea/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/gitea/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/gitea",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/gitea.png",
+      "content_hash": "a82ec9ad8ccaaf1adaf6be892a0751c2329c8de69482871bacee6ddd5859cc21",
+      "tags": [
+        "tailscale",
+        "development"
+      ]
+    },
+    {
+      "id": "gitsave",
+      "name": "GitSave",
+      "description": "Backup tool for your Git repositories, run on a schedule.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/gitsave/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/gitsave/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/gitsave",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/gitsave.png",
+      "content_hash": "9f86c0ba711745f4fbf2635670bd8cf947949e12186354296c019b3b910aeb7a",
+      "tags": [
+        "tailscale",
+        "development"
+      ]
+    },
+    {
+      "id": "glance",
+      "name": "Glance",
+      "description": "Dashboard that puts feeds, such as RSS, weather, and markets, on one page.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/glance/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/glance/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/glance",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/glance.png",
+      "content_hash": "838f003717817691f05adfd772488def212dd1c1591f8b581345ea0d43345b19",
+      "tags": [
+        "tailscale",
+        "dashboard"
+      ]
+    },
+    {
+      "id": "gokapi",
+      "name": "Gokapi",
+      "description": "File sharing server with links that expire after a number of downloads or days.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/gokapi/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/gokapi/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/gokapi",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/gokapi.png",
+      "content_hash": "91ae9b66790033fa3c30f8363b3a9d739b0355146292cb5166f23f5dcc877753",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "gotify",
+      "name": "Gotify",
+      "description": "Push notification server that shows messages from your scripts in its web interface and Android app.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/gotify/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/gotify/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/gotify",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/gotify.png",
+      "content_hash": "8226515c57a648ea92befcbc22b881a464bb067ead5bdcc9aea62cc7ec04a9da",
+      "tags": [
+        "tailscale",
+        "tools"
+      ]
+    },
+    {
+      "id": "grafana",
+      "name": "Grafana",
+      "description": "Dashboards and alerts for metrics, logs, and traces from many data sources.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/grafana/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/grafana/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/grafana",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/grafana.png",
+      "content_hash": "ec5356070ed14ebd714807f856e8790e1543f3900b56e862e7cec8ddb72ba924",
+      "tags": [
+        "tailscale",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "grampsweb",
+      "name": "Gramps Web",
+      "description": "Genealogy web app for browsing and editing family trees together.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/grampsweb/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/grampsweb/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/grampsweb",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/gramps.png",
+      "content_hash": "bee41e77f39a53760906d9e6a323367f8a9a120bd0dc476d9c83bbfc7163ccf4",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "haptic",
+      "name": "Haptic",
+      "description": "Markdown note editor that keeps notes in the browser, not on the server.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/haptic/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/haptic/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/haptic",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/haptic.png",
+      "content_hash": "0c4d96cd52220fa1e15dc9e994c03c5edd453a30137edac1030bcc14e9e1a7dc",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "hemmelig",
+      "name": "Hemmelig",
+      "description": "Archived. Encrypted secret sharing by link, with secrets deleted after reading or on expiry.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/hemmelig/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/hemmelig/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/hemmelig",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/hemmelig.png",
+      "content_hash": "7467011d92b460917df5a4c80f046695864d46cedf64f0fb8aaeb31e2ab9d208",
+      "tags": [
+        "tailscale",
+        "tools"
+      ]
+    },
+    {
+      "id": "holyarrs",
+      "name": "HolyArrs",
+      "description": "Manager for shows, movies, and music, from requests and downloads to your library, in one app.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/holyarrs/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/holyarrs/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/holyarrs",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/holyarrs.png",
+      "content_hash": "1ba791a63b516295b0906ed861e7c3fdde65d46c946c293207fca86b45e1cc31",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "homarr",
+      "name": "Homarr",
+      "description": "Dashboard with user accounts that shows live data from the apps you connect.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homarr/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homarr/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/homarr",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/homarr.png",
+      "content_hash": "e570c7152265d1207ceb3dafd74ba7c10756f8d81e3114c63040e4291cb12b07",
+      "tags": [
+        "tailscale",
+        "dashboard"
+      ]
+    },
+    {
+      "id": "home-assistant",
+      "name": "Home Assistant",
+      "description": "Home automation platform for local control of smart devices.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/home-assistant/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/home-assistant/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/home-assistant",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/home-assistant.png",
+      "content_hash": "2abcdcbd70e3debeeb22bf23558d650c94d315176136f416891a5b82389f50bc",
+      "tags": [
+        "tailscale",
+        "home-automation"
+      ]
+    },
+    {
+      "id": "homebox",
+      "name": "Homebox",
+      "description": "Home inventory for items, with location, quantity, warranty, and purchase details.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homebox/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homebox/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/homebox",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/homebox.png",
+      "content_hash": "0bcb37dd3393e7dc6e194f3ca716c20dc100c904826d40d90d4b36e9d514af23",
+      "tags": [
+        "tailscale",
+        "tools"
+      ]
+    },
+    {
+      "id": "homepage",
+      "name": "Homepage",
+      "description": "Dashboard that you set up in YAML files, with bookmarks and live data from apps and Docker.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homepage/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homepage/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/homepage",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/homepage.png",
+      "content_hash": "f52c2588d0bc961a60ecc2a83facc1ef683fd6f66b79fdebf1577800e7698adb",
+      "tags": [
+        "tailscale",
+        "dashboard"
+      ]
+    },
+    {
+      "id": "homer",
+      "name": "Homer",
+      "description": "Static start page for your services, set up in one YAML file.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homer/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homer/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/homer",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/homer.png",
+      "content_hash": "c3acbcd0a6d44503de664fa1d12922ffa5cf158161b14ec1d93d091b5e51f6f4",
+      "tags": [
+        "tailscale",
+        "dashboard"
+      ]
+    },
+    {
+      "id": "hytale",
+      "name": "Hytale",
+      "description": "Hytale game server in a community image, for players on your tailnet.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/hytale/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/hytale/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/hytale",
+      "content_hash": "60281eff5588bce1036f9382a5a8f0f76121fca69f95184818537e2df34412d0",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "imagemaid",
+      "name": "ImageMaid",
+      "description": "Cleaner that removes unused poster and background images from the Plex metadata folder.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/imagemaid/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/imagemaid/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/imagemaid",
+      "content_hash": "689f2ba5d5706678fd05e385a79a2105519e9c820e9de6afb3bbe1bfd33d5319",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "immich",
+      "name": "Immich",
+      "description": "Photo and video library that backs up mobile media, with search and sharing.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/immich/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/immich/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/immich",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/immich.png",
+      "content_hash": "5a6f61e3922d8bbe86590182afe1e7cdb5acc35bc5252774d25fc4fe04abfef9",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "invoiceninja",
+      "name": "Invoice Ninja",
+      "description": "Invoicing app for quotes, invoices, expenses, and payments.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/invoiceninja/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/invoiceninja/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/invoiceninja",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/invoice-ninja.png",
+      "content_hash": "78ddca273de7abfd27d4efb11b4862dccfbaa33cf6b07ab144101c6aa993bb84",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "isley",
+      "name": "Isley",
+      "description": "Cannabis grow journal for plants, watering, feeding, harvests, and sensors.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/isley/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/isley/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/isley",
+      "content_hash": "1f090ef5e567a28bc874dea874b44e49938d32ca40b09c17c9434435fdacb599",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "it-tools",
+      "name": "IT-Tools",
+      "description": "Online tools for developers and IT staff, such as converters and generators.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/it-tools/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/it-tools/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/it-tools",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/it-tools.png",
+      "content_hash": "07f294dceaceaf1ea28f89a47f5aea6050b83026ab1f197ba1764bdb65a7305d",
+      "tags": [
+        "tailscale",
+        "development"
+      ]
+    },
+    {
+      "id": "jellyfin",
+      "name": "Jellyfin",
+      "description": "Media server that organizes and streams your movies, series, and music.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/jellyfin/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/jellyfin/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/jellyfin",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/jellyfin.png",
+      "content_hash": "2481ba35570eb788f5db10a6bace3241959c1d348317b70d0a0edb0cdbbb67b7",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "joplin",
+      "name": "Joplin Server",
+      "description": "Sync server for the Joplin note-taking apps, for personal non-commercial use.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/joplin/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/joplin/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/joplin",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/joplin.png",
+      "content_hash": "a57230447600e5d433cba41481955198d333d24452800723df89e478590850d4",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "kaneo",
+      "name": "Kaneo",
+      "description": "Open-source project tracker with boards and tasks, an alternative to Trello and Linear.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kaneo/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kaneo/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/kaneo",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/kaneo.png",
+      "content_hash": "477c14b178724a6b6a3d6c4a1db995b015bb942521fd8be3f2470b49199ef14b",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "karakeep",
+      "name": "Karakeep",
+      "description": "Bookmark manager that archives links, notes, and images, with full-text search and AI tagging.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/karakeep/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/karakeep/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/karakeep",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/karakeep.png",
+      "content_hash": "66b75347028641919ac11fde31affa15dc8798e2a7661eedfbf9739d981561cc",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "kasm",
+      "name": "Kasm",
+      "description": "Platform that streams desktops and apps to your browser, each in a container.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kasm/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kasm/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/kasm",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/kasm-workspaces.png",
+      "content_hash": "2bdbb3d6e2d7af7115b5909aa847ae9b7259e0a7d539a31079c3a1164f4fdb0e",
+      "tags": [
+        "tailscale",
+        "tools"
+      ]
+    },
+    {
+      "id": "kavita",
+      "name": "Kavita",
+      "description": "Digital library for comics, manga, and books, with progress synced across devices.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kavita/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kavita/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/kavita",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/kavita.png",
+      "content_hash": "c63ac4c6c303a70d307dc7d48a38d670aa1df55c8a3e86f8ade2657047b6f62a",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "kitchenowl",
+      "name": "KitchenOwl",
+      "description": "Grocery list and recipe manager for households, with meal planning and expenses.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kitchenowl/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kitchenowl/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/kitchenowl",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/kitchenowl.png",
+      "content_hash": "364d3b942a05e3876e37a5a6bd0f483eab0ff1e4d69eaf9beef3e8dfc6f09c80",
+      "tags": [
+        "tailscale",
+        "household"
+      ]
+    },
+    {
+      "id": "kometa",
+      "name": "Kometa",
+      "description": "Tool that builds collections, overlays, and playlists in Plex from a YAML file, on a schedule.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kometa/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/kometa/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/kometa",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/kometa.png",
+      "content_hash": "276649e7c2bbf2c92ae663c854ad804b7ffb91ea5f432ce61ebbb3c602a41f66",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "languagetool",
+      "name": "LanguageTool",
+      "description": "Grammar and spelling checker server for browser extensions, with no web interface.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/languagetool/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/languagetool/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/languagetool",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/languagetool.png",
+      "content_hash": "c9d75fa4042a46138d23a6efb6bd2a4d9375c90bbc41c0dfb6758f5443dff204",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "libretranslate",
+      "name": "LibreTranslate",
+      "description": "Machine translation service with a web interface and an API, running on your own server.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/libretranslate/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/libretranslate/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/libretranslate",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/libretranslate.png",
+      "content_hash": "60227157ce14e900a71632db0ac9b054423256549cba7d67d96ae7b8f784e718",
+      "tags": [
+        "tailscale",
+        "tools"
+      ]
+    },
+    {
+      "id": "logchef",
+      "name": "Logchef",
+      "description": "Log analytics interface for logs that already live in ClickHouse or VictoriaLogs.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/logchef/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/logchef/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/logchef",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/logchef.png",
+      "content_hash": "76a9720b7b90b3841a8176b84acde51699f7bc39859aa993ad6062cea5517209",
+      "tags": [
+        "tailscale",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "lube-logger",
+      "name": "LubeLogger",
+      "description": "Tracker for vehicle maintenance and fuel use.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/lube-logger/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/lube-logger/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/lube-logger",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/lubelogger.png",
+      "content_hash": "811fbe19f8c61033f1a880fdbb08bdb8914f6a787f84c0a5e84ced64081efe73",
+      "tags": [
+        "tailscale",
+        "tools"
+      ]
+    },
+    {
+      "id": "mail-archiver",
+      "name": "Mail Archiver",
+      "description": "Archives incoming mail and makes it searchable from the browser.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/mail-archiver/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/mail-archiver/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/mail-archiver",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/mail-archiver.png",
+      "content_hash": "4f2a27e00d1e07bc9df4d5b3182815a91552a255cbfb9c977b3162afba031a51",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "mailpit",
+      "name": "Mailpit",
+      "description": "Email testing tool that captures outgoing mail over SMTP for viewing and debugging.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/mailpit/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/mailpit/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/mailpit",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/mailpit.png",
+      "content_hash": "9c4aa71006cd86d363a6ffdb0d05912a258c0265776d9b4b9e715d2c4602b490",
+      "tags": [
+        "tailscale",
+        "development"
+      ]
+    },
+    {
+      "id": "mattermost",
+      "name": "Mattermost",
+      "description": "Team chat platform with channels, direct messages, and integrations.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/mattermost/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/mattermost/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/mattermost",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/mattermost.png",
+      "content_hash": "ac238f93530d6e091d3e389b6bb21577dd54681d6a1117c5cfd9c764e2dcf82b",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "mealie",
+      "name": "Mealie",
+      "description": "Recipe manager and meal planner with shopping lists and imports from web addresses.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/mealie/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/mealie/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/mealie",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/mealie.png",
+      "content_hash": "268f8e7461653e0cd7116fc19902b14e54a5d187c379c330875461e3bdc50853",
+      "tags": [
+        "tailscale",
+        "household"
+      ]
+    },
+    {
+      "id": "memos",
+      "name": "Memos",
+      "description": "Note-taking app for short Markdown notes, shown on a timeline.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/memos/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/memos/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/memos",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/memos.png",
+      "content_hash": "799b918cf1334890e6c6d06ae8cd5af8f2a661a37789818b2d79ca9b7c4ca306",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "metube",
+      "name": "MeTube",
+      "description": "Web UI for yt-dlp that downloads videos and audio from YouTube and other sites.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/metube/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/metube/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/metube",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/metube.png",
+      "content_hash": "9d4bdd199a96bcff343ba1d9c44fba5605012506a44de9416a905a622e430a81",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "minecraft",
+      "name": "Minecraft",
+      "description": "Minecraft Java Edition server that players reach over your tailnet.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/minecraft/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/minecraft/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/minecraft",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/minecraft.png",
+      "content_hash": "4a035eb441dbe3d0124cbff99f9a6201d795e98654e18381f88cccd5c221a1d9",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "miniflux",
+      "name": "Miniflux",
+      "description": "Minimalist feed reader for RSS, Atom, and JSON feeds, with a PostgreSQL database.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/miniflux/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/miniflux/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/miniflux",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/miniflux.png",
+      "content_hash": "7191a547f8d179524ffe1ea5df0d587e5d2d063ecbde146bbf457ce3f20225b3",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "miniqr",
+      "name": "Mini QR",
+      "description": "Web app to create, style, and scan QR codes.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/miniqr/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/miniqr/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/miniqr",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/mini-qr.png",
+      "content_hash": "6567f11c60317e54abc30f92ed341a2097a82ed98df926d513d6937beba2c39f",
+      "tags": [
+        "tailscale",
+        "tools"
+      ]
+    },
+    {
+      "id": "nanote",
+      "name": "Nanote",
+      "description": "Note-taking app that stores notes as Markdown files in folders.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/nanote/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/nanote/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/nanote",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/nanote.png",
+      "content_hash": "0d2e8b0692d737cc808829f95d131b3f880bf589b3f30381ab9bc43de70c5138",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "navidrome",
+      "name": "Navidrome",
+      "description": "Music server that streams your collection to its web player and Subsonic-compatible apps.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/navidrome/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/navidrome/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/navidrome",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/navidrome.png",
+      "content_hash": "7caf725e8ef42162033635d002726a918f21c527e7f15b5ab021036bea2f7fbc",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "nessus",
+      "name": "Nessus",
+      "description": "Vulnerability scanner from Tenable, with the limited free Nessus Essentials license.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/nessus/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/nessus/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/nessus",
+      "content_hash": "3a28d8b345b4c7117cbae0b671f312efcb772a03f4223a8272eb1474bef7f52e",
+      "tags": [
+        "tailscale",
+        "networking"
+      ]
+    },
+    {
+      "id": "newwallpaperwhodis",
+      "name": "NewWallpaperWhoDis",
+      "description": "Wallpaper server that rotates your collection on browsers, tablets, TVs, and dashboards.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/newwallpaperwhodis/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/newwallpaperwhodis/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/newwallpaperwhodis",
+      "content_hash": "0cf4e2f7ff53737a1558b00197d7639ab133a46b22223fd60c0742ced3c7ef30",
+      "tags": [
+        "tailscale",
+        "dashboard"
+      ]
+    },
+    {
+      "id": "next-explorer",
+      "name": "NextExplorer",
+      "description": "Web file manager for one folder on your server.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/next-explorer/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/next-explorer/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/next-explorer",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/nextexplorer.png",
+      "content_hash": "860e8eb1ebe2fc19f442853b0e4185f8293096f9e65ca20bba77c3e1b8fa6928",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "nodered",
+      "name": "Node-RED",
+      "description": "Low-code, flow-based tool for event-driven applications.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/nodered/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/nodered/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/nodered",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/node-red.png",
+      "content_hash": "ab7149344f70d1c344ed36e534cd1c98dbad2730c7b72674d77f735b6f6a8de7",
+      "tags": [
+        "tailscale",
+        "development"
+      ]
+    },
+    {
+      "id": "ntfy",
+      "name": "ntfy",
+      "description": "Notification service that lets scripts and apps push messages to phones and browsers over HTTP.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/ntfy/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/ntfy/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/ntfy",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/ntfy.png",
+      "content_hash": "83d92b7f5b28f6933a6b35b62769f2873e12a267347cfaca1b5358897ae26238",
+      "tags": [
+        "tailscale",
+        "tools"
+      ]
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "description": "Runtime for large language models, with an OpenAI-compatible API and no login.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/ollama/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/ollama/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/ollama",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/ollama.png",
+      "content_hash": "d0d6f272ce670efe52a931ea18b26c7899bc2618362e7d3fff95ece8cf8c2277",
+      "tags": [
+        "tailscale",
+        "development"
+      ]
+    },
+    {
+      "id": "open-notebook",
+      "name": "Open Notebook",
+      "description": "Alternative to NotebookLM for chatting with your sources using AI.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/open-notebook/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/open-notebook/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/open-notebook",
+      "content_hash": "b029aadd9060aa8d5d343777d4a7aeee18e3126516ec2ede06ac0d583566a7a5",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "open-webui",
+      "name": "Open WebUI",
+      "description": "Chat interface for AI models, through Ollama or OpenAI-compatible APIs.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/open-webui/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/open-webui/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/open-webui",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/open-webui.png",
+      "content_hash": "6393bc10457ead1fe018bf70331e4dbf57124d11969e86c0cfa1e901d70500d1",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "openclaw",
+      "name": "OpenClaw",
+      "description": "Personal AI assistant that connects agents to your chat apps.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/openclaw/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/openclaw/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/openclaw",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/openclaw.png",
+      "content_hash": "5c3392863b6b2f5175387045d98f93b8b2be20ceeefc8016801c7d7a6bfef58f",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "opencloud",
+      "name": "OpenCloud",
+      "description": "File sync and sharing platform with desktop and mobile clients.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/opencloud/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/opencloud/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/opencloud",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/opencloud.png",
+      "content_hash": "bfeca1cd53971688930964894a86e40e5ab37bf0af63bd69757baa2625abb22b",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "opengym",
+      "name": "openGym",
+      "description": "Gym and body-weight tracker for routines and workouts.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/opengym/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/opengym/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/opengym",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/opengym.png",
+      "content_hash": "e13b46aa9a38d49a9de2af9ff5f98c6f7d199b86419f3fa967b5429c446d69b8",
+      "tags": [
+        "tailscale",
+        "household"
+      ]
+    },
+    {
+      "id": "outline",
+      "name": "Outline",
+      "description": "Team wiki and knowledge base with real-time collaborative editing.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/outline/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/outline/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/outline",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/outline.png",
+      "content_hash": "d807e06a55f4767ce3be2ff8960d42f5f4ad4e213c5b314c9cfd515bb1ee0b2e",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "oxicloud",
+      "name": "OxiCloud",
+      "description": "Self-hosted cloud for files, calendars, and contacts, with WebDAV, CalDAV, and CardDAV.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/oxicloud/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/oxicloud/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/oxicloud",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/oxicloud.png",
+      "content_hash": "09a2378b49297f30b6f5cc6df90d754a2efc5841299b420f7fa3741199ef8a87",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "paperless",
+      "name": "Paperless-ngx",
+      "description": "Document management system that turns scans and files into a searchable archive.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/paperless/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/paperless/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/paperless",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/paperless-ngx.png",
+      "content_hash": "8994eff319b788e9921481522727d8ccbdbb4e2c575c611790ae11eda68de370",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "picard",
+      "name": "Picard",
+      "description": "MusicBrainz tag editor that writes tags and cover art, used in your browser.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/picard/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/picard/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/picard",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/musicbrainz-picard.png",
+      "content_hash": "8b6a6fcb62a8353166c400ff1b405fd0ba95d690559089913132c4d9b280ba1b",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "pihole",
+      "name": "Pi-hole",
+      "description": "DNS sinkhole that blocks ads and trackers for every device that uses it.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pihole/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pihole/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/pihole",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/pi-hole.png",
+      "content_hash": "ff2fd2a42acde742a981be9daf931b85372829bd685af5f1da6884b89092d65b",
+      "tags": [
+        "tailscale",
+        "networking"
+      ]
+    },
+    {
+      "id": "pingvin-share",
+      "name": "Pingvin Share",
+      "description": "Archived. File sharing platform with links that can expire.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pingvin-share/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pingvin-share/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/pingvin-share",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/pingvin-share.png",
+      "content_hash": "7a3708a3c70899ba1fa07e1b6ba23d3305c3c963164d2e7c9d267a5b06c21b15",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "plex",
+      "name": "Plex",
+      "description": "Media server that streams your movies, series, and music to Plex apps; needs a Plex account.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/plex/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/plex/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/plex",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/plex.png",
+      "content_hash": "e18beb2f47b706ab4b498941ce1b47ec52862ceee09520942cc3e4be8551d02a",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "pocket-id",
+      "name": "Pocket ID",
+      "description": "OpenID Connect provider that signs users in to your services with passkeys.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pocket-id/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pocket-id/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/pocket-id",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/pocket-id.png",
+      "content_hash": "7054ee37566fbdbec3fb67952147720faf46997073b870a74c25d001106d8f42",
+      "tags": [
+        "tailscale",
+        "networking"
+      ]
+    },
+    {
+      "id": "portainer",
+      "name": "Portainer",
+      "description": "Web interface to manage Docker containers, images, volumes, and networks.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/portainer/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/portainer/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/portainer",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/portainer.png",
+      "content_hash": "5cb8bc235c3424771d84c2381603d217e77656583ad3d75e71de3989c9d97fed",
+      "tags": [
+        "tailscale",
+        "development"
+      ]
+    },
+    {
+      "id": "portracker",
+      "name": "Portracker",
+      "description": "Port tracker that discovers the services on your systems and maps the ports they use.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/portracker/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/portracker/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/portracker",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/portracker.png",
+      "content_hash": "b055758ddd3155b49731680a0c68af9080c63f4a6f9319d2a1617e2c92b0922e",
+      "tags": [
+        "tailscale",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "posterizarr",
+      "name": "Posterizarr",
+      "description": "Poster, background, and title card generator for Plex, Jellyfin, and Emby libraries.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/posterizarr/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/posterizarr/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/posterizarr",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/posterizarr.png",
+      "content_hash": "31b644c762b961058ca7535870a84f4a9330b452bc33a72320cb63a4911f2d30",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "prowlarr",
+      "name": "Prowlarr",
+      "description": "Indexer manager for Usenet and torrent trackers, used by apps such as Radarr and Sonarr.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/prowlarr/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/prowlarr/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/prowlarr",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/prowlarr.png",
+      "content_hash": "ff0f0ca42ba4873286d440b72c0eb9be0c01249abc8dd6ca21a0a6a4425c53c1",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "qbittorrent",
+      "name": "qBittorrent",
+      "description": "BitTorrent client with a web interface.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/qbittorrent/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/qbittorrent/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/qbittorrent",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/qbittorrent.png",
+      "content_hash": "4f7cebbd507b24a7e4f14511d052768730e50ffb785ea0c816f5d7bb802d2c0b",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "qui",
+      "name": "qui",
+      "description": "Web interface for qBittorrent that manages several instances, with automations and cross-seed.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/qui/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/qui/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/qui",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/qui.png",
+      "content_hash": "5df6dcdd6073df6e3b422d5ac1590fb0ee15aaa070b5a9be37a8d21b2f55f4cd",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "radarr",
+      "name": "Radarr",
+      "description": "Movie manager that searches Usenet and BitTorrent and sorts files into your library.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/radarr/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/radarr/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/radarr",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/radarr.png",
+      "content_hash": "6a73e36f6eb107d38ea8431422fc2aae9bbf493f6c86e42b14a7af80283ea36e",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "radicale",
+      "name": "Radicale",
+      "description": "CalDAV and CardDAV server that syncs calendars, to-do lists, and contacts.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/radicale/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/radicale/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/radicale",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/radicale.png",
+      "content_hash": "de450fa982d9c30b1c5a50d9825bf24c73295eb3e08c74a93af8960712197235",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "recyclarr",
+      "name": "Recyclarr",
+      "description": "Tool that applies TRaSH Guides quality profiles from a YAML file to Radarr and Sonarr on a schedule.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/recyclarr/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/recyclarr/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/recyclarr",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/recyclarr.png",
+      "content_hash": "19c74ce9c49a8a2f11e810bb84051c55a6fd3c4f28ebca8e02517712b3092223",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "resilio-sync",
+      "name": "Resilio Sync",
+      "description": "Peer-to-peer tool that syncs folders between your devices, without a central server.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/resilio-sync/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/resilio-sync/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/resilio-sync",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/resilio-sync.png",
+      "content_hash": "f1efeb85a06eee9010872a6c60227108576f8ce6fbbb631743278127798c70bc",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "rustdesk-server",
+      "name": "RustDesk Server",
+      "description": "Your own ID and relay server for RustDesk clients, so they skip the public servers.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/rustdesk-server/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/rustdesk-server/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/rustdesk-server",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/rustdesk.png",
+      "content_hash": "d776d44eabd4d5ff8e55e1ee25f583869de77ccbde516de4ad3eeee48b793330",
+      "tags": [
+        "tailscale",
+        "networking"
+      ]
+    },
+    {
+      "id": "seafile",
+      "name": "Seafile",
+      "description": "File sync and sharing platform that stores files in libraries.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/seafile/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/seafile/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/seafile",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/seafile.png",
+      "content_hash": "d003d94c1eb4e0efe1e0b0ac4c896254027953b98e27610c510fd9e799ec2a2f",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "seerr",
+      "name": "Seerr",
+      "description": "Request manager for Plex, Jellyfin, and Emby that sends approved requests to Radarr and Sonarr.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/seerr/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/seerr/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/seerr",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/seerr.png",
+      "content_hash": "df628b5efe959c3e3b7564d2c761d381932690a0a63ca775f532df72a93cc136",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "semaphore",
+      "name": "Semaphore UI",
+      "description": "Web interface to run Ansible playbooks, Terraform, and scripts, with schedules.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/semaphore/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/semaphore/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/semaphore",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/semaphore.png",
+      "content_hash": "89548d62f3722e673ee5a61997dd1f2a62cc49f9aabf5d523cf4c3c3ae7b02fa",
+      "tags": [
+        "tailscale",
+        "development"
+      ]
+    },
+    {
+      "id": "sitewatcher",
+      "name": "SiteWatcher",
+      "description": "Monitor for website uptime, response times, and expiring certificates and domains.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/sitewatcher/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/sitewatcher/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/sitewatcher",
+      "content_hash": "ac65d2298f47b9f2792353240830d3b334afabe344b4854587ebd545614fc72d",
+      "tags": [
+        "tailscale",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "slink",
+      "name": "Slink",
+      "description": "Image hosting platform that shares uploads through links.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/slink/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/slink/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/slink",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/slink.png",
+      "content_hash": "a3986551f1fe58ccaf516afb126d967cc5c4c918b607d52f1b5822faf5b868ac",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "sonarr",
+      "name": "Sonarr",
+      "description": "Series manager that searches Usenet and BitTorrent for new episodes.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/sonarr/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/sonarr/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/sonarr",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/sonarr.png",
+      "content_hash": "1e8bb1dfbe63f95ee796a51227bb25a8dcf311f2df167a2b39b929febe0cb212",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "stirlingpdf",
+      "name": "Stirling-PDF",
+      "description": "PDF toolbox that runs on the server. The free plan covers five users.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/stirlingpdf/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/stirlingpdf/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/stirlingpdf",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/stirling-pdf.png",
+      "content_hash": "4ae36b3ec182e1bb833683c2e389cdb2a68f144a5b7b545aba8fb013d95b9b9a",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "storyteller",
+      "name": "Storyteller",
+      "description": "Platform for reading ebooks with synced audiobook narration.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/storyteller/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/storyteller/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/storyteller",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/storyteller.png",
+      "content_hash": "69767d00194c96f4406b65ad08fa944ad5fc7d212f943ecd4b35491bdcc47be8",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "subtrackr",
+      "name": "SubTrackr",
+      "description": "Subscription tracker that shows monthly and yearly costs and when each one renews.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/subtrackr/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/subtrackr/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/subtrackr",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/subtrackr.png",
+      "content_hash": "0b16169200e3c2f0c5248a4d8562a96fea853cc3012c6203df8caa3292345c0a",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "sure",
+      "name": "Sure",
+      "description": "Fork of the archived Maybe finance app, for tracking accounts, investments, and net worth.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/sure/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/sure/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/sure",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/sure-finance.png",
+      "content_hash": "fbf5ed4a073f9ab360efebab35093265d4eeba6a5caf553a70723a0ff50ec8d4",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "swingmx",
+      "name": "Swing Music",
+      "description": "Music player and streaming server for your local audio files.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/swingmx/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/swingmx/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/swingmx",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/swing-music.png",
+      "content_hash": "30925439d71365aa4dc22e150cfd67cb1090ab99ebf7136dd0052ac58178e304",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "syncthing",
+      "name": "Syncthing",
+      "description": "Peer-to-peer tool that keeps folders in sync between your devices.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/syncthing/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/syncthing/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/syncthing",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/syncthing.png",
+      "content_hash": "42b107aab7be26d1163d2726b6171c3d0ed93082073d1b3dfda5b95b6e64f89b",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "tailscale-app-connector-node",
+      "name": "Tailscale App Connector Node",
+      "description": "App connector that sends tailnet traffic for chosen domains through this host.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tailscale-app-connector-node/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tailscale-app-connector-node/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/tailscale-app-connector-node",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/tailscale.png",
+      "content_hash": "4b5c9c8476278d58a91751f273adbfa0ad4a3feceaa58bf9330f3dd859d6bfd1",
+      "tags": [
+        "tailscale",
+        "networking"
+      ]
+    },
+    {
+      "id": "tailscale-exit-node",
+      "name": "Tailscale Exit Node",
+      "description": "Exit node that routes the internet traffic of other tailnet devices through this host.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tailscale-exit-node/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tailscale-exit-node/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/tailscale-exit-node",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/tailscale.png",
+      "content_hash": "0cdb59f60ebc52885b760d982e3799f8fa46272a7f7082887f2b96a13caf21d2",
+      "tags": [
+        "tailscale",
+        "networking"
+      ]
+    },
+    {
+      "id": "tailscale-subnet-router-node",
+      "name": "Tailscale Subnet Router Node",
+      "description": "Subnet router that gives your tailnet access to a local network.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tailscale-subnet-router-node/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tailscale-subnet-router-node/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/tailscale-subnet-router-node",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/tailscale.png",
+      "content_hash": "d5e658005baa5ab35c7579b909ef7fb7ef7deef2e60129ed6237d583dfa889f5",
+      "tags": [
+        "tailscale",
+        "networking"
+      ]
+    },
+    {
+      "id": "tandoor",
+      "name": "Tandoor Recipes",
+      "description": "Recipe manager and meal planner with shopping lists.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tandoor/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tandoor/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/tandoor",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/tandoor-recipes.png",
+      "content_hash": "b1e8a9570c61ba136cd99e4a4a007982913aa9289f2be6b85b2f8bff0b2963f8",
+      "tags": [
+        "tailscale",
+        "household"
+      ]
+    },
+    {
+      "id": "tautulli",
+      "name": "Tautulli",
+      "description": "Monitoring tool for Plex Media Server, with viewing history, statistics, and notifications.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tautulli/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tautulli/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/tautulli",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/tautulli.png",
+      "content_hash": "b4bab67e9e4df77f34b5be179a5c0ab56e837286b60380737312418b90e34795",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
+      "id": "technitium",
+      "name": "Technitium DNS",
+      "description": "Authoritative and recursive DNS server with ad blocking and your own zones.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/technitium/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/technitium/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/technitium",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/technitium.png",
+      "content_hash": "cd7c6b0c947f46643e5e8d1bf97ad599cef6294fffc2d45a67bec285e4297fe2",
+      "tags": [
+        "tailscale",
+        "networking"
+      ]
+    },
+    {
+      "id": "tracktor",
+      "name": "Tracktor",
+      "description": "Tracker for vehicle fuel use, maintenance, insurance, and documents, with renewal dates.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tracktor/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/tracktor/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/tracktor",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/tracktor.png",
+      "content_hash": "83c0c7cf8819760d8f2c40b9896c5a3ffbd4294867094287a7234a7c2cad5b57",
+      "tags": [
+        "tailscale",
+        "tools"
+      ]
+    },
+    {
+      "id": "traefik",
+      "name": "Traefik",
+      "description": "Reverse proxy and load balancer that routes requests to Docker containers by label.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/traefik/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/traefik/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/traefik",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/traefik.png",
+      "content_hash": "78d86bdb483f78bdfd013618d97c7f339ed7cee01b7ee3587070b481ef6211e3",
+      "tags": [
+        "tailscale",
+        "networking"
+      ]
+    },
+    {
+      "id": "transmute",
+      "name": "Transmute",
+      "description": "Converter and compressor for images, video, audio, and documents, with a web UI and API.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/transmute/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/transmute/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/transmute",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/transmute.png",
+      "content_hash": "d65e4f2f38942f9f331195d81aeae0d630a62259371bb716e977123e05b9018a",
+      "tags": [
+        "tailscale",
+        "tools"
+      ]
+    },
+    {
+      "id": "umami",
+      "name": "Umami",
+      "description": "Web analytics that uses no cookies and collects no personal data.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/umami/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/umami/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/umami",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/umami.png",
+      "content_hash": "988bcc174d4b8aef629e480a4b73cdf76bc86800a0c6ad7f6a485cbd5d977ee1",
+      "tags": [
+        "tailscale",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "uptime-kuma",
+      "name": "Uptime Kuma",
+      "description": "Monitor for websites and services that alerts you when they go down.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/uptime-kuma/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/uptime-kuma/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/uptime-kuma",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/uptime-kuma.png",
+      "content_hash": "9464a828de5a1ee894b8769626313e16699f5ac8cc0286f6a979a1c2df48787c",
+      "tags": [
+        "tailscale",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "vaultwarden",
+      "name": "Vaultwarden",
+      "description": "Unofficial password manager server for the Bitwarden apps and extensions.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/vaultwarden/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/vaultwarden/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/vaultwarden",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/vaultwarden.png",
+      "content_hash": "12491a66620b071598e7c41a069549d72ead50faac3ed59f80660d0aee699d9d",
+      "tags": [
+        "tailscale",
+        "networking"
+      ]
+    },
+    {
+      "id": "wallabag",
+      "name": "Wallabag",
+      "description": "Read-it-later app that saves web pages as articles.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/wallabag/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/wallabag/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/wallabag",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/wallabag.png",
+      "content_hash": "5fe31a4e053e6490f36bfc87bea900341345922b77bb58c4d7cf67b424ddca00",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
+      "id": "wallos",
+      "name": "Wallos",
+      "description": "Subscription tracker with payment reminders and budgets.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/wallos/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/wallos/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/wallos",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/wallos.png",
+      "content_hash": "57f03a6790a6f69c68ff50875be18955fd7bc1b517b199d1701a7c0987d68b29",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    }
+  ]
+}

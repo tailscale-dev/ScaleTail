@@ -28,6 +28,7 @@
 - [ ] I did not commit a working auth key, password, token, or other credential.
 - [ ] The service README uses the headings of the template, in the same order, and is up to date.
 - [ ] I added, removed, or renamed the service in the [root README.md](https://github.com/tailscale-dev/ScaleTail/blob/main/README.md), in alphabetical order, or this PR does not change the list of services.
+- [ ] I ran `python3 .github/scripts/build-arcane-registry.py` and committed `arcane-registry.json` if it changed. A new service has the icon from [selfh.st/icons](https://selfh.st/icons) in its `x-arcane` block, or no block when selfh.st has none.
 
 ## Additional Context
 <!-- Any extra info for reviewers, such as gotchas, special requirements, devices, or dependencies. Use "None" if not applicable. -->

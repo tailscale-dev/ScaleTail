@@ -53,3 +53,7 @@ The containers use Docker's DNS by default, so the application can reach other c
 - To reach another Tailnet device from the application, use its Tailscale IP address.
 - To use MagicDNS names instead, uncomment `TS_ACCEPT_DNS=true`. This replaces Docker's DNS, so Compose service names no longer resolve. Do not use it in a stack where the application depends on other containers by name.
 - If name resolution fails in general, uncomment the `dns` block to use the server from `DNS_SERVER`.
+
+## Icon in Arcane
+
+The `x-arcane` block at the top of `compose.yaml` sets the icon of the stack in [Arcane](../services/arcane/README.md#scaletail-templates): on its template in the ScaleTail template registry, and on the project after you create it. The icons come from [selfh.st/icons](https://selfh.st/icons). Docker Compose and other tools ignore the block. A stack without an icon on selfh.st has no `x-arcane` block.
