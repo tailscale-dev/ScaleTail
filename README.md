@@ -248,6 +248,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **changedetection.io** | Monitor that watches web pages and notifies you when their content changes.           | [Details](services/changedetection-io) |
 | **Gatus**              | Status page and scheduled health checks for websites and services.                   | [Details](services/gatus)             |
 | **Grafana**            | Dashboards and alerts for metrics, logs, and traces from many data sources.           | [Details](services/grafana)           |
+| **Homelable**          | Canvas that maps your homelab, with network scans and live status checks of devices.  | [Details](services/homelable)         |
 | **Logchef**            | Log analytics interface for logs that already live in ClickHouse or VictoriaLogs.     | [Details](services/logchef)           |
 | **portracker**         | Port tracker that discovers the services on your systems and maps the ports they use. | [Details](services/portracker)        |
 | **SiteWatcher**        | Monitor for website uptime, response times, and expiring certificates and domains.    | [Details](services/sitewatcher)       |

@@ -868,6 +868,22 @@
       ]
     },
     {
+      "id": "homelable",
+      "name": "Homelable",
+      "description": "Canvas that maps your homelab, with network scans and live status checks of devices.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homelable/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homelable/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/homelable",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/homelable.png",
+      "content_hash": "d4a3619abff782502295682bdb02b7dfa51fa0673c6ee17ae7ad1aa66048b3c8",
+      "tags": [
+        "tailscale",
+        "monitoring"
+      ]
+    },
+    {
       "id": "homepage",
       "name": "Homepage",
       "description": "Dashboard that you set up in YAML files, with bookmarks and live data from apps and Docker.",
