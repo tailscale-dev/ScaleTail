@@ -33,7 +33,9 @@ Nothing beyond the [Quick Start](../../README.md#quickstart).
    ```
 
 2. Follow the authentication steps that the server prints. See the [installation notes of the image](https://deinfreu.github.io/hytale-server-container/installation/container_installation/).
+
 3. Stop the stack with `Ctrl+C` and start it in the background with `docker compose up -d`.
+
 4. In the game, connect to `hytale-server.<tailnet>.ts.net`. All players must be on your Tailnet, or you must share the device with them.
 
 ## Upgrading

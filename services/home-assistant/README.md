@@ -27,6 +27,7 @@ Nothing beyond the [Quick Start](../../README.md#quickstart).
 ## First run
 
 1. Start the stack once. Home Assistant creates its configuration in `./home-assistant-data/config`.
+
 2. Home Assistant rejects requests through a reverse proxy that it does not know, and answers `400: Bad Request`. Add this block to `./home-assistant-data/config/configuration.yaml` to trust Tailscale Serve:
 
    ```yaml
@@ -37,6 +38,7 @@ Nothing beyond the [Quick Start](../../README.md#quickstart).
    ```
 
 3. Restart the stack with `docker compose restart application`.
+
 4. Open the web interface and follow the onboarding. You create the owner account and set your location.
 
 ## Links

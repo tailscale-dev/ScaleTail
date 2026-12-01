@@ -40,6 +40,7 @@ In the LanguageTool browser extension, choose your own server in the advanced se
 LanguageTool can use large n-gram data sets to find errors with words that are often confused, such as *their* and *there*. See [Finding errors using n-gram data](https://dev.languagetool.org/finding-errors-using-n-gram-data).
 
 1. [Download](https://languagetool.org/download/ngram-data/) the data for your languages.
+
 2. Unzip each file into `./languagetool-data/ngrams`, so that each language has its own folder:
 
    ```text

@@ -35,6 +35,7 @@ The stack publishes port `53` on the Docker host. On a host that runs `systemd-r
    ```
 
 2. Open `http://<Tailscale IP address>:3000` and follow the setup wizard. Keep port `80` for the web interface and port `53` for the DNS server, and create the administrator account.
+
 3. Open the web interface at `https://adguard-home.<tailnet>.ts.net` and log in.
 
 ## Configuration

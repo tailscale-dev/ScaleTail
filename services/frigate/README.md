@@ -36,6 +36,7 @@ Set `FRIGATE_RTSP_PASSWORD` in `.env` to the password of your cameras, if you wa
    ```
 
 2. Open the web interface and log in.
+
 3. Add your cameras in the configuration editor of the web interface. Frigate stores the configuration in `./frigate-data/config/config.yml`.
 
 ## Upgrading

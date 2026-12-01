@@ -50,6 +50,7 @@ None.
   ```
 
 - **More languages.** LibreTranslate downloads models by itself only when it has none. To add languages later, add their codes to `LT_LOAD_ONLY`, add `- LT_UPDATE_MODELS=true` to the `environment` list of the `application` service, and run `docker compose up -d`. Remove the line again when the download has finished, so that LibreTranslate does not check for model updates at every start.
+
 - **Other settings.** LibreTranslate reads every command-line option from an `LT_` environment variable, such as `LT_REQ_LIMIT` and `LT_CHAR_LIMIT`. Add them to the `environment` list of the `application` service. See [Arguments](https://docs.libretranslate.com/guides/installation/#arguments).
 
 ## Links

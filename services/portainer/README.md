@@ -30,6 +30,7 @@ Nothing beyond the [Quick Start](../../README.md#quickstart).
    ```
 
 2. Open the web interface. Enter the setup token and create the administrator account. The password must have at least 12 characters.
+
 3. Portainer then manages the Docker host through the mounted Docker socket.
 
 ## Links

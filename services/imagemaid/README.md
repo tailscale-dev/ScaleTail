@@ -38,6 +38,7 @@ ImageMaid changes files in the Plex data folder, so it must run on the host that
    ```
 
 2. To reach Plex over your Tailnet, for example the Plex stack of this repository, set `PLEX_URL` to the Tailscale IP address of the Plex device, such as `http://100.64.0.1:32400`. To use its MagicDNS name instead, uncomment `TS_ACCEPT_DNS=true` in `compose.yaml`, as described in the [DNS section of the standard setup](../../documentation/standard-setup.md#dns).
+
 3. To run ImageMaid right away, in the mode set in `.env`:
 
    ```bash

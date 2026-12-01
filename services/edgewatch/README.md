@@ -38,6 +38,7 @@ This stack runs EdgeWatch with a Tailscale sidecar, as described in [the standar
    ```
 
 2. Open the web interface and create the first administrator with the token.
+
 3. Open **Jobs → New job** and follow the guided setup to choose targets, ports, a schedule, and alerts.
 
 If the token expired before you finished, or the log no longer shows it because the container was recreated, issue a new one:
@@ -49,8 +50,11 @@ docker compose exec application edgewatch admin setup-token --config /etc/edgewa
 ## Configuration
 
 - **Settings.** Edit `config.yaml` and apply it with `docker compose up -d --force-recreate application`. The [configuration reference](https://edgewatch.offsec.nl/reference/configuration/) describes every setting, such as `retention`, `scanner.target_exclusions`, and `backup`.
+
 - **Time zone.** The stack passes `TZ` from `.env`, which sets the time zone of the daemon log. The optional `timezone` setting in `config.yaml` also sets it for the web interface and notifications.
+
 - **Naabu SYN scans.** A Naabu profile with `scan_type: syn` also needs `NET_ADMIN`. Add it to `cap_add` of the `application` service in a `compose.override.yaml`, as upstream's `compose.syn.yaml` does.
+
 - **Other Docker networks.** Docker keeps networks apart, so the scanners cannot reach containers in other stacks. To scan them, attach their networks to the `tailscale` service, for example in a `compose.override.yaml`. The `application` service uses the network of the `tailscale` service and cannot join networks itself.
 
   ```yaml
@@ -67,7 +71,9 @@ docker compose exec application edgewatch admin setup-token --config /etc/edgewa
   ```
 
   Then add the containers to a job by name or IP address. The network must exist before this stack starts, and the other stack cannot remove it while this stack is attached. For Tailnet targets, use Tailscale IP addresses: `TS_ACCEPT_DNS=true` would resolve MagicDNS names, but container names would no longer resolve.
+
 - **Metrics.** Tailscale Serve forwards every path, so when you enable `web.metrics`, every Tailnet device that may reach this one can request `/metrics`, which then only needs the bearer token. Upstream recommends keeping `/metrics` off the proxy. See [health and metrics](https://edgewatch.offsec.nl/deployment/reverse-proxies/#health-and-metrics).
+
 - **Back up** `./edgewatch-data` as a whole. It holds the database and the generated encryption keys. See [backup and recovery](https://edgewatch.offsec.nl/operations/backup-recovery/).
 
 ## Troubleshooting
