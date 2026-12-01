@@ -26,6 +26,7 @@ This stack runs Semaphore UI with a Tailscale sidecar, as described in [the stan
 2. Set these values in `.env`. Compose stops with an error until both are set.
    - `SEMAPHORE_ADMIN_PASSWORD`: the password of the admin account. Generate one with `openssl rand -hex 24`.
    - `SEMAPHORE_ACCESS_KEY_ENCRYPTION`: the key that encrypts the SSH keys and passwords that Semaphore stores. Generate it with `head -c32 /dev/urandom | base64`. Keep it, together with a backup of `./semaphore-ui-data`, and do not change it later, or Semaphore can no longer read the secrets it stored.
+
 3. Optionally, change `SEMAPHORE_ADMIN`, `SEMAPHORE_ADMIN_NAME`, and `SEMAPHORE_ADMIN_EMAIL`. Semaphore creates the admin account only at the first start, so later changes to these values and to the password in `.env` have no effect. Change the account in the web interface instead.
 
 ## Deviations from the standard setup

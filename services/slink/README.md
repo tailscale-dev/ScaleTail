@@ -25,6 +25,7 @@ None.
 ## First run
 
 1. Open `https://slink.<tailnet>.ts.net/profile/signup` and create your account.
+
 2. The stack sets `USER_APPROVAL_REQUIRED=true`, so a new account must be activated first:
 
    ```bash

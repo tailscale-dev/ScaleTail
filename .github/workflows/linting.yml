@@ -38,9 +38,9 @@ jobs:
           fi
 
       - name: Lint Markdown
-        uses: rvben/rumdl@19006897519812a2fdc508314b34738e5c281233 # v0.3.0
+        uses: rvben/rumdl@8c360f36fec04dc001084f05b52d739b6ff66764 # v0.3.6
         with:
-          version: "0.3.0" # Keep in line with the pinned action above
+          version: "0.3.6" # Keep in line with the pinned action above
           path: "."
           config: ".markdownlint.yml"
           report-type: annotations

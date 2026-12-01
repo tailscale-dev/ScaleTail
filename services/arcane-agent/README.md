@@ -50,7 +50,9 @@ Earlier versions of this stack kept the Compose projects of this host in `./arca
 Move the projects as follows:
 
 1. Add `STACKS_DIR`, `PUID`, and `PGID` to your `.env`, as in the current `.env` of this stack.
+
 2. Stop each project of this host in the web interface of the manager.
+
 3. Move the projects to the stacks folder. Replace `/opt/stacks` with your `STACKS_DIR`. When `PUID` is not `1000`, also give the moved folders to that user:
 
    ```sh

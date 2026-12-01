@@ -16,6 +16,7 @@ This stack runs OpenClaw with a Tailscale sidecar, as described in [the standard
 ## Before you start
 
 - Set `OPENCLAW_GATEWAY_TOKEN` in `.env`. It is the token that signs in to the web interface. Generate it with `openssl rand -hex 32`. Compose stops with an error until it is set.
+
 - Create the data folder before the first start, so that it is owned by you and not by root:
 
   ```sh
@@ -36,6 +37,7 @@ This stack runs OpenClaw with a Tailscale sidecar, as described in [the standard
 ## First run
 
 1. Open the web interface and enter the value of `OPENCLAW_GATEWAY_TOKEN` in the settings.
+
 2. Each new browser connects as a new device, and the Gateway asks you to approve it once. List the request and approve it:
 
    ```sh

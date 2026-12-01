@@ -34,6 +34,7 @@ To manage an existing folder, point the `/srv` volume in `compose.yaml` at it. F
    ```
 
 2. Open the web interface and log in.
+
 3. Change the password, and review the users, permissions, and sharing settings before you use File Browser with important data.
 
 The log line with the password looks like this:

@@ -33,6 +33,7 @@ sudo chown -R 1000:1000 ntfy-data
 ntfy has no login by default. Everyone who can reach the device on your Tailnet can read and publish all topics.
 
 1. Open the web interface and subscribe to a topic.
+
 2. Publish a test message from a device on your Tailnet:
 
    ```bash

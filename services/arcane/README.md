@@ -72,7 +72,9 @@ Earlier versions of this stack kept the Compose projects in `./opt/dockerdata`, 
 Move the projects as follows:
 
 1. Add `STACKS_DIR`, `PUID`, and `PGID` to your `.env`, as in the current `.env` of this stack. If you replaced `./opt/dockerdata` in `compose.yaml` with a folder of your own, use that folder as `STACKS_DIR`.
+
 2. Stop each project in `./opt/dockerdata`, in the web interface or with `docker compose down` in its folder.
+
 3. Move the projects to the stacks folder. Replace `/opt/stacks` with your `STACKS_DIR`. Each project keeps its `./ts/state`, so its device keeps its name in your Tailnet. The containers created some of the files as `root`, so use `sudo`. When `PUID` is not `1000`, also give the moved folders to that user:
 
    ```sh
@@ -81,6 +83,7 @@ Move the projects as follows:
    ```
 
 4. Run `docker compose up -d` in this directory. When `PUID` or `PGID` changed, Arcane gives `./arcane-data` to the new user at the start.
+
 5. Start the projects again in the web interface, and delete the empty `./opt` folder with `sudo rm -r ./opt`.
 
 ### Arcane 3

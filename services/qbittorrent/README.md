@@ -31,6 +31,7 @@ To store downloads elsewhere, point the `/downloads` volume in `compose.yaml` at
    ```
 
 2. Open the web interface and log in.
+
 3. Set your own password in the settings of the web interface. Otherwise qBittorrent generates a new temporary password at every start.
 
 ## Links

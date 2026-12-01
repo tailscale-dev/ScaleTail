@@ -30,7 +30,9 @@ Kometa does nothing until you fill in `config.yml` after the first start. Have t
 ## First run
 
 1. Start the stack. On the first start, Kometa downloads a template `config.yml` to `./kometa-data/config` and exits. Docker starts it again, and Kometa then waits for the time in `KOMETA_TIMES`.
+
 2. Edit `./kometa-data/config/config.yml`. Set `url` and `token` under `plex` and `apikey` under `tmdb`. Under `libraries`, use the names of your Plex libraries exactly as Plex shows them. Remove the sections of the template that you do not use, such as the notification services, or Kometa reports them as errors in every run.
+
 3. To run Kometa right away instead of waiting for the schedule:
 
    ```bash

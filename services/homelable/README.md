@@ -47,6 +47,7 @@ docker run --rm -it ghcr.io/pouzor/homelable-backend:latest python -c 'import bc
 ## Configuration
 
 - **Releases only.** The `latest` tag follows the main branch of Homelable. To stay on releases, use a release tag such as `3.8` for both images: in `IMAGE_URL` and for the frontend image in `compose.yaml`.
+
 - **LAN access.** The optional `ports` block publishes the web interface on port `80` of the Docker host. Add the LAN address to `CORS_ORIGINS` as well, or the live status connection fails there. Put both in a `compose.override.yaml`, as in [Keep your changes in an override file](../../README.md#keep-your-changes-in-an-override-file), and keep the Tailnet address in the list:
 
   ```yaml
