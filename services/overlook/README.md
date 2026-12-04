@@ -27,7 +27,7 @@ This stack runs Overlook with a Tailscale sidecar, as described in [the standard
 ## First run
 
 1. Open the web interface. Without a config, Overlook shows its setup page and asks for a code.
-2. Find the code in the log with `docker compose logs application`, on the line that starts with `no config, so the page is the setup page`. Overlook makes a new code each time it starts.
+2. Find the code in the log with `docker compose logs application`. It is the value after `code=` on the line `no config, so the page is the setup page until there is one, and asks for this code`. Overlook makes a new code each time it starts.
 3. Pick the tools that your homelab runs, give each its address and key, and try it.
 4. Download the two files that the setup page puts together, `overlook.yaml` and `.env`, and save both in `./overlook-data/config`. Browsers save `.env` as `env`, so rename it to `.env`.
 5. Run `docker compose restart application`. The setup page turns into the overview.
