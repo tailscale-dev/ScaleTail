@@ -215,6 +215,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Homepage**           | Dashboard that you set up in YAML files, with bookmarks and live data from apps and Docker. | [Details](services/homepage)           |
 | **Homer**              | Static start page for your services, set up in one YAML file.                               | [Details](services/homer)              |
 | **New Wallpaper Who Dis** | Wallpaper server that rotates your collection on browsers, tablets, TVs, and dashboards.    | [Details](services/new-wallpaper-who-dis) |
+| **Valet**              | Dashboard for your homelab with live data from apps and an optional AI assistant.           | [Details](services/valet)              |
 
 ### Development tools
 
