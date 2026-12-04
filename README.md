@@ -207,14 +207,15 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 
 ### Dashboards and visualization
 
-| Service                | Description                                                                                 | Link                                   |
-| ---------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------- |
-| **Dashy**              | Dashboard with status checks, widgets, and an editor in the web interface.                  | [Details](services/dashy)              |
-| **Glance**             | Dashboard that puts feeds, such as RSS, weather, and markets, on one page.                  | [Details](services/glance)             |
-| **Homarr**             | Dashboard with user accounts that shows live data from the apps you connect.                | [Details](services/homarr)             |
-| **Homepage**           | Dashboard that you set up in YAML files, with bookmarks and live data from apps and Docker. | [Details](services/homepage)           |
-| **Homer**              | Static start page for your services, set up in one YAML file.                               | [Details](services/homer)              |
+| Service                   | Description                                                                                 | Link                                      |
+| ------------------------- | ------------------------------------------------------------------------------------------- | ----------------------------------------- |
+| **Dashy**                 | Dashboard with status checks, widgets, and an editor in the web interface.                  | [Details](services/dashy)                 |
+| **Glance**                | Dashboard that puts feeds, such as RSS, weather, and markets, on one page.                  | [Details](services/glance)                |
+| **Homarr**                | Dashboard with user accounts that shows live data from the apps you connect.                | [Details](services/homarr)                |
+| **Homepage**              | Dashboard that you set up in YAML files, with bookmarks and live data from apps and Docker. | [Details](services/homepage)              |
+| **Homer**                 | Static start page for your services, set up in one YAML file.                               | [Details](services/homer)                 |
 | **New Wallpaper Who Dis** | Wallpaper server that rotates your collection on browsers, tablets, TVs, and dashboards.    | [Details](services/new-wallpaper-who-dis) |
+| **Overlook**              | Read-only page with the problems, state, and chores of your whole homelab, from its tools.  | [Details](services/overlook)              |
 
 ### Development tools
 
