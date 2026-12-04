@@ -1567,6 +1567,21 @@
       ]
     },
     {
+      "id": "overlook",
+      "name": "Overlook",
+      "description": "Read-only page with the problems, state, and chores of your whole homelab, from its tools.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/overlook/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/overlook/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/overlook",
+      "content_hash": "ce01b7fb650fbf1d859ccb887661b805ef080388f6c2f39a6a3178a3461b5b98",
+      "tags": [
+        "tailscale",
+        "dashboard"
+      ]
+    },
+    {
       "id": "oxicloud",
       "name": "OxiCloud",
       "description": "Self-hosted cloud for files, calendars, and contacts, with WebDAV, CalDAV, and CardDAV.",
