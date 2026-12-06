@@ -74,9 +74,11 @@ Then add your services to `config.yaml`, as in [Your first config](https://askva
 
   See [Secrets](https://askvalet.dev/security/secrets/) for Docker secrets and the other sources that Valet supports.
 
+- **Services on other Tailnet devices.** The container uses Docker's DNS, so it cannot resolve MagicDNS names such as `sonarr.<tailnet>.ts.net`. To reach a service that runs as its own Tailnet device, such as another ScaleTail stack, see the [DNS section of the standard setup](../../documentation/standard-setup.md#dns).
+
 - **Other sign-in modes.** Valet also supports OpenID Connect and a sign-in proxy. `auth: { mode: none, trustNetwork: true }` turns on the controls without sign-in, for everyone who can reach the page. Use it only while the `ports` block stays commented out, so that only your Tailnet can reach Valet. See [Sign-in and network safety](https://askvalet.dev/start/sign-in/).
 
-- **LAN access.** The optional `ports` block publishes the web interface on port `7575` of the Docker host, over plain HTTP. Valet answers to IP addresses without `allowedHosts`, but browsers do not send its secure session cookie over plain HTTP, so sign-in there needs `auth.secureCookie: false`.
+- **LAN access.** The optional `ports` block publishes the web interface on port `7575` of the Docker host, over plain HTTP. Valet answers to IP addresses without `allowedHosts`. Add a host name on your network, such as `server.lan`, to `allowedHosts` as well. Browsers do not send the secure session cookie of Valet over plain HTTP, so sign-in there needs `auth.secureCookie: false`.
 
 ## Links
 

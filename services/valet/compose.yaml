@@ -47,7 +47,7 @@ services:
       start_period: 10s # Time to wait before starting health checks
     restart: always
 
-  # Valet
+  # Application
   application:
     image: ${IMAGE_URL} # Image to be used
     network_mode: service:tailscale # Sidecar configuration to route the service through Tailscale
