@@ -2267,6 +2267,21 @@
         "tailscale",
         "productivity"
       ]
+    },
+    {
+      "id": "zurg",
+      "name": "zurg",
+      "description": "WebDAV server that shows a Real-Debrid library as a folder for Plex, Jellyfin, and Emby.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/zurg/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/zurg/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/zurg",
+      "content_hash": "371a19d1b9e34f0b74ec1ca167f92246bdb7779a7ff5a73fba95b43d28ca80d8",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
     }
   ]
 }

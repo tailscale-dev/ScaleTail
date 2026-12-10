@@ -148,6 +148,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Storyteller**    | Platform for reading ebooks with synced audiobook narration.                                         | [Details](services/storyteller)    |
 | **Swing Music**    | Music player and streaming server for your local audio files.                                        | [Details](services/swing-music)    |
 | **Tautulli**       | Monitoring tool for Plex Media Server, with viewing history, statistics, and notifications.          | [Details](services/tautulli)       |
+| **zurg**           | WebDAV server that shows a Real-Debrid library as a folder for Plex, Jellyfin, and Emby.             | [Details](services/zurg)           |
 
 ### Productivity and collaboration
 
