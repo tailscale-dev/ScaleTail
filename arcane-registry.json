@@ -198,6 +198,22 @@
       ]
     },
     {
+      "id": "bitgauge",
+      "name": "BitGauge",
+      "description": "Speed test in the browser that measures the link from a device to your own server.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/bitgauge/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/bitgauge/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/bitgauge",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/bitgauge.png",
+      "content_hash": "bf41a66e9ff1cfdaa4ab45f4e0be1ded887d34d01e6489942b86c996fadda39d",
+      "tags": [
+        "tailscale",
+        "monitoring"
+      ]
+    },
+    {
       "id": "booklore",
       "name": "BookLore",
       "description": "Book manager and browser reader, with Kobo and KOReader sync. In maintenance mode.",
