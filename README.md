@@ -212,6 +212,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Dashy**              | Dashboard with status checks, widgets, and an editor in the web interface.                  | [Details](services/dashy)              |
 | **Glance**             | Dashboard that puts feeds, such as RSS, weather, and markets, on one page.                  | [Details](services/glance)             |
 | **Homarr**             | Dashboard with user accounts that shows live data from the apps you connect.                | [Details](services/homarr)             |
+| **Homeland**           | Dashboard set up in YAML, with status checks, Docker discovery, and host metrics.           | [Details](services/homeland)           |
 | **Homepage**           | Dashboard that you set up in YAML files, with bookmarks and live data from apps and Docker. | [Details](services/homepage)           |
 | **Homer**              | Static start page for your services, set up in one YAML file.                               | [Details](services/homer)              |
 | **New Wallpaper Who Dis** | Wallpaper server that rotates your collection on browsers, tablets, TVs, and dashboards.    | [Details](services/new-wallpaper-who-dis) |
