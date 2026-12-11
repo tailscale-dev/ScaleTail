@@ -28,6 +28,7 @@ services:
       - TS_LOCAL_ADDR_PORT=127.0.0.1:41234       # The <addr>:<port> for the healthz endpoint
       - TS_ACCEPT_DNS=true # MagicDNS resolves Tailnet names for web and worker, for example an OIDC provider on your Tailnet. See README.
       - TS_AUTH_ONCE=true
+      - TS_BOOT_TIMEOUT=24h # Wait up to 24h for Tailscale to connect at startup instead of exiting after 60s, which cuts the application off from its network
     configs:
       - source: ts-serve
         target: /config/serve.json
