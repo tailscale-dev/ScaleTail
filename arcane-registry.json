@@ -1823,6 +1823,21 @@
       ]
     },
     {
+      "id": "rex",
+      "name": "rex",
+      "description": "Server for Plex apps that streams its library from addons and the web; needs a Plex account.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/rex/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/rex/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/rex",
+      "content_hash": "33461c56e32d9cc2b4eda2162328a1190281cee53ce4a936999f8b3b252f8159",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
       "id": "rustdesk-server",
       "name": "RustDesk Server",
       "description": "Your own ID and relay server for RustDesk clients, so they skip the public servers.",
