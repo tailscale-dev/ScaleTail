@@ -10,7 +10,7 @@ This stack runs Overlook with a Tailscale sidecar, as described in [the standard
 | ------------- | ------------------------------------------------------------------ |
 | Web interface | `https://overlook.<tailnet>.ts.net`                                |
 | Service port  | `8080`                                                             |
-| Image         | `ghcr.io/bnlqn/overlook:0.8`                                       |
+| Image         | `ghcr.io/bnlqn/overlook:0.9`                                       |
 | Data          | `./overlook-data/config/` (`overlook.yaml` and the keys in `.env`) |
 
 ## Before you start
