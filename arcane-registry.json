@@ -1661,6 +1661,21 @@
       ]
     },
     {
+      "id": "pdf-anvil",
+      "name": "PDF Anvil",
+      "description": "PDF toolbox that runs in your browser. The container serves only static files.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pdf-anvil/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pdf-anvil/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/pdf-anvil",
+      "content_hash": "3768fc03b76c76d8930374397295a94828d1c283cbf69f369b8498f045964539",
+      "tags": [
+        "tailscale",
+        "productivity"
+      ]
+    },
+    {
       "id": "pi-hole",
       "name": "Pi-hole",
       "description": "DNS sinkhole that blocks ads and trackers for every device that uses it.",
