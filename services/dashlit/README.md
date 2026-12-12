@@ -10,7 +10,7 @@ DashLit has no built-in Tailscale support, so this stack runs it with a Tailscal
 | ------------- | ------------------------------------------------------ |
 | Web interface | `https://dashlit.<tailnet>.ts.net`                     |
 | Service port  | `8080`                                                 |
-| Image         | `ghcr.io/codewec/dashlit`                              |
+| Image         | `ghcr.io/codewec/dashlit:latest`                       |
 | Data          | `./dashlit-data/` (SQLite database and uploaded icons) |
 
 ## Before you start
