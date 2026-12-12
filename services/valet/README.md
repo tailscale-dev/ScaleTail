@@ -57,7 +57,7 @@ When Docker creates the folders instead, they belong to `root`. The container st
    docker logs app-valet
    ```
 
-   You can also create the account from the command line: `docker exec -it app-valet node dist/server.js user add <name>`.
+   You can also create the account from the command line: `docker exec -it app-valet node dist/server.js user add <name>`. Then run `docker compose restart application`, because Valet reads the accounts only at startup. Until then, the new account cannot sign in.
 
 Then add your services to `config.yaml`, as in [Your first config](https://askvalet.dev/start/first-config/). Valet applies changes to the file as soon as you save it.
 
