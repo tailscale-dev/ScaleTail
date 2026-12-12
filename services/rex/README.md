@@ -11,7 +11,7 @@ This stack runs rex with a Tailscale sidecar, as described in [the standard setu
 | Web interface | None. Open rex in a Plex app or at <https://app.plex.tv>          |
 | API           | `https://rex.<tailnet>.ts.net`                                    |
 | Service port  | `32400`                                                           |
-| Image         | `ghcr.io/debridmediamanager/rex:nightly`                          |
+| Image         | `ghcr.io/debridmediamanager/rex:0.7.0`                            |
 | Data          | `./rex-data/config` (library database, Plex claim)                |
 |               | `./rex-data/addons` (addons and their settings)                   |
 
