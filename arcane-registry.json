@@ -342,6 +342,22 @@
       ]
     },
     {
+      "id": "dashlit",
+      "name": "DashLit",
+      "description": "Dashboard for links and services, with accounts, private dashboards, and status checks.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dashlit/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dashlit/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/dashlit",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/dashlit.png",
+      "content_hash": "67ef64606dda5de1b04bac429a9f550a86b78ba611ba964dc9ea03415eaaa721",
+      "tags": [
+        "tailscale",
+        "dashboard"
+      ]
+    },
+    {
       "id": "ddns-updater",
       "name": "DDNS Updater",
       "description": "Updater that keeps DNS records pointed at your current public IP address.",

@@ -209,6 +209,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 
 | Service                | Description                                                                                 | Link                                   |
 | ---------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------- |
+| **DashLit**            | Dashboard for links and services, with accounts, private dashboards, and status checks.     | [Details](services/dashlit)            |
 | **Dashy**              | Dashboard with status checks, widgets, and an editor in the web interface.                  | [Details](services/dashy)              |
 | **Glance**             | Dashboard that puts feeds, such as RSS, weather, and markets, on one page.                  | [Details](services/glance)             |
 | **Homarr**             | Dashboard with user accounts that shows live data from the apps you connect.                | [Details](services/homarr)             |
