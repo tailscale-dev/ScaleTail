@@ -1825,13 +1825,13 @@
     {
       "id": "rex",
       "name": "rex",
-      "description": "Server for Plex apps that streams its library from addons and the web; needs a Plex account.",
+      "description": "Unofficial server for Plex apps. Plex may take action against the account that claims rex.",
       "version": "1.0.0",
       "author": "ScaleTail",
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/rex/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/rex/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/rex",
-      "content_hash": "33461c56e32d9cc2b4eda2162328a1190281cee53ce4a936999f8b3b252f8159",
+      "content_hash": "b1b36adcb74b59e0049434578480a6414f20bc2fa47041ba0bd65229c188788f",
       "tags": [
         "tailscale",
         "media"

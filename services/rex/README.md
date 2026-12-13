@@ -1,6 +1,6 @@
 # rex
 
-[rex](https://rex.debridmediamanager.com/) is a server for the Plex apps that streams its library from addons and other sources over the web instead of from a disk. rex is source-available, free for noncommercial use, and not made by Plex.
+[rex](https://rex.debridmediamanager.com/) is an unofficial server for Plex apps that streams media from addons and other sources. Use a [separate account](#before-you-start) to claim rex because it registers as a Plex server with plex.tv and Plex could take action against that account.
 
 This stack runs rex with a Tailscale sidecar, as described in [the standard setup](../../documentation/standard-setup.md).
 
@@ -18,7 +18,7 @@ This stack runs rex with a Tailscale sidecar, as described in [the standard setu
 ## Before you start
 
 - **Tailnet name.** Set `TAILNET_DOMAIN` in `.env` to your tailnet's DNS name, such as `tail1234.ts.net`. The Plex apps get this address from plex.tv. Compose stops with an error until it is set.
-- **Plex account.** Make a new, free Plex account for rex and claim rex with that one, not with the account you watch with. rex is not made by Plex, and Plex could take action against an account that claims it.
+- **Plex account.** Create a free Plex account just for rex. Keep your usual account for watching.
 - **Claim code.** Signed in as that account, copy a code from <https://www.plex.tv/claim>, set `REX_CLAIM` in `.env` to it, and start the stack within five minutes. Without a claim, no Plex app can use rex.
 
 ## Deviations from the standard setup
@@ -32,8 +32,12 @@ This stack runs rex with a Tailscale sidecar, as described in [the standard setu
 2. At <https://app.plex.tv>, signed in as the account made for rex, open Settings, then Manage Library Access, and share every library with the account you watch with. Accept the invite as that account.
 3. Open a Plex app on a device in your Tailnet. The first films appear about ten minutes after the start.
 
+## Troubleshooting
+
+**Plex apps cannot connect.** rex announces `https://<SERVICE>.<TAILNET_DOMAIN>:443` to plex.tv. Check the device name on the [Machines page](https://login.tailscale.com/admin/machines). If an older device still holds the name `rex`, Tailscale may have named this one `rex-1`. Confirm which device is obsolete, rename it to free up the name, then rename the current device to match `SERVICE` in `.env`. Run `docker compose restart` and try connecting again.
+
 ## Links
 
 - [rex guides](https://notes.debridmediamanager.com/rex/)
-- [rex source code](https://github.com/debridmediamanager/rex)
+- [rex source code](https://github.com/debridmediamanager/rex) (free for noncommercial use)
 - [rex-addons source code](https://github.com/debridmediamanager/rex-addons)
