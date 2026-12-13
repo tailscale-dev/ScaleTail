@@ -2221,6 +2221,21 @@
       ]
     },
     {
+      "id": "valet",
+      "name": "Valet",
+      "description": "Dashboard for your homelab with live data from apps and an optional AI assistant.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/valet/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/valet/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/valet",
+      "content_hash": "345cc2a0e996e38fff174bd42952f96535ffd58f826e6714650d9366ebf515ab",
+      "tags": [
+        "tailscale",
+        "dashboard"
+      ]
+    },
+    {
       "id": "vaultwarden",
       "name": "Vaultwarden",
       "description": "Unofficial password manager server for the Bitwarden apps and extensions.",
