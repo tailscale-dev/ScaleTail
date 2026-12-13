@@ -245,6 +245,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | ---------------------- | ------------------------------------------------------------------------------------- | ------------------------------------- |
 | **Beszel Agent**       | Agent that sends system and Docker stats to a Beszel hub.                             | [Details](services/beszel-agent)      |
 | **Beszel Hub**         | Server monitor with history, Docker stats, and alerts.                                | [Details](services/beszel-hub)        |
+| **BitGauge**           | Speed test in the browser that measures the link from a device to your own server.    | [Details](services/bitgauge)          |
 | **changedetection.io** | Monitor that watches web pages and notifies you when their content changes.           | [Details](services/changedetection-io) |
 | **Gatus**              | Status page and scheduled health checks for websites and services.                   | [Details](services/gatus)             |
 | **Grafana**            | Dashboards and alerts for metrics, logs, and traces from many data sources.           | [Details](services/grafana)           |
