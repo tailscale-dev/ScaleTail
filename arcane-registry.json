@@ -869,6 +869,21 @@
       ]
     },
     {
+      "id": "homeland",
+      "name": "Homeland",
+      "description": "Dashboard set up in YAML, with status checks, Docker discovery, and host metrics.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homeland/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homeland/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/homeland",
+      "content_hash": "8561a0420fdb1036122e8d057661b6e34d1ae1492b40565f8ab7f4046d33cc58",
+      "tags": [
+        "tailscale",
+        "dashboard"
+      ]
+    },
+    {
       "id": "homepage",
       "name": "Homepage",
       "description": "Dashboard that you set up in YAML files, with bookmarks and live data from apps and Docker.",
