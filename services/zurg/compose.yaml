@@ -75,6 +75,7 @@ services:
       tailscale:
         condition: service_healthy
         restart: true # Restart this service when Compose restarts the sidecar, whose network it uses
+    # Healthcheck: report an outage after 3 failed checks instead of waiting for the image's 1000 retries.
     healthcheck:
       test: ["CMD", "curl", "-fs", "-o", "/dev/null", "http://127.0.0.1:9999/http/version.txt"] # Check if the service is responding
       interval: 1m # How often to perform the check
