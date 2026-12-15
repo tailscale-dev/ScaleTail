@@ -1823,6 +1823,21 @@
       ]
     },
     {
+      "id": "runwisp",
+      "name": "RunWisp",
+      "description": "Cron daemon and process supervisor that keeps the output and exit code of every run.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/runwisp/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/runwisp/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/runwisp",
+      "content_hash": "a9838deb9eef6da2b0c296d157b920a3ae843c321864616df471c199b22a51de",
+      "tags": [
+        "tailscale",
+        "development"
+      ]
+    },
+    {
       "id": "rustdesk-server",
       "name": "RustDesk Server",
       "description": "Your own ID and relay server for RustDesk clients, so they skip the public servers.",
