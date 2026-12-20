@@ -1839,6 +1839,21 @@
       ]
     },
     {
+      "id": "rex",
+      "name": "rex",
+      "description": "Unofficial server for Plex apps. Plex may take action against the account that claims rex.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/rex/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/rex/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/rex",
+      "content_hash": "b1b36adcb74b59e0049434578480a6414f20bc2fa47041ba0bd65229c188788f",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
       "id": "rustdesk-server",
       "name": "RustDesk Server",
       "description": "Your own ID and relay server for RustDesk clients, so they skip the public servers.",
@@ -2282,6 +2297,21 @@
       "tags": [
         "tailscale",
         "productivity"
+      ]
+    },
+    {
+      "id": "zurg",
+      "name": "zurg",
+      "description": "Closed-source WebDAV server that shows a Real-Debrid library as a folder for Plex and Jellyfin.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/zurg/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/zurg/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/zurg",
+      "content_hash": "83cef989b08ba55ed143675787abf82684f089914c46b5c53baebf205d7303d4",
+      "tags": [
+        "tailscale",
+        "media"
       ]
     }
   ]
