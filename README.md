@@ -142,12 +142,14 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **qui**            | Web interface for qBittorrent that manages several instances, with automations and cross-seed.       | [Details](services/qui)            |
 | **Radarr**         | Movie manager that searches Usenet and BitTorrent and sorts files into your library.                 | [Details](services/radarr)         |
 | **Recyclarr**      | Tool that applies TRaSH Guides quality profiles from a YAML file to Radarr and Sonarr on a schedule. | [Details](services/recyclarr)      |
+| **rex**            | Unofficial server for Plex apps. Plex may take action against the account that claims rex.           | [Details](services/rex)            |
 | **Seerr**          | Request manager for Plex, Jellyfin, and Emby that sends approved requests to Radarr and Sonarr.      | [Details](services/seerr)          |
 | **Slink**          | Image hosting platform that shares uploads through links.                                            | [Details](services/slink)          |
 | **Sonarr**         | Series manager that searches Usenet and BitTorrent for new episodes.                                 | [Details](services/sonarr)         |
 | **Storyteller**    | Platform for reading ebooks with synced audiobook narration.                                         | [Details](services/storyteller)    |
 | **Swing Music**    | Music player and streaming server for your local audio files.                                        | [Details](services/swing-music)    |
 | **Tautulli**       | Monitoring tool for Plex Media Server, with viewing history, statistics, and notifications.          | [Details](services/tautulli)       |
+| **zurg**           | Closed-source WebDAV server that shows a Real-Debrid library as a folder for Plex and Jellyfin.      | [Details](services/zurg)           |
 
 ### Productivity and collaboration
 
@@ -209,6 +211,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 
 | Service                | Description                                                                                 | Link                                   |
 | ---------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------- |
+| **DashLit**            | Dashboard for links and services, with accounts, private dashboards, and status checks.     | [Details](services/dashlit)            |
 | **Dashy**              | Dashboard with status checks, widgets, and an editor in the web interface.                  | [Details](services/dashy)              |
 | **Glance**             | Dashboard that puts feeds, such as RSS, weather, and markets, on one page.                  | [Details](services/glance)             |
 | **Homarr**             | Dashboard with user accounts that shows live data from the apps you connect.                | [Details](services/homarr)             |
@@ -216,6 +219,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Homepage**           | Dashboard that you set up in YAML files, with bookmarks and live data from apps and Docker. | [Details](services/homepage)           |
 | **Homer**              | Static start page for your services, set up in one YAML file.                               | [Details](services/homer)              |
 | **New Wallpaper Who Dis** | Wallpaper server that rotates your collection on browsers, tablets, TVs, and dashboards.    | [Details](services/new-wallpaper-who-dis) |
+| **Overlook**           | Read-only page of your homelab's problems, state, and chores, read from the tools you run.  | [Details](services/overlook)           |
 
 ### Development tools
 
@@ -246,6 +250,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | ---------------------- | ------------------------------------------------------------------------------------- | ------------------------------------- |
 | **Beszel Agent**       | Agent that sends system and Docker stats to a Beszel hub.                             | [Details](services/beszel-agent)      |
 | **Beszel Hub**         | Server monitor with history, Docker stats, and alerts.                                | [Details](services/beszel-hub)        |
+| **BitGauge**           | Speed test in the browser that measures the link from a device to your own server.    | [Details](services/bitgauge)          |
 | **changedetection.io** | Monitor that watches web pages and notifies you when their content changes.           | [Details](services/changedetection-io) |
 | **Gatus**              | Status page and scheduled health checks for websites and services.                   | [Details](services/gatus)             |
 | **Grafana**            | Dashboards and alerts for metrics, logs, and traces from many data sources.           | [Details](services/grafana)           |
