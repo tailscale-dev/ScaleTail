@@ -16,7 +16,8 @@ This stack runs RunWisp with a Tailscale sidecar, as described in [the standard 
 
 ## Before you start
 
-Set `RUNWISP_PASSWORD` in `.env`. It is the password for the web interface. Generate one with `openssl rand -hex 24`. Compose stops with an error until it is set.
+- **Config folder.** Run `mkdir -p runwisp-data/config` before the first start. Otherwise Docker creates the folder as `root`, and you need `sudo` to edit `runwisp.toml`.
+- **Password.** Set `RUNWISP_PASSWORD` in `.env`. It is the password for the web interface. Generate one with `openssl rand -hex 24`. Compose stops with an error until it is set.
 
 ## Deviations from the standard setup
 
@@ -34,7 +35,7 @@ None.
 
 ## Configuration
 
-- **Tools for your tasks.** A task runs with `/bin/sh -c` inside the RunWisp container, which has `bash`, `tzdata`, and `ca-certificates` and little else. To run tasks in other containers, use the `runwisp/runwisp:1-docker` image and mount `/var/run/docker.sock`. See [Where tasks run](https://docs.runwisp.com/getting-started/docker/#where-tasks-run).
+- **Tools for your tasks.** A task runs with `/bin/sh -c` inside the RunWisp container, which has `bash`, `tzdata`, and `ca-certificates` and little else. To run tasks in other containers, use the `runwisp/runwisp:1-docker` image and mount `/var/run/docker.sock`. Every task then has root-level access to the Docker host. See [Where tasks run](https://docs.runwisp.com/getting-started/docker/#where-tasks-run).
 - **Other Tailnet devices.** A task reaches other Tailnet devices by their Tailscale IP address. To use MagicDNS names instead, see the [DNS section of the standard setup](../../documentation/standard-setup.md#dns).
 
 ## Links
