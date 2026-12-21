@@ -220,6 +220,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Homer**              | Static start page for your services, set up in one YAML file.                               | [Details](services/homer)              |
 | **New Wallpaper Who Dis** | Wallpaper server that rotates your collection on browsers, tablets, TVs, and dashboards.    | [Details](services/new-wallpaper-who-dis) |
 | **Overlook**           | Read-only page of your homelab's problems, state, and chores, read from the tools you run.  | [Details](services/overlook)           |
+| **Valet**              | Dashboard for your homelab with live data from apps and an optional AI assistant.           | [Details](services/valet)              |
 
 ### Development tools
 
