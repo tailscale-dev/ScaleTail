@@ -13,6 +13,8 @@ Each stack runs two containers that share one network namespace.
 
 The application uses `network_mode: service:tailscale` and starts only after the `tailscale` container reports healthy. When Compose restarts the `tailscale` container, such as with `docker compose restart`, it also restarts the application, because the application must join the new network of the container. If the `tailscale` container stops on its own and Docker restarts it, Compose is not involved, and the application keeps the old network. `TS_BOOT_TIMEOUT=24h` prevents this when Tailscale cannot connect at startup: the container then waits up to 24 hours instead of stopping after 60 seconds. After any other restart, run `docker compose restart` to reconnect every container of the stack.
 
+The `tailscale` container uses the `tailscale/tailscale:stable` image, the tag that [Tailscale recommends for containers](https://tailscale.com/kb/1067/update#auto-updates-for-docker-containers). Tailscale moves `stable` to a new release when it starts the auto-updates for that release, which can be weeks after the release itself.
+
 ## Tailnet access
 
 - **Web interface.** [Tailscale Serve](https://tailscale.com/kb/1312/serve) publishes the web interface at `https://<service>.<tailnet>.ts.net` and forwards it to the internal port of the application. `<service>` is the value of `SERVICE`, and `<tailnet>.ts.net` is your [Tailnet DNS name](https://tailscale.com/kb/1217/tailnet-name), for example `tail1234.ts.net`.

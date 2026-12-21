@@ -16,7 +16,7 @@ services:
 # Every variable used in this file must be defined there.
   # Tailscale Sidecar Configuration
   tailscale:
-    image: tailscale/tailscale:latest # Image to be used (for example tailscale/tailscale:latest)
+    image: tailscale/tailscale:stable # Image to be used (for example tailscale/tailscale:stable)
     container_name: tailscale-${SERVICE} # Name for local container management
     hostname: ${SERVICE} # Name used within your Tailscale environment
     environment:
