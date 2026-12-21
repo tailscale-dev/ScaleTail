@@ -211,8 +211,9 @@ Preserve valid service-specific exceptions.
 
 A service is archived when upstream archives the project. It is unmaintained
 when upstream has made no commit for 12 months, or has published no new image
-of the tag that the stack uses for 12 months. A tag that the stack pins while
-upstream publishes newer images is not unmaintained: update the pin instead.
+of the tag that the stack uses for 12 months. Nightly and development builds do
+not count. A tag that the stack pins while upstream publishes newer releases is
+not unmaintained: update the pin instead.
 
 - Move the row of the service in the root `README.md` to "Archived and
   unmaintained", in alphabetical order, and fill in the status, such as

@@ -293,7 +293,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 
 ### Archived and unmaintained
 
-Upstream has archived these projects, or has made no commit or published no new image of them for 12 months. The images that these stacks run get no security fixes, so they become more vulnerable over time as new flaws are found. Run them only on your tailnet, do not enable Tailscale Funnel for them, and move to a maintained alternative when you can.
+Upstream has archived these projects, or has made no commit or published no new release image of them for 12 months, not counting nightly or development builds. The images that these stacks run get no security fixes, so they become more vulnerable over time as new flaws are found. Run them only on your tailnet, do not enable Tailscale Funnel for them, and move to a maintained alternative when you can.
 
 | Service                | Description                                                                        | Status                            | Link                                   |
 | ---------------------- | ---------------------------------------------------------------------------------- | --------------------------------- | -------------------------------------- |

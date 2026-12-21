@@ -392,14 +392,14 @@
     {
       "id": "dockge",
       "name": "Dockge",
-      "description": "Web interface to manage Docker Compose stacks.",
+      "description": "Unmaintained: no new release since March 2025. Web interface to manage Docker Compose stacks.",
       "version": "1.0.0",
       "author": "ScaleTail",
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dockge/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dockge/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/dockge",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/dockge.png",
-      "content_hash": "3e5e64f7af543b57dbb29223118e63dd1e4da18f98b798e9d2f52a5a59747729",
+      "content_hash": "d19f016bfabe5c3c17af1b0734532e820bf7f5086fe44e6cbab8b0faeff824ab",
       "tags": [
         "tailscale",
         "unmaintained"
@@ -520,14 +520,14 @@
     {
       "id": "file-browser",
       "name": "File Browser",
-      "description": "Web file manager for one folder on your server.",
+      "description": "Archived. Web file manager for one folder on your server.",
       "version": "1.0.0",
       "author": "ScaleTail",
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/file-browser/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/file-browser/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/file-browser",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/file-browser.png",
-      "content_hash": "7bed93ae5dc1d4cfacf0e06fecfee1b51cf962ef84e2ccf7864a36ea6ff4615f",
+      "content_hash": "97889136434fca8df2a6669c6ba7464e65ca94e13fe995dc87874598f1f0c288",
       "tags": [
         "tailscale",
         "unmaintained"
@@ -791,14 +791,14 @@
     {
       "id": "haptic",
       "name": "Haptic",
-      "description": "Markdown note editor that keeps notes in the browser, not on the server.",
+      "description": "Unmaintained: no commits since October 2025. Markdown note editor that keeps notes in the browser, not on the server.",
       "version": "1.0.0",
       "author": "ScaleTail",
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/haptic/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/haptic/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/haptic",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/haptic.png",
-      "content_hash": "7b47c0c118356441eababddbe887991416b68493142b08adfee23a4ffa771e50",
+      "content_hash": "3cd3da40c1db8bbf3f2c8198038d156929e9e44c89fa81dd5303a30ec2c422d9",
       "tags": [
         "tailscale",
         "unmaintained"
@@ -807,14 +807,14 @@
     {
       "id": "hemmelig",
       "name": "Hemmelig",
-      "description": "Encrypted secret sharing by link, with secrets deleted after reading or on expiry.",
+      "description": "Archived. Encrypted secret sharing by link, with secrets deleted after reading or on expiry.",
       "version": "1.0.0",
       "author": "ScaleTail",
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/hemmelig/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/hemmelig/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/hemmelig",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/hemmelig.png",
-      "content_hash": "7d06662b221865d1863d9044b9da12f81e2f23582fd6f0a1aa28ddf459ee1c1b",
+      "content_hash": "64bf244c702b13ad0a3bcb8699d7c39b9864bf358018778cdcfb5319b5eb38c4",
       "tags": [
         "tailscale",
         "unmaintained"
@@ -1027,14 +1027,14 @@
     {
       "id": "it-tools",
       "name": "IT-Tools",
-      "description": "Online tools for developers and IT staff, such as converters and generators.",
+      "description": "Unmaintained: no new release since October 2024. Online tools for developers and IT staff, such as converters and generators.",
       "version": "1.0.0",
       "author": "ScaleTail",
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/it-tools/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/it-tools/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/it-tools",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/it-tools.png",
-      "content_hash": "095da3dbb971754063b7471f0ad2aed0f44cbf1675b2b875ce4c661b1924bc4c",
+      "content_hash": "cef27052a3ab5b5a9462124845ec0f010ddfff1ae1a4a04a1cc7078f620088d6",
       "tags": [
         "tailscale",
         "unmaintained"
@@ -1379,14 +1379,14 @@
     {
       "id": "musicbrainz-picard",
       "name": "MusicBrainz Picard",
-      "description": "MusicBrainz tag editor that writes tags and cover art, used in your browser.",
+      "description": "Unmaintained: no new image since March 2025. MusicBrainz tag editor that writes tags and cover art, used in your browser.",
       "version": "1.0.0",
       "author": "ScaleTail",
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/musicbrainz-picard/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/musicbrainz-picard/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/musicbrainz-picard",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/musicbrainz-picard.png",
-      "content_hash": "91bc24735343fab33a63aacc4206df68bb43b5faf944252fe78da8cdc2bba495",
+      "content_hash": "930446d1c72413432f155d764af3136d75cd7bff9c6f2b91204ced7c61a2872b",
       "tags": [
         "tailscale",
         "unmaintained"
@@ -1679,14 +1679,14 @@
     {
       "id": "pingvin-share",
       "name": "Pingvin Share",
-      "description": "File sharing platform with links that can expire.",
+      "description": "Archived. File sharing platform with links that can expire.",
       "version": "1.0.0",
       "author": "ScaleTail",
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pingvin-share/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pingvin-share/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/pingvin-share",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/pingvin-share.png",
-      "content_hash": "2e6a9306b48d399b78ea3c3d1475be1c1bbebe93c3dce012886e6b1a8581c435",
+      "content_hash": "fd3b5152cb484b49573a80776c949da11781a2227c90385b1a3b456cbf01824a",
       "tags": [
         "tailscale",
         "unmaintained"
