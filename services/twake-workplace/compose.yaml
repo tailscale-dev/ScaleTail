@@ -46,7 +46,7 @@ configs:
 # Settings shared by the Tailscale devices of the apps. Each app needs its own device,
 # because cozy-stack serves every app on its own host name.
 x-tailscale-app: &tailscale-app
-  image: tailscale/tailscale:latest # Image to be used
+  image: tailscale/tailscale:stable # Image to be used
   environment:
     - TS_AUTHKEY=${TS_AUTHKEY}
     - TS_STATE_DIR=/var/lib/tailscale
@@ -76,7 +76,7 @@ services:
 # Every variable used in this file must be defined there, unless it has a default such as ${VAR:-value}.
   # Tailscale Sidecar Configuration
   tailscale:
-    image: tailscale/tailscale:latest # Image to be used
+    image: tailscale/tailscale:stable # Image to be used
     container_name: tailscale-${SERVICE} # Name for local container management
     hostname: ${SERVICE} # Name used within your Tailscale environment
     environment:

@@ -69,7 +69,8 @@ do not have to fix the rest of a stack that you touch.
      list the `env_file` under "Deviations from the standard setup".
    - Write the image tag explicitly and use the tag upstream recommends. Pin
      databases, caches, and search engines to a major or major.minor tag. When
-     you pin an exact version, say why in a comment.
+     you pin an exact version, say why in a comment. Keep the Tailscale sidecar
+     on `tailscale/tailscale:stable`, as the template does.
    - Keep application data under `./${SERVICE}-data/`, so that `.gitignore`
      covers it. A file that the repository must track inside such a folder
      needs its own exception in `.gitignore`, as for Dashy and Dozzle.

@@ -299,7 +299,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 
 ## Update a stack
 
-Most stacks use the `latest` image tag. To get newer images, run this from the service directory:
+The Tailscale container uses the `stable` image tag, and most applications use `latest`. To get newer images, run this from the service directory:
 
 ```sh
 docker compose pull
