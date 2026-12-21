@@ -242,6 +242,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Node-RED**     | Low-code, flow-based tool for event-driven applications.                                | [Details](services/node-red)  |
 | **Ollama**       | Runtime for large language models, with an OpenAI-compatible API and no login.          | [Details](services/ollama)    |
 | **Portainer**    | Web interface to manage Docker containers, images, volumes, and networks.               | [Details](services/portainer) |
+| **RunWisp**      | Cron daemon and process supervisor that keeps the output and exit code of every run.    | [Details](services/runwisp)   |
 | **SearXNG**      | Metasearch engine that combines results from many search services without tracking.     | [Details](services/searxng)   |
 | **Semaphore UI** | Web interface to run Ansible playbooks, Terraform, and scripts, with schedules.         | [Details](services/semaphore-ui) |
 
