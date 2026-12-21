@@ -11,7 +11,9 @@ Each stack runs two containers that share one network namespace.
 | `tailscale`     | `tailscale-<service>`   | Joins your Tailnet as a device named after `SERVICE` in `.env`.       |
 | `application`   | `app-<service>`         | Runs the service and uses the network of the `tailscale` container.   |
 
-The application uses `network_mode: service:tailscale` and starts only after the `tailscale` container reports healthy. When Compose restarts the `tailscale` container, such as with `docker compose restart`, it also restarts the application, because the application must join the new network of the container. If the `tailscale` container stops on its own and Docker restarts it, Compose is not involved, and the application keeps the old network. Run `docker compose restart` to reconnect every container of the stack.
+The application uses `network_mode: service:tailscale` and starts only after the `tailscale` container reports healthy. When Compose restarts the `tailscale` container, such as with `docker compose restart`, it also restarts the application, because the application must join the new network of the container. If the `tailscale` container stops on its own and Docker restarts it, Compose is not involved, and the application keeps the old network. `TS_BOOT_TIMEOUT=24h` prevents this when Tailscale cannot connect at startup: the container then waits up to 24 hours instead of stopping after 60 seconds. After any other restart, run `docker compose restart` to reconnect every container of the stack.
+
+The `tailscale` container uses the `tailscale/tailscale:stable` image, the tag that [Tailscale recommends for containers](https://tailscale.com/kb/1067/update#auto-updates-for-docker-containers). Tailscale moves `stable` to a new release when it starts the auto-updates for that release, which can be weeks after the release itself.
 
 ## Tailnet access
 
@@ -53,6 +55,12 @@ The containers use Docker's DNS by default, so the application can reach other c
 - To reach another Tailnet device from the application, use its Tailscale IP address.
 - To use MagicDNS names instead, uncomment `TS_ACCEPT_DNS=true`. This replaces Docker's DNS, so Compose service names no longer resolve. Do not use it in a stack where the application depends on other containers by name.
 - If name resolution fails in general, uncomment the `dns` block to use the server from `DNS_SERVER`.
+
+## Updates and security
+
+Each stack runs the images that its upstream project publishes, and ScaleTail does not audit them. Any software can become vulnerable over time, as new flaws are found in it and in what it depends on. Update your stacks regularly, as [Update a stack](../README.md#update-a-stack) describes, and follow the security advisories of the applications you run.
+
+A stack whose upstream project is archived, or has had no commit or no new image of the tag that the stack uses for 12 months, not counting nightly or development builds, is listed under [Archived and unmaintained](../README.md#archived-and-unmaintained). Its README starts with a security notice. Such a stack gets no fixes from upstream, so run it only on your Tailnet, do not enable Tailscale Funnel for it, and move to a maintained alternative when you can.
 
 ## Icon in Arcane
 

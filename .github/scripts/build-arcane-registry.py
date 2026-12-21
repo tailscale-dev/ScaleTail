@@ -19,7 +19,8 @@ OUTPUT = "arcane-registry.json"
 REPO = "https://github.com/tailscale-dev/ScaleTail"
 RAW = "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services"
 SKIP = {"arcane", "arcane-agent"}
-# Category in README.md -> tag. Arcane's community registry uses the same tags.
+# Category in README.md -> tag. Arcane's community registry uses the same tags,
+# except "unmaintained", which marks the stacks that get no upstream fixes.
 TAGS = {
     "Networking and security": "networking",
     "Media and entertainment": "media",
@@ -30,6 +31,7 @@ TAGS = {
     "Smart home": "home-automation",
     "Utilities": "tools",
     "Food and wellness": "household",
+    "Archived and unmaintained": "unmaintained",
 }
 ROW = re.compile(r"^\| \*\*(.+?)\*\* *\| *(.+?) *\| .*\]\(/?services/([^)/]+)/?\)")
 SLUG = re.compile(r"^[a-z0-9-]+$")
@@ -52,7 +54,14 @@ for line in open("README.md", encoding="utf-8"):
     if line.startswith("### "):
         category = line[4:].strip()
     elif match := ROW.match(line):
-        rows[match[3]] = (match[1], plain(match[2]), category)
+        description = plain(match[2])
+        if category == "Archived and unmaintained":
+            # Arcane shows the description, not the Status column, so put the
+            # status in front of it: "Archived." or "Unmaintained: no new ...".
+            status = line.split("|")[3].strip()
+            prefix = "Archived" if status == "Archived" else "Unmaintained: " + status[0].lower() + status[1:]
+            description = f"{prefix}. {description}"
+        rows[match[3]] = (match[1], description, category)
 
 files = {}
 tracked = subprocess.run(["git", "ls-files", "services"], capture_output=True, text=True, check=True)

@@ -27,6 +27,7 @@
 - [ ] I have performed a self-review of my code and followed the [templates](https://github.com/tailscale-dev/ScaleTail/tree/main/templates/service-template) structure.
 - [ ] I did not commit a working auth key, password, token, or other credential.
 - [ ] The service README uses the headings of the template, in the same order, and is up to date.
+- [ ] A new service has at least 250 stars on the forge that hosts its source code, as [CONTRIBUTING.md](https://github.com/tailscale-dev/ScaleTail/blob/main/CONTRIBUTING.md#add-a-service) requires, or this PR adds no service.
 - [ ] I added, removed, or renamed the service in the [root README.md](https://github.com/tailscale-dev/ScaleTail/blob/main/README.md), in alphabetical order, or this PR does not change the list of services.
 - [ ] I ran `python3 .github/scripts/build-arcane-registry.py` and committed `arcane-registry.json` if it changed. A new service has the icon from [selfh.st/icons](https://selfh.st/icons) in its `x-arcane` block, or no block when selfh.st has none.
 

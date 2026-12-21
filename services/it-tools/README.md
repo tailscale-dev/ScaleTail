@@ -2,6 +2,9 @@
 
 [IT-Tools](https://github.com/CorentinTh/it-tools) is a collection of online tools for developers and IT staff.
 
+> [!WARNING]
+> IT-Tools has had no new release since October 2024. The image that this stack runs gets no security fixes, so it becomes more vulnerable over time as new flaws are found. Run it only on your tailnet, do not enable Tailscale Funnel for it, and move to a maintained alternative when you can.
+
 This stack runs IT-Tools with a Tailscale sidecar, as described in [the standard setup](../../documentation/standard-setup.md).
 
 ## At a glance

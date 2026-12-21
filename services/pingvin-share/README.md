@@ -2,7 +2,8 @@
 
 [Pingvin Share](https://github.com/stonith404/pingvin-share) is a file sharing platform with links that can expire.
 
-Upstream archived the project on June 29, 2025. Its author points to the maintained fork Pingvin Share X.
+> [!WARNING]
+> Upstream archived Pingvin Share on June 29, 2025. Its author points to the maintained fork Pingvin Share X. The image that this stack runs gets no security fixes, so it becomes more vulnerable over time as new flaws are found. Run it only on your tailnet, do not enable Tailscale Funnel for it, and move to a maintained alternative when you can.
 
 This stack runs Pingvin Share with a Tailscale sidecar, as described in [the standard setup](../../documentation/standard-setup.md).
 

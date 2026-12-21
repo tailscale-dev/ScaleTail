@@ -392,17 +392,17 @@
     {
       "id": "dockge",
       "name": "Dockge",
-      "description": "Web interface to manage Docker Compose stacks.",
+      "description": "Unmaintained: no new release since March 2025. Web interface to manage Docker Compose stacks.",
       "version": "1.0.0",
       "author": "ScaleTail",
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dockge/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dockge/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/dockge",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/dockge.png",
-      "content_hash": "fdf36bc76e032ea56725ae6b298798dba3f98c738114d157021eadda55f9b818",
+      "content_hash": "d19f016bfabe5c3c17af1b0734532e820bf7f5086fe44e6cbab8b0faeff824ab",
       "tags": [
         "tailscale",
-        "development"
+        "unmaintained"
       ]
     },
     {
@@ -520,17 +520,17 @@
     {
       "id": "file-browser",
       "name": "File Browser",
-      "description": "Archived. Web file manager for one folder on your server, with no further security fixes.",
+      "description": "Archived. Web file manager for one folder on your server.",
       "version": "1.0.0",
       "author": "ScaleTail",
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/file-browser/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/file-browser/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/file-browser",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/file-browser.png",
-      "content_hash": "f4c26f7765b0a456c8d610f0d0497a731a1791f7aac51741967afc3f0d06b0b2",
+      "content_hash": "97889136434fca8df2a6669c6ba7464e65ca94e13fe995dc87874598f1f0c288",
       "tags": [
         "tailscale",
-        "productivity"
+        "unmaintained"
       ]
     },
     {
@@ -791,17 +791,17 @@
     {
       "id": "haptic",
       "name": "Haptic",
-      "description": "Markdown note editor that keeps notes in the browser, not on the server.",
+      "description": "Unmaintained: no commits since October 2025. Markdown note editor that keeps notes in the browser, not on the server.",
       "version": "1.0.0",
       "author": "ScaleTail",
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/haptic/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/haptic/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/haptic",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/haptic.png",
-      "content_hash": "0c4d96cd52220fa1e15dc9e994c03c5edd453a30137edac1030bcc14e9e1a7dc",
+      "content_hash": "3cd3da40c1db8bbf3f2c8198038d156929e9e44c89fa81dd5303a30ec2c422d9",
       "tags": [
         "tailscale",
-        "productivity"
+        "unmaintained"
       ]
     },
     {
@@ -814,10 +814,10 @@
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/hemmelig/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/hemmelig",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/hemmelig.png",
-      "content_hash": "7467011d92b460917df5a4c80f046695864d46cedf64f0fb8aaeb31e2ab9d208",
+      "content_hash": "64bf244c702b13ad0a3bcb8699d7c39b9864bf358018778cdcfb5319b5eb38c4",
       "tags": [
         "tailscale",
-        "tools"
+        "unmaintained"
       ]
     },
     {
@@ -1027,17 +1027,17 @@
     {
       "id": "it-tools",
       "name": "IT-Tools",
-      "description": "Online tools for developers and IT staff, such as converters and generators.",
+      "description": "Unmaintained: no new release since October 2024. Online tools for developers and IT staff, such as converters and generators.",
       "version": "1.0.0",
       "author": "ScaleTail",
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/it-tools/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/it-tools/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/it-tools",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/it-tools.png",
-      "content_hash": "07f294dceaceaf1ea28f89a47f5aea6050b83026ab1f197ba1764bdb65a7305d",
+      "content_hash": "cef27052a3ab5b5a9462124845ec0f010ddfff1ae1a4a04a1cc7078f620088d6",
       "tags": [
         "tailscale",
-        "development"
+        "unmaintained"
       ]
     },
     {
@@ -1379,17 +1379,17 @@
     {
       "id": "musicbrainz-picard",
       "name": "MusicBrainz Picard",
-      "description": "MusicBrainz tag editor that writes tags and cover art, used in your browser.",
+      "description": "Unmaintained: no new image since March 2025. MusicBrainz tag editor that writes tags and cover art, used in your browser.",
       "version": "1.0.0",
       "author": "ScaleTail",
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/musicbrainz-picard/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/musicbrainz-picard/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/musicbrainz-picard",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/musicbrainz-picard.png",
-      "content_hash": "efb3cfbd96c61be46eb5a068c030e06df79af841b4ad3596ab148fcc6b6c0f4c",
+      "content_hash": "930446d1c72413432f155d764af3136d75cd7bff9c6f2b91204ced7c61a2872b",
       "tags": [
         "tailscale",
-        "media"
+        "unmaintained"
       ]
     },
     {
@@ -1701,10 +1701,10 @@
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pingvin-share/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/pingvin-share",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/pingvin-share.png",
-      "content_hash": "7a3708a3c70899ba1fa07e1b6ba23d3305c3c963164d2e7c9d267a5b06c21b15",
+      "content_hash": "fd3b5152cb484b49573a80776c949da11781a2227c90385b1a3b456cbf01824a",
       "tags": [
         "tailscale",
-        "productivity"
+        "unmaintained"
       ]
     },
     {
@@ -1912,6 +1912,21 @@
       "tags": [
         "tailscale",
         "media"
+      ]
+    },
+    {
+      "id": "runwisp",
+      "name": "RunWisp",
+      "description": "Cron daemon and process supervisor that keeps the output and exit code of every run.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/runwisp/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/runwisp/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/runwisp",
+      "content_hash": "a9838deb9eef6da2b0c296d157b920a3ae843c321864616df471c199b22a51de",
+      "tags": [
+        "tailscale",
+        "development"
       ]
     },
     {
@@ -2310,6 +2325,21 @@
       "tags": [
         "tailscale",
         "monitoring"
+      ]
+    },
+    {
+      "id": "valet",
+      "name": "Valet",
+      "description": "Dashboard for your homelab with live data from apps and an optional AI assistant.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/valet/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/valet/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/valet",
+      "content_hash": "345cc2a0e996e38fff174bd42952f96535ffd58f826e6714650d9366ebf515ab",
+      "tags": [
+        "tailscale",
+        "dashboard"
       ]
     },
     {

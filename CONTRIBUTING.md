@@ -8,6 +8,12 @@ do not have to fix the rest of a stack that you touch.
 
 ## Add a service
 
+From December 22, 2026, a new service needs at least 250 stars on the forge
+that hosts its source code, such as GitHub, Codeberg, or GitLab. For
+closed-source software, the maintainers decide. Services that were already in
+the repository on that date, and pull requests opened before it, do not need
+to meet this minimum.
+
 1. Copy the service template from the repository root. Replace `my-service` with your service name:
 
    ```sh
@@ -69,7 +75,8 @@ do not have to fix the rest of a stack that you touch.
      list the `env_file` under "Deviations from the standard setup".
    - Write the image tag explicitly and use the tag upstream recommends. Pin
      databases, caches, and search engines to a major or major.minor tag. When
-     you pin an exact version, say why in a comment.
+     you pin an exact version, say why in a comment. Keep the Tailscale sidecar
+     on `tailscale/tailscale:stable`, as the template does.
    - Keep application data under `./${SERVICE}-data/`, so that `.gitignore`
      covers it. A file that the repository must track inside such a folder
      needs its own exception in `.gitignore`, as for Dashy and Dozzle.
@@ -125,6 +132,9 @@ do not have to fix the rest of a stack that you touch.
    - **Introduction.** The paragraph under the title. Say what the service does
      in one or two sentences and link to the upstream project. Leave feature
      lists to upstream.
+   - **Security notice.** Keep the warning under the introduction only for an
+     archived or unmaintained service, as described in "Mark a service as
+     archived or unmaintained", and delete it otherwise.
    - **At a glance.** Give the Tailnet address, the port that Tailscale Serve
      forwards to, the image, and the data paths on the host. Add a row for
      each further port that users connect to, such as DNS or SMTP. Write `None`
@@ -196,6 +206,25 @@ do not have to fix the rest of a stack that you touch.
   `.env` values may refer to them.
 
 Preserve valid service-specific exceptions.
+
+## Mark a service as archived or unmaintained
+
+A service is archived when upstream archives the project. It is unmaintained
+when upstream has made no commit for 12 months, or has published no new image
+of the tag that the stack uses for 12 months. Nightly and development builds do
+not count. A tag that the stack pins while upstream publishes newer releases is
+not unmaintained: update the pin instead.
+
+- Move the row of the service in the root `README.md` to "Archived and
+  unmaintained", in alphabetical order, and fill in the status, such as
+  `Archived` or `No new release since March 2025`.
+- Add the security notice from the template README under the introduction of
+  the service README, and say what happened and when.
+- Rebuild `arcane-registry.json`, as in step 8 of "Add a service". The stack
+  then has the `unmaintained` tag in Arcane.
+
+When upstream maintains the project again, move the row back to its category
+and remove the notice.
 
 ## Verify your change
 

@@ -2,7 +2,8 @@
 
 [Hemmelig](https://github.com/HemmeligOrg/Hemmelig.app) shares secrets by encrypted link and deletes each secret after it is read or when it expires.
 
-The upstream repository is archived, so the project gets no further updates.
+> [!WARNING]
+> Upstream archived Hemmelig, so the project gets no further updates. The image that this stack runs gets no security fixes, so it becomes more vulnerable over time as new flaws are found. Run it only on your tailnet, do not enable Tailscale Funnel for it, and move to a maintained alternative when you can.
 
 This stack runs Hemmelig with a Tailscale sidecar, as described in [the standard setup](../../documentation/standard-setup.md).
 
