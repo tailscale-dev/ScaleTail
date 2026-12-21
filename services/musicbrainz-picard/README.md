@@ -2,6 +2,9 @@
 
 [MusicBrainz Picard](https://picard.musicbrainz.org/) identifies music files, including by audio fingerprint, and writes tags and cover art. This stack runs the desktop application in a container and shows it in your browser.
 
+> [!WARNING]
+> The third-party image that this stack runs, `mikenye/picard`, has had no update since March 2025, although Picard itself is still maintained. It gets no security fixes, so it becomes more vulnerable over time as new flaws are found. Run it only on your tailnet, do not enable Tailscale Funnel for it, and move to a maintained alternative when you can.
+
 This stack runs MusicBrainz Picard with a Tailscale sidecar, as described in [the standard setup](../../documentation/standard-setup.md).
 
 ## At a glance
