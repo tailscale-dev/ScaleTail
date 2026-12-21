@@ -2,6 +2,9 @@
 
 [Dockge](https://github.com/louislam/dockge) is a web interface to manage Docker Compose stacks.
 
+> [!WARNING]
+> Dockge has had no new release since version 1.5.0 in March 2025, although its code still changes. The image that this stack runs gets no security fixes, so it becomes more vulnerable over time as new flaws are found. Dockge controls Docker on the host, so a flaw in it can give control of the whole host. Run it only on your tailnet, do not enable Tailscale Funnel for it, and move to a maintained alternative when you can.
+
 This stack runs Dockge with a Tailscale sidecar, as described in [the standard setup](../../documentation/standard-setup.md).
 
 ## At a glance

@@ -399,10 +399,10 @@
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dockge/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/dockge",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/dockge.png",
-      "content_hash": "fdf36bc76e032ea56725ae6b298798dba3f98c738114d157021eadda55f9b818",
+      "content_hash": "3e5e64f7af543b57dbb29223118e63dd1e4da18f98b798e9d2f52a5a59747729",
       "tags": [
         "tailscale",
-        "development"
+        "unmaintained"
       ]
     },
     {
@@ -520,17 +520,17 @@
     {
       "id": "file-browser",
       "name": "File Browser",
-      "description": "Archived. Web file manager for one folder on your server, with no further security fixes.",
+      "description": "Web file manager for one folder on your server.",
       "version": "1.0.0",
       "author": "ScaleTail",
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/file-browser/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/file-browser/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/file-browser",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/file-browser.png",
-      "content_hash": "f4c26f7765b0a456c8d610f0d0497a731a1791f7aac51741967afc3f0d06b0b2",
+      "content_hash": "7bed93ae5dc1d4cfacf0e06fecfee1b51cf962ef84e2ccf7864a36ea6ff4615f",
       "tags": [
         "tailscale",
-        "productivity"
+        "unmaintained"
       ]
     },
     {
@@ -798,26 +798,26 @@
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/haptic/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/haptic",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/haptic.png",
-      "content_hash": "0c4d96cd52220fa1e15dc9e994c03c5edd453a30137edac1030bcc14e9e1a7dc",
+      "content_hash": "7b47c0c118356441eababddbe887991416b68493142b08adfee23a4ffa771e50",
       "tags": [
         "tailscale",
-        "productivity"
+        "unmaintained"
       ]
     },
     {
       "id": "hemmelig",
       "name": "Hemmelig",
-      "description": "Archived. Encrypted secret sharing by link, with secrets deleted after reading or on expiry.",
+      "description": "Encrypted secret sharing by link, with secrets deleted after reading or on expiry.",
       "version": "1.0.0",
       "author": "ScaleTail",
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/hemmelig/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/hemmelig/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/hemmelig",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/hemmelig.png",
-      "content_hash": "7467011d92b460917df5a4c80f046695864d46cedf64f0fb8aaeb31e2ab9d208",
+      "content_hash": "7d06662b221865d1863d9044b9da12f81e2f23582fd6f0a1aa28ddf459ee1c1b",
       "tags": [
         "tailscale",
-        "tools"
+        "unmaintained"
       ]
     },
     {
@@ -1034,10 +1034,10 @@
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/it-tools/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/it-tools",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/it-tools.png",
-      "content_hash": "07f294dceaceaf1ea28f89a47f5aea6050b83026ab1f197ba1764bdb65a7305d",
+      "content_hash": "095da3dbb971754063b7471f0ad2aed0f44cbf1675b2b875ce4c661b1924bc4c",
       "tags": [
         "tailscale",
-        "development"
+        "unmaintained"
       ]
     },
     {
@@ -1386,10 +1386,10 @@
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/musicbrainz-picard/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/musicbrainz-picard",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/musicbrainz-picard.png",
-      "content_hash": "efb3cfbd96c61be46eb5a068c030e06df79af841b4ad3596ab148fcc6b6c0f4c",
+      "content_hash": "91bc24735343fab33a63aacc4206df68bb43b5faf944252fe78da8cdc2bba495",
       "tags": [
         "tailscale",
-        "media"
+        "unmaintained"
       ]
     },
     {
@@ -1679,17 +1679,17 @@
     {
       "id": "pingvin-share",
       "name": "Pingvin Share",
-      "description": "Archived. File sharing platform with links that can expire.",
+      "description": "File sharing platform with links that can expire.",
       "version": "1.0.0",
       "author": "ScaleTail",
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pingvin-share/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/pingvin-share/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/pingvin-share",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/pingvin-share.png",
-      "content_hash": "7a3708a3c70899ba1fa07e1b6ba23d3305c3c963164d2e7c9d267a5b06c21b15",
+      "content_hash": "2e6a9306b48d399b78ea3c3d1475be1c1bbebe93c3dce012886e6b1a8581c435",
       "tags": [
         "tailscale",
-        "productivity"
+        "unmaintained"
       ]
     },
     {

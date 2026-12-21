@@ -2,6 +2,9 @@
 
 [Haptic](https://github.com/chroxify/haptic) is a Markdown editor that keeps notes in the browser, not on the server.
 
+> [!WARNING]
+> Haptic has had no upstream commit since October 2025, and its image has had no update since September 2024. The image that this stack runs gets no security fixes, so it becomes more vulnerable over time as new flaws are found. Run it only on your tailnet, do not enable Tailscale Funnel for it, and move to a maintained alternative when you can.
+
 This stack runs Haptic with a Tailscale sidecar, as described in [the standard setup](../../documentation/standard-setup.md).
 
 ## At a glance

@@ -56,6 +56,12 @@ The containers use Docker's DNS by default, so the application can reach other c
 - To use MagicDNS names instead, uncomment `TS_ACCEPT_DNS=true`. This replaces Docker's DNS, so Compose service names no longer resolve. Do not use it in a stack where the application depends on other containers by name.
 - If name resolution fails in general, uncomment the `dns` block to use the server from `DNS_SERVER`.
 
+## Updates and security
+
+Each stack runs the images that its upstream project publishes, and ScaleTail does not audit them. Any software can become vulnerable over time, as new flaws are found in it and in what it depends on. Update your stacks regularly, as [Update a stack](../README.md#update-a-stack) describes, and follow the security advisories of the applications you run.
+
+A stack whose upstream project is archived, or has had no commit or no new image of the tag that the stack uses for 12 months, is listed under [Archived and unmaintained](../README.md#archived-and-unmaintained). Its README starts with a security notice. Such a stack gets no fixes from upstream, so run it only on your Tailnet, do not enable Tailscale Funnel for it, and move to a maintained alternative when you can.
+
 ## Icon in Arcane
 
 The `x-arcane` block at the top of `compose.yaml` sets the icon of the stack in [Arcane](../services/arcane/README.md#scaletail-templates): on its template in the ScaleTail template registry, and on the project after you create it. The icons come from [selfh.st/icons](https://selfh.st/icons). Docker Compose and other tools ignore the block. A stack without an icon on selfh.st has no `x-arcane` block.

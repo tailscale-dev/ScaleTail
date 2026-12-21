@@ -21,6 +21,7 @@ ScaleTail is a collection of ready-to-run [Docker Compose](https://docs.docker.c
   - [Smart home](#smart-home)
   - [Utilities](#utilities)
   - [Food and wellness](#food-and-wellness)
+  - [Archived and unmaintained](#archived-and-unmaintained)
 - [Update a stack](#update-a-stack)
 - [Keep your changes out of the clone](#keep-your-changes-out-of-the-clone)
 - [Remove a stack](#remove-a-stack)
@@ -133,7 +134,6 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **MeTube**         | Web UI for yt-dlp that downloads videos and audio from YouTube and other sites.                      | [Details](services/metube)         |
 | **Minecraft Server** | Minecraft Java Edition server that players reach over your tailnet.                                  | [Details](services/minecraft-server) |
 | **Miniflux**       | Minimalist feed reader for RSS, Atom, and JSON feeds, with a PostgreSQL database.                    | [Details](services/miniflux)       |
-| **MusicBrainz Picard** | MusicBrainz tag editor that writes tags and cover art, used in your browser.                         | [Details](services/musicbrainz-picard) |
 | **Navidrome**      | Music server that streams your collection to its web player and Subsonic-compatible apps.            | [Details](services/navidrome)      |
 | **Plex**           | Media server that streams your movies, series, and music to Plex apps; needs a Plex account.         | [Details](services/plex)           |
 | **Posterizarr**    | Poster, background, and title card generator for Plex, Jellyfin, and Emby libraries.                 | [Details](services/posterizarr)    |
@@ -167,13 +167,11 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Eigenfocus**    | Project and task manager with boards, time tracking, and focus tools.                          | [Details](services/eigenfocus)    |
 | **EspoCRM**       | Customer relationship manager for contacts, companies, and sales opportunities.                | [Details](services/espocrm)       |
 | **Excalidraw**    | Virtual whiteboard for sketching diagrams in a hand-drawn style.                               | [Details](services/excalidraw)    |
-| **File Browser**  | Archived. Web file manager for one folder on your server, with no further security fixes.      | [Details](services/file-browser)  |
 | **flatnotes**     | Note-taking app that stores notes as plain Markdown files, with no database.                   | [Details](services/flatnotes)     |
 | **Formbricks**    | Survey and feedback platform for websites, apps, and links.                                    | [Details](services/formbricks)    |
 | **Ghost**         | Publishing platform for blogs and newsletters.                                                 | [Details](services/ghost)         |
 | **Gokapi**        | File sharing server with links that expire after a number of downloads or days.                | [Details](services/gokapi)        |
 | **Gramps Web**    | Genealogy web app for browsing and editing family trees together.                              | [Details](services/gramps-web)    |
-| **Haptic**        | Markdown note editor that keeps notes in the browser, not on the server.                       | [Details](services/haptic)        |
 | **Invoice Ninja** | Invoicing app for quotes, invoices, expenses, and payments.                                    | [Details](services/invoice-ninja) |
 | **Isley**         | Cannabis grow journal for plants, watering, feeding, harvests, and sensors.                    | [Details](services/isley)         |
 | **Joplin Server** | Sync server for the Joplin note-taking apps, for personal non-commercial use.                  | [Details](services/joplin-server) |
@@ -193,7 +191,6 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Outline**       | Team wiki and knowledge base with real-time collaborative editing.                             | [Details](services/outline)       |
 | **OxiCloud**      | Self-hosted cloud for files, calendars, and contacts, with WebDAV, CalDAV, and CardDAV.        | [Details](services/oxicloud)      |
 | **Paperless-ngx** | Document management system that turns scans and files into a searchable archive.               | [Details](services/paperless-ngx) |
-| **Pingvin Share** | Archived. File sharing platform with links that can expire.                                    | [Details](services/pingvin-share) |
 | **Radicale**      | CalDAV and CardDAV server that syncs calendars, to-do lists, and contacts.                     | [Details](services/radicale)      |
 | **Resilio Sync**  | Peer-to-peer tool that syncs folders between your devices, without a central server.           | [Details](services/resilio-sync)  |
 | **Seafile**       | File sync and sharing platform that stores files in libraries.                                 | [Details](services/seafile)       |
@@ -230,14 +227,12 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Arcane Agent** | Agent that lets an Arcane manager manage Docker on another host.                        | [Details](services/arcane-agent) |
 | **Coder**        | Platform for development environments and AI coding agents, from Terraform.             | [Details](services/coder)     |
 | **CyberChef**    | Web app for encoding, decoding, encrypting, compressing, and analyzing data.            | [Details](services/cyberchef) |
-| **Dockge**       | Web interface to manage Docker Compose stacks.                                          | [Details](services/dockge)    |
 | **Dockhand**     | Docker manager for local and remote hosts, free for home use.                           | [Details](services/dockhand)  |
 | **Dozzle**       | Real-time log viewer for Docker containers.                                             | [Details](services/dozzle)    |
 | **Forgejo**      | Community-governed fork of Gitea.                                                       | [Details](services/forgejo)   |
 | **FossFLOW**     | Tool for drawing isometric infrastructure diagrams.                                     | [Details](services/fossflow)  |
 | **Gitea**        | Git service with repositories, pull requests, issues, packages, and CI.                 | [Details](services/gitea)     |
 | **GitSave**      | Backup tool for your Git repositories, run on a schedule.                               | [Details](services/gitsave)   |
-| **IT-Tools**     | Online tools for developers and IT staff, such as converters and generators.            | [Details](services/it-tools)  |
 | **Mailpit**      | Email testing tool that captures outgoing mail over SMTP for viewing and debugging.     | [Details](services/mailpit)   |
 | **Node-RED**     | Low-code, flow-based tool for event-driven applications.                                | [Details](services/node-red)  |
 | **Ollama**       | Runtime for large language models, with an OpenAI-compatible API and no login.          | [Details](services/ollama)    |
@@ -277,7 +272,6 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | ------------------ | ---------------------------------------------------------------------------------------------------- | ---------------------------------- |
 | **ConvertX**       | Web file converter for more than a thousand formats.                                                 | [Details](services/convertx)       |
 | **Gotify**         | Push notification server that shows messages from your scripts in its web interface and Android app. | [Details](services/gotify)         |
-| **Hemmelig**       | Archived. Encrypted secret sharing by link, with secrets deleted after reading or on expiry.         | [Details](services/hemmelig)       |
 | **Homebox**        | Home inventory for items, with location, quantity, warranty, and purchase details.                   | [Details](services/homebox)        |
 | **Kasm Workspaces** | Platform that streams desktops and apps to your browser, each in a container.                        | [Details](services/kasm-workspaces) |
 | **LibreTranslate** | Machine translation service with a web interface and an API, running on your own server.             | [Details](services/libretranslate) |
@@ -297,7 +291,23 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **openGym**         | Gym and body-weight tracker for routines and workouts.                              | [Details](services/opengym)    |
 | **Tandoor Recipes** | Recipe manager and meal planner with shopping lists.                                | [Details](services/tandoor-recipes) |
 
+### Archived and unmaintained
+
+Upstream has archived these projects, or has made no commit or published no new image of them for 12 months. The images that these stacks run get no security fixes, so they become more vulnerable over time as new flaws are found. Run them only on your tailnet, do not enable Tailscale Funnel for them, and move to a maintained alternative when you can.
+
+| Service                | Description                                                                        | Status                            | Link                                   |
+| ---------------------- | ---------------------------------------------------------------------------------- | --------------------------------- | -------------------------------------- |
+| **Dockge**             | Web interface to manage Docker Compose stacks.                                     | No new release since March 2025   | [Details](services/dockge)             |
+| **File Browser**       | Web file manager for one folder on your server.                                    | Archived                          | [Details](services/file-browser)       |
+| **Haptic**             | Markdown note editor that keeps notes in the browser, not on the server.           | No commits since October 2025     | [Details](services/haptic)             |
+| **Hemmelig**           | Encrypted secret sharing by link, with secrets deleted after reading or on expiry. | Archived                          | [Details](services/hemmelig)           |
+| **IT-Tools**           | Online tools for developers and IT staff, such as converters and generators.       | No new release since October 2024 | [Details](services/it-tools)           |
+| **MusicBrainz Picard** | MusicBrainz tag editor that writes tags and cover art, used in your browser.       | No new image since March 2025     | [Details](services/musicbrainz-picard) |
+| **Pingvin Share**      | File sharing platform with links that can expire.                                  | Archived                          | [Details](services/pingvin-share)      |
+
 ## Update a stack
+
+Any software can become vulnerable over time, as new flaws are found in it and in what it depends on. ScaleTail does not audit the images that the stacks run. Update your stacks regularly, follow the security advisories of the applications you run, and keep them on your tailnet. The stacks under [Archived and unmaintained](#archived-and-unmaintained) get no fixes from upstream.
 
 The Tailscale container uses the `stable` image tag, and most applications use `latest`. To get newer images, run this from the service directory:
 

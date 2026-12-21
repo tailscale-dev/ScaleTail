@@ -9,6 +9,7 @@ body:
       value: |
         This issue type is intended to be used to request new services for ScaleTail.
         Only services with an existing Docker Compose container on a known container image registry (e.g., Docker Hub, GitHub Container Registry, etc.) are accepted.
+        From December 22, 2026, a new service also needs at least 250 stars on the forge that hosts its source code, such as GitHub, Codeberg, or GitLab. For closed-source software, the maintainers decide.
 
         Put only the name of the service after "New Service:" in the title.
 
@@ -45,11 +46,11 @@ body:
   - type: input
     id: link-to-website-of-service
     attributes:
-      label: Website of Service
-      description: Please provide a link to the official website or source repository of the service.
-      placeholder: https://servicename.com/service
+      label: Source Repository
+      description: A link to the source repository of the service, where its stars are counted. For closed-source software, link to its official website.
+      placeholder: https://github.com/example/service
     validations:
-      required: false
+      required: true
 
   - type: textarea
     id: requirements

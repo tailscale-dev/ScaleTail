@@ -2,7 +2,8 @@
 
 [File Browser](https://filebrowser.org/) is a web file manager for one folder on your server.
 
-Upstream has archived the project. It gets no further releases or security fixes, and its README lists known unaddressed security issues. The command runner has been off by default since v2.33.8. Keep it off, and do not enable Tailscale Funnel for this stack.
+> [!WARNING]
+> Upstream archived File Browser on September 1, 2026, and its README lists known security issues that will not be fixed. The image that this stack runs gets no security fixes, so it becomes more vulnerable over time as new flaws are found. Run it only on your tailnet, do not enable Tailscale Funnel for it, and move to a maintained alternative when you can. The command runner has been off by default since v2.33.8. Keep it off.
 
 This stack runs File Browser with a Tailscale sidecar, as described in [the standard setup](../../documentation/standard-setup.md).
 

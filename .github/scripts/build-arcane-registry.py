@@ -19,7 +19,8 @@ OUTPUT = "arcane-registry.json"
 REPO = "https://github.com/tailscale-dev/ScaleTail"
 RAW = "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services"
 SKIP = {"arcane", "arcane-agent"}
-# Category in README.md -> tag. Arcane's community registry uses the same tags.
+# Category in README.md -> tag. Arcane's community registry uses the same tags,
+# except "unmaintained", which marks the stacks that get no upstream fixes.
 TAGS = {
     "Networking and security": "networking",
     "Media and entertainment": "media",
@@ -30,6 +31,7 @@ TAGS = {
     "Smart home": "home-automation",
     "Utilities": "tools",
     "Food and wellness": "household",
+    "Archived and unmaintained": "unmaintained",
 }
 ROW = re.compile(r"^\| \*\*(.+?)\*\* *\| *(.+?) *\| .*\]\(/?services/([^)/]+)/?\)")
 SLUG = re.compile(r"^[a-z0-9-]+$")
