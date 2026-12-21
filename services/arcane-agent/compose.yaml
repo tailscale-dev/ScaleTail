@@ -18,6 +18,7 @@ services:
       - TS_LOCAL_ADDR_PORT=127.0.0.1:41234       # The <addr>:<port> for the healthz endpoint
       - TS_ACCEPT_DNS=true # The agent resolves the MagicDNS name of the Arcane manager - this replaces Docker DNS, which the stack does not need
       - TS_AUTH_ONCE=true
+      - TS_BOOT_TIMEOUT=24h # Wait up to 24h for Tailscale to connect at startup instead of exiting after 60s, which cuts the application off from its network
     volumes:
       - ./ts/state:/var/lib/tailscale # Tailscale requirement - you may need to change the path
     devices:

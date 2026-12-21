@@ -198,6 +198,22 @@
       ]
     },
     {
+      "id": "bitgauge",
+      "name": "BitGauge",
+      "description": "Speed test in the browser that measures the link from a device to your own server.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/bitgauge/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/bitgauge/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/bitgauge",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/bitgauge.png",
+      "content_hash": "bf41a66e9ff1cfdaa4ab45f4e0be1ded887d34d01e6489942b86c996fadda39d",
+      "tags": [
+        "tailscale",
+        "monitoring"
+      ]
+    },
+    {
       "id": "booklore",
       "name": "BookLore",
       "description": "Book manager and browser reader, with Kobo and KOReader sync. In maintenance mode.",
@@ -339,6 +355,22 @@
       "tags": [
         "tailscale",
         "development"
+      ]
+    },
+    {
+      "id": "dashlit",
+      "name": "DashLit",
+      "description": "Dashboard for links and services, with accounts, private dashboards, and status checks.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dashlit/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dashlit/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/dashlit",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/dashlit.png",
+      "content_hash": "67ef64606dda5de1b04bac429a9f550a86b78ba611ba964dc9ea03415eaaa721",
+      "tags": [
+        "tailscale",
+        "dashboard"
       ]
     },
     {
@@ -866,6 +898,21 @@
       "tags": [
         "tailscale",
         "monitoring"
+      ]
+    },
+    {
+      "id": "homeland",
+      "name": "Homeland",
+      "description": "Dashboard set up in YAML, with status checks, Docker discovery, and host metrics.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homeland/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/homeland/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/homeland",
+      "content_hash": "8561a0420fdb1036122e8d057661b6e34d1ae1492b40565f8ab7f4046d33cc58",
+      "tags": [
+        "tailscale",
+        "dashboard"
       ]
     },
     {
@@ -1567,6 +1614,21 @@
       ]
     },
     {
+      "id": "overlook",
+      "name": "Overlook",
+      "description": "Read-only page of your homelab's problems, state, and chores, read from the tools you run.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/overlook/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/overlook/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/overlook",
+      "content_hash": "c7379335d56d420d8d36d4afa03ecb9bd3ead091adcef37a0fb5017461cf028d",
+      "tags": [
+        "tailscale",
+        "dashboard"
+      ]
+    },
+    {
       "id": "oxicloud",
       "name": "OxiCloud",
       "description": "Self-hosted cloud for files, calendars, and contacts, with WebDAV, CalDAV, and CardDAV.",
@@ -1820,6 +1882,21 @@
       "tags": [
         "tailscale",
         "productivity"
+      ]
+    },
+    {
+      "id": "rex",
+      "name": "rex",
+      "description": "Unofficial server for Plex apps. Plex may take action against the account that claims rex.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/rex/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/rex/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/rex",
+      "content_hash": "b1b36adcb74b59e0049434578480a6414f20bc2fa47041ba0bd65229c188788f",
+      "tags": [
+        "tailscale",
+        "media"
       ]
     },
     {
@@ -2236,6 +2313,21 @@
       ]
     },
     {
+      "id": "valet",
+      "name": "Valet",
+      "description": "Dashboard for your homelab with live data from apps and an optional AI assistant.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/valet/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/valet/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/valet",
+      "content_hash": "345cc2a0e996e38fff174bd42952f96535ffd58f826e6714650d9366ebf515ab",
+      "tags": [
+        "tailscale",
+        "dashboard"
+      ]
+    },
+    {
       "id": "vaultwarden",
       "name": "Vaultwarden",
       "description": "Unofficial password manager server for the Bitwarden apps and extensions.",
@@ -2281,6 +2373,21 @@
       "tags": [
         "tailscale",
         "productivity"
+      ]
+    },
+    {
+      "id": "zurg",
+      "name": "zurg",
+      "description": "Closed-source WebDAV server that shows a Real-Debrid library as a folder for Plex and Jellyfin.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/zurg/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/zurg/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/zurg",
+      "content_hash": "83cef989b08ba55ed143675787abf82684f089914c46b5c53baebf205d7303d4",
+      "tags": [
+        "tailscale",
+        "media"
       ]
     }
   ]
