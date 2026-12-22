@@ -79,6 +79,8 @@ services:
       - OIDC_CLIENT_ID=${OIDC_CLIENT_ID} # Optional: OIDC client ID for authentication. Required if OIDC_ISSUER is set.
       - OIDC_CLIENT_SECRET=${OIDC_CLIENT_SECRET} # Optional: OIDC client secret for authentication. Required if OIDC_ISSUER is set.
       - OIDC_REDIRECT_URI=${OIDC_REDIRECT_URI} # Optional: OIDC redirect URI for authentication. Required if OIDC_ISSUER is set.
+      - WEBAUTHN_RP_ID=${WEBAUTHN_RP_ID} # Optional: domain that passkeys belong to. Passkeys do not work without it.
+      - WEBAUTHN_ALLOWED_ORIGINS=${WEBAUTHN_ALLOWED_ORIGINS} # Optional: full address of Sure. The default is https:// followed by WEBAUTHN_RP_ID.
       - TZ=${TZ}
       # BINDING: "::"  # Uncomment for IPv6 dual-stack inside the container
     depends_on:

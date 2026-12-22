@@ -39,4 +39,4 @@ Add your first feed with the Add button. Fusion discovers the feed of a site whe
 ## Links
 
 - [Fusion documentation and source code](https://github.com/0x2E/fusion)
-- [Fever API guide](https://github.com/0x2E/fusion/blob/main/docs/fever-api.md)
+- [Fever and Google Reader client guide](https://github.com/0x2E/fusion/blob/main/docs/clients.md)
