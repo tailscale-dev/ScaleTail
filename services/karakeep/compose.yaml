@@ -101,7 +101,7 @@ services:
       - --window-size=1440,900
 
   meilisearch:
-    image: getmeili/meilisearch:v1.11.1
+    image: getmeili/meilisearch:v1.55.0
     healthcheck:
       test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://127.0.0.1:7700/health"] # Check if Meilisearch is responding
       interval: 1m # How often to perform the check
