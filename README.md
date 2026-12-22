@@ -191,6 +191,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Outline**       | Team wiki and knowledge base with real-time collaborative editing.                             | [Details](services/outline)       |
 | **OxiCloud**      | Self-hosted cloud for files, calendars, and contacts, with WebDAV, CalDAV, and CardDAV.        | [Details](services/oxicloud)      |
 | **Paperless-ngx** | Document management system that turns scans and files into a searchable archive.               | [Details](services/paperless-ngx) |
+| **PDF Anvil**     | PDF toolbox that runs in your browser. The container serves only static files.                 | [Details](services/pdf-anvil)     |
 | **Radicale**      | CalDAV and CardDAV server that syncs calendars, to-do lists, and contacts.                     | [Details](services/radicale)      |
 | **Resilio Sync**  | Peer-to-peer tool that syncs folders between your devices, without a central server.           | [Details](services/resilio-sync)  |
 | **Seafile**       | File sync and sharing platform that stores files in libraries.                                 | [Details](services/seafile)       |
