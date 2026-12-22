@@ -53,7 +53,7 @@ Earlier versions of this stack ran Meilisearch `v1.11.1`. The stack now runs `v1
    docker compose pull && docker compose up -d
    ```
 
-3. Log in as an administrator, open **Admin Settings > Background Jobs**, and select **Reindex All Bookmarks**.
+3. Log in as an administrator, open **Admin settings > Background jobs**, select **Reindex all bookmarks**, and confirm. Until then, the search finds only new bookmarks.
 
 4. When the search finds your bookmarks again, delete `karakeep-data/meilisearch-old`.
 
