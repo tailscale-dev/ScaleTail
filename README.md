@@ -163,7 +163,6 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **copyparty**     | File server with resumable uploads, browser access, and WebDAV.                                | [Details](services/copyparty)     |
 | **Docmost**       | Team wiki with real-time collaborative editing.                                                | [Details](services/docmost)       |
 | **Donetick**      | Task and chore manager for households and small groups.                                        | [Details](services/donetick)      |
-| **DumbDo**        | To-do list app that keeps its lists in one file, with no database.                             | [Details](services/dumbdo)        |
 | **Eigenfocus**    | Project and task manager with boards, time tracking, and focus tools.                          | [Details](services/eigenfocus)    |
 | **EspoCRM**       | Customer relationship manager for contacts, companies, and sales opportunities.                | [Details](services/espocrm)       |
 | **Excalidraw**    | Virtual whiteboard for sketching diagrams in a hand-drawn style.                               | [Details](services/excalidraw)    |
@@ -299,6 +298,7 @@ Upstream has archived these projects, or has made no commit or published no new 
 | Service                | Description                                                                        | Status                            | Link                                   |
 | ---------------------- | ---------------------------------------------------------------------------------- | --------------------------------- | -------------------------------------- |
 | **Dockge**             | Web interface to manage Docker Compose stacks.                                     | No new release since March 2025   | [Details](services/dockge)             |
+| **DumbDo**             | To-do list app that keeps its lists in one file, with no database.                 | No commits since December 2025    | [Details](services/dumbdo)             |
 | **File Browser**       | Web file manager for one folder on your server.                                    | Archived                          | [Details](services/file-browser)       |
 | **Haptic**             | Markdown note editor that keeps notes in the browser, not on the server.           | No commits since October 2025     | [Details](services/haptic)             |
 | **Hemmelig**           | Encrypted secret sharing by link, with secrets deleted after reading or on expiry. | Archived                          | [Details](services/hemmelig)           |

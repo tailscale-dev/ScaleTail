@@ -456,17 +456,17 @@
     {
       "id": "dumbdo",
       "name": "DumbDo",
-      "description": "To-do list app that keeps its lists in one file, with no database.",
+      "description": "Unmaintained: no commits since December 2025. To-do list app that keeps its lists in one file, with no database.",
       "version": "1.0.0",
       "author": "ScaleTail",
       "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dumbdo/compose.yaml",
       "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/dumbdo/.env",
       "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/dumbdo",
       "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/dumbdo.png",
-      "content_hash": "25b62c1dc55ab8335753b329ab88dce8d79e02537e62b8c20dcab8878ef027a2",
+      "content_hash": "2ee242f14cc8f6612b148103828175b4ff9eb477abbaeb0449062f2fc7899244",
       "tags": [
         "tailscale",
-        "productivity"
+        "unmaintained"
       ]
     },
     {

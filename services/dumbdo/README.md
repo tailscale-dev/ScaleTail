@@ -2,6 +2,9 @@
 
 [DumbDo](https://github.com/DumbWareio/DumbDo) is a to-do list with no accounts or database, stored in one file.
 
+> [!WARNING]
+> DumbDo has had no upstream commit and no new image since December 2025. The image that this stack runs gets no security fixes, so it becomes more vulnerable over time as new flaws are found. Run it only on your tailnet, do not enable Tailscale Funnel for it, and move to a maintained alternative when you can.
+
 This stack runs DumbDo with a Tailscale sidecar, as described in [the standard setup](../../documentation/standard-setup.md).
 
 ## At a glance
