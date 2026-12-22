@@ -290,6 +290,7 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **KitchenOwl**      | Grocery list and recipe manager for households, with meal planning and expenses.    | [Details](services/kitchenowl) |
 | **Mealie**          | Recipe manager and meal planner with shopping lists and imports from web addresses. | [Details](services/mealie)     |
 | **openGym**         | Gym and body-weight tracker for routines and workouts.                              | [Details](services/opengym)    |
+| **SparkyFitness**   | Tracker for food, exercise, sleep, and body measurements, for the whole family.     | [Details](services/sparkyfitness) |
 | **Tandoor Recipes** | Recipe manager and meal planner with shopping lists.                                | [Details](services/tandoor-recipes) |
 
 ### Archived and unmaintained

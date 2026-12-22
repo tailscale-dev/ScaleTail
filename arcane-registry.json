@@ -2041,6 +2041,22 @@
       ]
     },
     {
+      "id": "sparkyfitness",
+      "name": "SparkyFitness",
+      "description": "Tracker for food, exercise, sleep, and body measurements, for the whole family.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/sparkyfitness/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/sparkyfitness/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/sparkyfitness",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/sparkyfitness.png",
+      "content_hash": "79e917fa606c92d0993734e54db8b9af620fbbafc4e73baa4af38b1a69e9e368",
+      "tags": [
+        "tailscale",
+        "household"
+      ]
+    },
+    {
       "id": "stirling-pdf",
       "name": "Stirling PDF",
       "description": "PDF toolbox that runs on the server. The free plan covers five users.",
