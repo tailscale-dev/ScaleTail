@@ -60,7 +60,7 @@ services:
     environment:
       MEMOS_PORT: 5230
       MEMOS_DRIVER: sqlite
-      MEMOS_INSTANCE_URL: https://memos.<YOUR_TS_DOMAIN>.ts.net # Update with your Tailscale domain
+      MEMOS_INSTANCE_URL: https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net
       TZ: ${TZ}
     volumes:
       - ./${SERVICE}-data:/var/opt/memos

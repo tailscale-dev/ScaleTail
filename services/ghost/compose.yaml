@@ -65,8 +65,8 @@ services:
       database__connection__password: ${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in .env}
       database__connection__database: ghost
 
-      # this url value is just an example, and is likely wrong for your environment!
-      url: ${GHOST_URL}
+      # Ghost builds its links and redirects from this address
+      url: https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net
 
       # contrary to the default mentioned in the linked documentation, this image defaults to NODE_ENV=production (so development mode needs to be explicitly specified if desired)
       #NODE_ENV: development
