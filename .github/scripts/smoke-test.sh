@@ -35,6 +35,10 @@ YAML
       *TAILNET*) new=example ;;
       *HOSTNAME* | *DOMAIN*) new=stack.example.com ;;
       *URL*) new=https://stack.example.com ;;
+      # These applications stop when the key does not have the length or the form they need.
+      APP_KEY) new=base64:$(openssl rand -base64 32) ;;
+      ENCRYPTION_SECRET) new=$(openssl rand -hex 16) ;;
+      SEMAPHORE_ACCESS_KEY_ENCRYPTION) new=$(openssl rand -base64 32) ;;
       *) new=$value ;;
     esac
     sed -i "s|^${v}=.*|${v}=${new}|" .env
