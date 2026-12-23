@@ -36,7 +36,7 @@ ScaleTail connects self-hosted apps to your [tailnet](https://tailscale.com/docs
 
 Each stack runs a Tailscale container next to the app, called a sidecar, and the two share one network. [Tailscale Serve](https://tailscale.com/docs/features/tailscale-serve) in the sidecar receives requests from your tailnet and passes them to the app.
 
-![Diagram with two paths into a ScaleTail stack. Path 1, Serve: a device in your tailnet opens https://<service>.<tailnet>.ts.net, and Serve in the Tailscale container forwards the request to the application at 127.0.0.1:80. Path 2, Funnel: a visitor on the internet reaches the same Serve through a Funnel relay server run by Tailscale, but only when AllowFunnel is true.](images/tailscale-serve-funnel.svg)
+![Diagram with two paths into a ScaleTail stack. Path 1, Serve: a device in your tailnet opens https://<service>.<tailnet>.ts.net, and Serve in the Tailscale container forwards the request to the application at 127.0.0.1:80. Path 2, Funnel: a visitor on the internet reaches the same Serve through a Funnel relay server run by Tailscale, but only when AllowFunnel is true.](images/tailscale-serve-funnel.gif)
 
 The second path, [Tailscale Funnel](https://tailscale.com/docs/features/tailscale-funnel), opens an app to the public internet. It is off by default. [Serve and Funnel](documentation/serve-and-funnel.md) explains both paths step by step.
 
