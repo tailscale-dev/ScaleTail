@@ -86,9 +86,6 @@ for folder in sorted(glob.glob("services/*/")):
     if match := re.search(r"ource code[^\]]*\]\(https://github\.com/([\w.-]+)/([\w.-]+)", links):
         repos[stack] = match.groups()
 
-readme = open("README.md").read()
-listed = set(re.findall(r"\(services/([^)/]+)\)", readme.split("### Archived and unmaintained")[1].split("\n## ")[0]))
-
 upstream, names = {}, list(repos)
 for start in range(0, len(names), 50):
     part = names[start:start + 50]
@@ -104,21 +101,21 @@ with concurrent.futures.ThreadPoolExecutor(3) as pool:
 limit = (datetime.date.today() - datetime.timedelta(days=STALE_DAYS)).isoformat()
 rows = []
 for image, date in sorted(dates.items(), key=lambda item: item[1]):
-    stacks = sorted(images[image] - listed)
+    stacks = sorted(images[image])
     release = (upstream.get(apps.get(image)) or {}).get("latestRelease") or {}
     newest = f"{release['tagName']} ({release['publishedAt'][:10]})" if release else ""
     tag = image.rsplit(":", 1)[-1].lstrip("v")
     outdated = newest and re.fullmatch(r"\d+\.\d+\.\d+", tag) and tag not in release["tagName"]
-    if stacks and date != "unknown" and (outdated or date < limit or not date[0].isdigit()):
+    if date != "unknown" and (outdated or date < limit or not date[0].isdigit()):
         rows.append(f"| `{image[:70]}` | {', '.join(stacks)} | {date} | {newest} |")
 if rows:
     print(f"## Images to check\n\nNo new build of the tag for {STALE_DAYS} days, an exact version that upstream replaced, a digest pin, or a tag that is gone. "
-          "Update the pin, or see \"Mark a service as archived or unmaintained\" in CONTRIBUTING.md.\n")
+          "Update the pin, or see \"Remove a service\" in CONTRIBUTING.md.\n")
     print("| Image | Stack | Last build | Latest release of the application |\n| --- | --- | --- | --- |")
     print("\n".join(rows))
 year = (datetime.date.today() - datetime.timedelta(days=330)).isoformat()
 quiet = [f"- {n}: archived" if u["isArchived"] else f"- {n}: last commit {u['defaultBranchRef']['target']['committedDate'][:10]}"
-         for n, u in sorted(upstream.items()) if u and n not in listed
+         for n, u in sorted(upstream.items()) if u
          and (u["isArchived"] or u["defaultBranchRef"]["target"]["committedDate"][:10] < year)]
 if quiet:
     print("\n## Projects that are archived or have no commit for 11 months\n\n" + "\n".join(quiet))
