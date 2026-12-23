@@ -85,11 +85,9 @@ services:
     network_mode: service:tailscale
     container_name: app-${SERVICE}
     environment:
-      - PUID=1000
-      - PGID=1000
       - TZ=${TZ}
-      - WEBAPP_URL=${WEBAPP_URL}
-      - NEXTAUTH_URL=${NEXTAUTH_URL}
+      - WEBAPP_URL=https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net
+      - NEXTAUTH_URL=https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net # Must be the same as WEBAPP_URL
       - DATABASE_URL=${DATABASE_URL}
       - NEXTAUTH_SECRET=${NEXTAUTH_SECRET:?Set NEXTAUTH_SECRET in .env}
       - ENCRYPTION_KEY=${ENCRYPTION_KEY:?Set ENCRYPTION_KEY in .env}
@@ -112,7 +110,6 @@ services:
       - INVITE_DISABLED=${INVITE_DISABLED}
       - ASSET_PREFIX_URL=${ASSET_PREFIX_URL}
       - UNSPLASH_ACCESS_KEY=${UNSPLASH_ACCESS_KEY}
-      - PUBLIC_URL=${PUBLIC_URL}
       - SENTRY_DSN=${SENTRY_DSN}
       - SENTRY_AUTH_TOKEN=${SENTRY_AUTH_TOKEN}
       - SENTRY_ENVIRONMENT=${SENTRY_ENVIRONMENT}
