@@ -54,7 +54,6 @@ services:
     network_mode: service:tailscale # Sidecar configuration to route the service through Tailscale
     container_name: app-${SERVICE} # Name for local container management
     environment:
-      - PUBLIC_URL=https://fossflow.<YOUR-TS-DOMAIN>.ts.net
       - TZ=${TZ}
     volumes:
       - ./${SERVICE}-data/diagrams:/data/diagrams # Diagrams saved on the server
