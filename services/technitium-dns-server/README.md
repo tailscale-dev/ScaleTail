@@ -68,6 +68,10 @@ If you run an earlier version, copy your settings to the host before you start t
 
 Earlier versions of this stack had a sample value for `ADMIN_PASSWORD` in `.env`. It is now empty, and Compose stops with an error until you set it. If you already run the stack, keep the values that you use now. Technitium reads `ADMIN_PASSWORD` only at the first start, so a new value does not change an existing account. If you still log in with the password `ChangeME`, change the password in the web interface.
 
+### Recursion
+
+Earlier versions of this stack answered DNS queries for every client that can reach port `53`. On a Docker host with a public IP address, that makes Technitium an open resolver, which attackers use to flood others. New installations answer only private networks and your Tailnet. Technitium reads this setting only at the first start, so change an existing installation yourself: open **Settings > Recursion** and select **Allow Recursion Only For Private Networks**, the default of Technitium.
+
 ## Links
 
 - [Technitium DNS Server help](https://technitium.com/dns/help.html)
