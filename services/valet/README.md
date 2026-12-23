@@ -63,7 +63,7 @@ Then add your services to `config.yaml`, as in [Your first config](https://askva
 
 ## Configuration
 
-- **Secrets for integrations.** `config.yaml` refers to API keys as `${NAME}`. Pass each one to the application in a `compose.override.yaml`, as in [Keep your changes in an override file](../../README.md#keep-your-changes-in-an-override-file), and set its value in `.env`:
+- **Secrets for integrations.** `config.yaml` refers to API keys as `${NAME}`. Pass each one to the application in a `compose.override.yaml`, as in [Keep your changes in an override file](../../documentation/manage-stacks.md#keep-your-changes-in-an-override-file), and set its value in `.env`:
 
   ```yaml
   services:

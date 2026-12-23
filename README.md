@@ -1,69 +1,70 @@
-# ScaleTail
+<h1 align="center">
+  <img src="images/ScaleTail-banner.gif" alt="ScaleTail" width="100%">
+</h1>
 
-[![GitHub stars](https://img.shields.io/github/stars/tailscale-dev/ScaleTail)](https://github.com/tailscale-dev/ScaleTail/stargazers)
-[![License](https://img.shields.io/github/license/tailscale-dev/ScaleTail)](LICENSE)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)](https://www.docker.com/)
-[![Tailscale](https://img.shields.io/badge/Tailscale-cccccc?logo=tailscale&logoColor=fff)](https://tailscale.com/)
+<p align="center">
+  <b>Self-hosted apps on your tailnet, each with its own name and HTTPS address.</b><br>
+  160+ ready-to-run Docker Compose stacks with a Tailscale sidecar.
+</p>
 
-ScaleTail is a collection of ready-to-run [Docker Compose](https://docs.docker.com/compose) stacks that connect self-hosted applications to your [tailnet](https://tailscale.com/docs/concepts/tailnet). Each stack runs a Tailscale sidecar container, so the application joins your tailnet as its own device. Most stacks publish the application at an HTTPS address such as `https://vaultwarden.<tailnet>.ts.net`, reachable from your tailnet only.
+<p align="center">
+  <a href="#star-history"><img src="https://img.shields.io/github/stars/tailscale-dev/ScaleTail?style=flat&labelColor=0b1f3a&color=0ea5c6" alt="GitHub stars"></a>
+  <a href="https://github.com/tailscale-dev/ScaleTail/commits/main"><img src="https://img.shields.io/github/last-commit/tailscale-dev/ScaleTail?labelColor=0b1f3a&color=0ea5c6" alt="Last commit"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/tailscale-dev/ScaleTail?labelColor=0b1f3a&color=0ea5c6" alt="License"></a>
+  <a href="https://discord.gg/tailscale"><img src="https://img.shields.io/badge/chat-Discord-0ea5c6?labelColor=0b1f3a&logo=discord&logoColor=white" alt="Chat on Discord"></a>
+</p>
 
-## Table of contents
+<p align="center">
+  <a href="#quickstart">Quickstart</a> ·
+  <a href="#services">Services</a> ·
+  <a href="#manage-your-stacks">Manage your stacks</a> ·
+  <a href="#documentation">Documentation</a> ·
+  <a href="#get-help">Get help</a> ·
+  <a href="#contributing">Contributing</a>
+</p>
 
-- [Featured by Tailscale](#featured-by-tailscale)
-- [Quickstart](#quickstart)
-- [Available configurations](#available-configurations)
-  - [Networking and security](#networking-and-security)
-  - [Media and entertainment](#media-and-entertainment)
-  - [Productivity and collaboration](#productivity-and-collaboration)
-  - [Dashboards and visualization](#dashboards-and-visualization)
-  - [Development tools](#development-tools)
-  - [Monitoring and analytics](#monitoring-and-analytics)
-  - [Smart home](#smart-home)
-  - [Utilities](#utilities)
-  - [Food and wellness](#food-and-wellness)
-  - [Archived and unmaintained](#archived-and-unmaintained)
-- [Update a stack](#update-a-stack)
-- [Keep your changes out of the clone](#keep-your-changes-out-of-the-clone)
-- [Remove a stack](#remove-a-stack)
-- [Get help](#get-help)
-- [Tailscale Serve and Funnel](#tailscale-serve-and-funnel)
-- [Documentation](#documentation)
-- [Contributors](#contributors)
-- [Contributing](#contributing)
-- [Star history](#star-history)
-- [License](#license)
+## Why ScaleTail
 
-## Featured by Tailscale
+ScaleTail connects self-hosted apps to your [tailnet](https://tailscale.com/docs/concepts/tailnet), your private Tailscale network. Pick an app, paste in an auth key, and start it with [Docker Compose](https://docs.docker.com/compose).
 
-In this video from the Tailscale [YouTube](https://grokipedia.com/page/YouTube) channel, [Alex](https://github.com/ironicbadger) deploys a ScaleTail service in under 10 minutes.
+- **Every app gets its own name.** Each one joins your tailnet as a separate device, so Vaultwarden lives at `https://vaultwarden.<tailnet>.ts.net` instead of an IP address and a port number.
+- **HTTPS works by itself.** Tailscale gets the certificate for you. You do not need your own domain, a reverse proxy, or port forwarding on your router.
+- **Private by default.** Only devices in your tailnet can open the app, unless its README says otherwise.
+- **Plain files, one pattern.** A stack is a folder with a `compose.yaml`, an `.env`, and a README. They all start from the [same setup](documentation/standard-setup.md), so once you know one, you know the rest.
 
-[![Watch "We got self-hosted apps for days with ScaleTail"](https://img.youtube.com/vi/ZoEZ7oHA7Gg/maxresdefault.jpg)](https://www.youtube.com/watch?v=ZoEZ7oHA7Gg)
+## How it works
+
+Each stack runs a Tailscale container next to the app, called a sidecar, and the two share one network. [Tailscale Serve](https://tailscale.com/docs/features/tailscale-serve) in the sidecar receives requests from your tailnet and passes them to the app.
+
+![Diagram with two paths into a ScaleTail stack. Path 1, Serve: a device in your tailnet opens https://<service>.<tailnet>.ts.net, and Serve in the Tailscale container forwards the request to the application at 127.0.0.1:80. Path 2, Funnel: a visitor on the internet reaches the same Serve through a Funnel relay server run by Tailscale, but only when AllowFunnel is true.](images/tailscale-serve-funnel.svg)
+
+The second path, [Tailscale Funnel](https://tailscale.com/docs/features/tailscale-funnel), opens an app to the public internet. It is off by default. [Serve and Funnel](documentation/serve-and-funnel.md) explains both paths step by step.
 
 ## Quickstart
 
 You need:
 
-- A [Linux](https://grokipedia.com/page/Linux) host with [Docker Engine](https://docs.docker.com/engine/install/), Docker Compose 2.23.1 or later, and [Git](https://git-scm.com/). Check the Compose version with `docker compose version`.
-- [MagicDNS](https://tailscale.com/docs/features/magicdns) and [HTTPS certificates](https://tailscale.com/docs/how-to/set-up-https-certificates) enabled for your tailnet, on the [DNS](https://console.tailscale.com/admin/dns) page of the admin console. Without them, the `https://` address of a stack does not work. With HTTPS enabled, device names appear in public [certificate transparency](https://grokipedia.com/page/Certificate_Transparency) logs.
+- A [Linux](https://grokipedia.com/page/Linux) host with [Docker Engine](https://docs.docker.com/engine/install/), [Git](https://git-scm.com/), and Docker Compose 2.23.1 or later. Check with `docker compose version`.
+- [MagicDNS](https://tailscale.com/docs/features/magicdns) and [HTTPS certificates](https://tailscale.com/docs/how-to/set-up-https-certificates), both turned on for your tailnet on the [DNS](https://console.tailscale.com/admin/dns) page of the admin console. Without them, the `https://` address does not work.
+
+This example starts Uptime Kuma. For another app, use its folder from [Services](#services) instead of `uptime-kuma`.
 
 1. **Create an auth key** on the [Keys](https://console.tailscale.com/admin/settings/keys) page of the admin console.
 
-   - Leave **Ephemeral** off. Tailscale removes an ephemeral device 30 to 60 minutes after it goes offline, for example when you stop the stack.
-   - Turn on **Pre-approved** if your tailnet uses [device approval](https://tailscale.com/docs/features/access-control/device-management/device-approval).
+   - Leave **Ephemeral** off. Otherwise, Tailscale removes the device 30 to 60 minutes after you stop the stack.
    - Turn on **Reusable** to use the key for more than one stack.
+   - Turn on **Pre-approved** if your tailnet uses [device approval](https://tailscale.com/docs/features/access-control/device-management/device-approval).
 
-2. **Get the stacks and choose a service.**
+2. **Get the stacks.**
 
    ```sh
    git clone https://github.com/tailscale-dev/ScaleTail.git
-   cd ScaleTail/services/<service>
+   cd ScaleTail/services/uptime-kuma
    ```
 
-   Replace `<service>` with the directory from the **Details** link in [Available configurations](#available-configurations), for example `uptime-kuma`.
+3. **Read the README of the app.** "Before you start" lists what the app needs besides these steps, such as a password to generate. If you skip a required value, Compose stops with an error such as `required variable DB_PASSWORD is missing a value`.
 
-3. **Read the service README.** "Before you start" lists what the service needs beyond these steps, such as secrets to generate. Until you set them, Compose stops with an error such as `required variable DB_PASSWORD is missing a value`.
-
-4. **Edit `.env`.** Open the hidden file `.env`, for example with `nano .env`. Paste your auth key after `TS_AUTHKEY=` and set the values that the service README asks for.
+4. **Edit the settings.** Open the hidden file `.env`, for example with `nano .env`. Paste your auth key after `TS_AUTHKEY=`, and set any values that the app's README asks for.
 
 5. **Start the stack.**
 
@@ -72,25 +73,34 @@ You need:
    docker compose ps
    ```
 
-   The application starts after the `tailscale` container reports `healthy`. If a container is not running, read the logs with `docker compose logs`.
+   The app starts after the `tailscale` container reports `healthy`. If a container is not running, `docker compose logs` shows why.
 
-6. **Open the service.** From a device in your tailnet, open the address from "At a glance" in the service README, usually `https://<SERVICE>.<tailnet>.ts.net`.
+6. **Open the app** from a device in your tailnet: `https://uptime-kuma.<tailnet>.ts.net`. Replace `<tailnet>.ts.net` with your [tailnet DNS name](https://tailscale.com/docs/concepts/tailnet-name), such as `tail1234.ts.net`.
 
-   - `<SERVICE>` is the value of `SERVICE` in `.env`.
-   - `<tailnet>.ts.net` is your [tailnet DNS name](https://tailscale.com/docs/concepts/tailnet-name), for example `tail1234.ts.net`.
-   - The first request can take up to a minute, because Tailscale requests the certificate at that moment.
+   The first visit can take up to a minute, because Tailscale requests the certificate at that moment. Then follow "First run" in the app's README.
 
-   Then follow "First run" in the service README. Some stacks have no web interface, and their service README says how to reach them.
+> [!TIP]
+> The key of a new device expires after 180 days by default, and the app then goes offline. To prevent that, disable key expiry for the device on the [Machines](https://console.tailscale.com/admin/machines) page.
 
-7. **Keep the device connected.** Its node key expires after 180 days by default. To prevent that, disable key expiry for the device on the [Machines](https://console.tailscale.com/admin/machines) page.
+Good to know:
 
-Every stack starts from the same [standard setup](documentation/standard-setup.md), which explains the containers, the tailnet address, the data folders, and the settings in `.env`.
+- The first part of the address is the value of `SERVICE` in `.env`. The full address is under "At a glance" in the app's README.
+- Some stacks have no web interface. Their README says how to reach them.
+- With HTTPS certificates turned on, device names appear in public [certificate transparency](https://grokipedia.com/page/Certificate_Transparency) logs.
+- If you use [Arcane](services/arcane/README.md#scaletail-templates), you can create most stacks from its web interface, without a clone of this repository.
 
-If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also create most stacks from its web interface, without a clone of this repository.
+<a name="available-configurations"></a>
 
-## Available configurations
+## Services
+
+Click a category to open its list. **Details** leads to the stack and its README. For one list from A to Z, open the [services folder](services).
+
+Is your app missing? [Request it](https://github.com/tailscale-dev/ScaleTail/issues/new/choose) or [add it yourself](CONTRIBUTING.md).
 
 ### Networking and security
+
+<details>
+<summary><b>17 services</b>, such as Pi-hole, Traefik, and Vaultwarden</summary>
 
 | Service                          | Description                                                                             | Link                                             |
 | -------------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------ |
@@ -112,7 +122,12 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Traefik**                      | Reverse proxy and load balancer that routes requests to Docker containers by label.     | [Details](services/traefik)                      |
 | **Vaultwarden**                  | Unofficial password manager server for the Bitwarden apps and extensions.               | [Details](services/vaultwarden)                  |
 
+</details>
+
 ### Media and entertainment
+
+<details>
+<summary><b>34 services</b>, such as Immich, Jellyfin, and Plex</summary>
 
 | Service            | Description                                                                                          | Link                               |
 | ------------------ | ---------------------------------------------------------------------------------------------------- | ---------------------------------- |
@@ -151,7 +166,12 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Tautulli**       | Monitoring tool for Plex Media Server, with viewing history, statistics, and notifications.          | [Details](services/tautulli)       |
 | **zurg**           | Closed-source WebDAV server that shows a Real-Debrid library as a folder for Plex and Jellyfin.      | [Details](services/zurg)           |
 
+</details>
+
 ### Productivity and collaboration
+
+<details>
+<summary><b>49 services</b>, such as Actual Budget, Paperless-ngx, and Syncthing</summary>
 
 | Service           | Description                                                                                    | Link                              |
 | ----------------- | ---------------------------------------------------------------------------------------------- | --------------------------------- |
@@ -205,7 +225,12 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Wallos**        | Subscription tracker with payment reminders and budgets.                                       | [Details](services/wallos)        |
 | **XWiki**         | Wiki for documentation and knowledge management.                                               | [Details](services/xwiki)         |
 
+</details>
+
 ### Dashboards and visualization
+
+<details>
+<summary><b>10 services</b>, such as Glance, Homarr, and Homepage</summary>
 
 | Service                | Description                                                                                 | Link                                   |
 | ---------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------- |
@@ -220,7 +245,12 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Overlook**           | Read-only page of your homelab's problems, state, and chores, read from the tools you run.  | [Details](services/overlook)           |
 | **Valet**              | Dashboard for your homelab with live data from apps and an optional AI assistant.           | [Details](services/valet)              |
 
+</details>
+
 ### Development tools
+
+<details>
+<summary><b>17 services</b>, such as Forgejo, Ollama, and Portainer</summary>
 
 | Service          | Description                                                                             | Link                          |
 | ---------------- | --------------------------------------------------------------------------------------- | ----------------------------- |
@@ -242,7 +272,12 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **SearXNG**      | Metasearch engine that combines results from many search services without tracking.     | [Details](services/searxng)   |
 | **Semaphore UI** | Web interface to run Ansible playbooks, Terraform, and scripts, with schedules.         | [Details](services/semaphore-ui) |
 
+</details>
+
 ### Monitoring and analytics
+
+<details>
+<summary><b>13 services</b>, such as Beszel, Grafana, and Uptime Kuma</summary>
 
 | Service                | Description                                                                           | Link                                  |
 | ---------------------- | ------------------------------------------------------------------------------------- | ------------------------------------- |
@@ -260,14 +295,24 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Umami**              | Web analytics that uses no cookies and collects no personal data.                     | [Details](services/umami)             |
 | **Uptime Kuma**        | Monitor for websites and services that alerts you when they go down.                  | [Details](services/uptime-kuma)       |
 
+</details>
+
 ### Smart home
+
+<details>
+<summary><b>2 services</b>: Frigate and Home Assistant</summary>
 
 | Service            | Description                                                                                                     | Link                               |
 | ------------------ | --------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
 | **Frigate**        | Network video recorder with real-time AI object detection for IP cameras, using an optional GPU or accelerator. | [Details](services/frigate)        |
 | **Home Assistant** | Home automation platform for local control of smart devices.                                                    | [Details](services/home-assistant) |
 
+</details>
+
 ### Utilities
+
+<details>
+<summary><b>10 services</b>, such as Gotify, Homebox, and ntfy</summary>
 
 | Service            | Description                                                                                          | Link                               |
 | ------------------ | ---------------------------------------------------------------------------------------------------- | ---------------------------------- |
@@ -282,7 +327,12 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **Tracktor**       | Tracker for vehicle fuel use, maintenance, insurance, and documents, with renewal dates.             | [Details](services/tracktor)       |
 | **Transmute**      | Converter and compressor for images, video, audio, and documents, with a web UI and API.             | [Details](services/transmute)      |
 
+</details>
+
 ### Food and wellness
+
+<details>
+<summary><b>6 services</b>, such as KitchenOwl, Mealie, and Tandoor Recipes</summary>
 
 | Service             | Description                                                                         | Link                           |
 | ------------------- | ----------------------------------------------------------------------------------- | ------------------------------ |
@@ -293,9 +343,14 @@ If you use [Arcane](services/arcane/README.md#scaletail-templates), you can also
 | **SparkyFitness**   | Tracker for food, exercise, sleep, and body measurements, for the whole family.     | [Details](services/sparkyfitness) |
 | **Tandoor Recipes** | Recipe manager and meal planner with shopping lists.                                | [Details](services/tandoor-recipes) |
 
+</details>
+
 ### Archived and unmaintained
 
 Upstream has archived these projects, or has made no commit or published no new release image of them for 12 months, not counting nightly or development builds. The images that these stacks run get no security fixes, so they become more vulnerable over time as new flaws are found. Run them only on your tailnet, do not enable Tailscale Funnel for them, and move to a maintained alternative when you can.
+
+<details>
+<summary><b>7 services</b></summary>
 
 | Service                | Description                                                                        | Status                            | Link                                   |
 | ---------------------- | ---------------------------------------------------------------------------------- | --------------------------------- | -------------------------------------- |
@@ -307,148 +362,88 @@ Upstream has archived these projects, or has made no commit or published no new 
 | **MusicBrainz Picard** | MusicBrainz tag editor that writes tags and cover art, used in your browser.       | No new image since March 2025     | [Details](services/musicbrainz-picard) |
 | **Pingvin Share**      | File sharing platform with links that can expire.                                  | Archived                          | [Details](services/pingvin-share)      |
 
-## Update a stack
+</details>
 
-Any software can become vulnerable over time, as new flaws are found in it and in what it depends on. ScaleTail does not audit the images that the stacks run. Update your stacks regularly, follow the security advisories of the applications you run, and keep them on your tailnet. The stacks under [Archived and unmaintained](#archived-and-unmaintained) get no fixes from upstream.
+## Manage your stacks
 
-The Tailscale container uses the `stable` image tag, and most applications use `latest`. To get newer images, run this from the service directory:
+Run these commands from the folder of the service. [Manage your stacks](documentation/manage-stacks.md) has the full instructions.
+
+### Update a stack
 
 ```sh
 docker compose pull
 docker compose up -d
 ```
 
-To get the latest version of the stacks, update your clone. Git does not overwrite files that you changed, such as `.env`, so set your changes aside first:
+This gets the newest images. ScaleTail does not audit the images that the stacks run, so update regularly and follow the security advisories of your apps. To update the stack files as well, see [Get newer stack files](documentation/manage-stacks.md#get-newer-stack-files).
+
+### Change a stack
+
+Put your changes in a [`compose.override.yaml`](documentation/manage-stacks.md#keep-your-changes-in-an-override-file) next to `compose.yaml`, or run the stack from [a copy outside the clone](documentation/manage-stacks.md#run-the-stack-from-a-copy). With a copy, `git pull` also leaves your `.env` alone.
+
+### Remove a stack
 
 ```sh
-git stash
-git pull
-git stash pop
+docker compose down --volumes
 ```
 
-If `git stash pop` reports a conflict in `.env`, open the file, keep your values, delete the `<<<<<<<`, `=======`, and `>>>>>>>` lines, then run `git reset` and `git stash drop`.
+This also deletes the Docker volumes of the stack. To remove everything, [delete the device and the folder](documentation/manage-stacks.md#remove-a-stack) too.
 
-Before you restart the stack, read the "Upgrading" section of the service README, if it has one. When a stack moved to a new folder, follow [Renamed stacks](documentation/renamed-stacks.md) instead.
+### Make an app public
 
-## Keep your changes out of the clone
+Tailscale Funnel opens an app to the public internet. It is off by default. Secure the login of the app first, then follow [Turn Funnel on](documentation/serve-and-funnel.md#turn-funnel-on).
 
-This section is optional. The steps in [Quickstart](#quickstart) work as they are. Use one of these options when you run several stacks, or when `git pull` or switching branches runs into your `.env` or into data that the containers wrote as root.
+## Featured by Tailscale
 
-### Run the stack from a copy
+In this video from the Tailscale [YouTube](https://grokipedia.com/page/YouTube) channel, [Alex](https://github.com/ironicbadger) deploys a ScaleTail service in under 10 minutes.
 
-Copy the service directory out of the clone, before the first start, and run the stack from the copy:
-
-```sh
-cp -R ScaleTail/services/<service> ~/stacks/<service>
-cd ~/stacks/<service>
-```
-
-Your `.env`, the Tailscale state, and the application data now live outside the clone, so `git pull` in the clone never conflicts with them. A copy no longer follows the repository, so to pick up changes, update the clone and compare the files:
-
-```sh
-git -C ScaleTail pull
-diff ScaleTail/services/<service>/compose.yaml ~/stacks/<service>/compose.yaml
-diff ScaleTail/services/<service>/.env ~/stacks/<service>/.env
-```
-
-The `.env` comparison also lists the values you set yourself. Look for variables that are new upstream, such as a new required secret, and add them to your copy.
-
-Read the "Upgrading" section of the service README before you apply a change.
-
-### Keep your changes in an override file
-
-To stay in the clone, put your changes to `compose.yaml` in a file named `compose.override.yaml` (singular) next to it. Compose reads both files without extra options, and `git pull` never touches an untracked file. Entries in `volumes` and `environment` replace the entry with the same container path or variable name, so an override can also move data out of the clone:
-
-```yaml
-services:
-  tailscale:
-    volumes:
-      - /srv/scaletail/<service>/ts/state:/var/lib/tailscale
-  application:
-    volumes:
-      - /srv/scaletail/<service>/data:/config
-```
-
-Use the container path from the `volumes` of the application in `compose.yaml`. Check the result with `docker compose config`. The override file does not cover `.env`, which is tracked, so keep using `git stash` for it, or run the stack from a copy.
-
-## Remove a stack
-
-From the service directory, run `docker compose down --volumes`. To remove the stack completely, also remove the device on the [Machines](https://console.tailscale.com/admin/machines) page and delete the service directory. It contains the Tailscale state in `./ts/state` and the application data. The containers create some of these folders as root, so deleting them may need `sudo`.
-
-## Get help
-
-- Read the "Troubleshooting" section of the service README, and check the logs with `docker compose logs`.
-- Ask questions in the [Tailscale Discord](https://discord.gg/tailscale).
-- Report a problem with a stack in a [GitHub issue](https://github.com/tailscale-dev/ScaleTail/issues/new/choose).
-
-## Tailscale Serve and Funnel
-
-Every stack has two containers that share one network: a Tailscale container and the application. [Tailscale Serve](https://tailscale.com/docs/features/tailscale-serve) and [Tailscale Funnel](https://tailscale.com/docs/features/tailscale-funnel) are two ways to let other people reach the application through the Tailscale container.
-
-![Diagram with two paths into a ScaleTail stack. Path 1, Serve: a device in your tailnet opens https://<service>.<tailnet>.ts.net, and Serve in the Tailscale container forwards the request to the application at 127.0.0.1:80. Path 2, Funnel: a visitor on the internet reaches the same Serve through a Funnel relay server run by Tailscale, but only when AllowFunnel is true.](images/tailscale-serve-funnel.svg)
-
-### Serve: your tailnet only
-
-1. A device in your tailnet opens `https://<service>.<tailnet>.ts.net`. The traffic travels through Tailscale, encrypted by [WireGuard](https://grokipedia.com/page/WireGuard).
-2. The Tailscale container receives it on port 443 and ends the HTTPS connection with a certificate for that name.
-3. Serve forwards the request to the application. Both containers share one network namespace, so the application is at `127.0.0.1` and its internal port, for example `127.0.0.1:80`.
-
-Serve is on in every stack that sets `TS_SERVE_CONFIG`. Only devices in your tailnet can use it, and your tailnet policy can restrict them further.
-
-### Funnel: the public internet
-
-Funnel is off by default. Stacks that use Serve keep it off with `"AllowFunnel":{"$${TS_CERT_DOMAIN}:443":false}` in `compose.yaml`. Umami has an opt-in public mode; see its README.
-
-When you turn Funnel on, a second path opens next to the first:
-
-1. A visitor without Tailscale opens the same address. The name resolves to a Funnel relay server run by Tailscale, not to your machine.
-2. The relay opens a TCP proxy to your Tailscale container. It passes the traffic on and cannot read it, because the HTTPS connection still ends in your container.
-3. From there, the request follows the same Serve route to the application.
-
-The Serve route does not change. Funnel only adds a way in for visitors from outside your tailnet.
-
-### Turn Funnel on
-
-1. Add `funnel` to `nodeAttrs` in your tailnet policy file for the device, as described in [Tailscale Funnel](https://tailscale.com/docs/features/tailscale-funnel).
-2. In `compose.yaml`, change `false` to `true` in the `AllowFunnel` line.
-3. Recreate the stack with `docker compose up -d --force-recreate`.
-
-Funnel is in beta and listens only on ports 443, 8443, and 10000. It requires MagicDNS and HTTPS certificates, as in the Quickstart. Anyone on the internet can then reach the application, so turn on its login first.
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=ZoEZ7oHA7Gg"><img src="https://img.youtube.com/vi/ZoEZ7oHA7Gg/maxresdefault.jpg" alt="Watch &quot;We got self-hosted apps for days with ScaleTail&quot;" width="640"></a>
+</p>
 
 ## Documentation
 
 In this repository:
 
-- [The standard ScaleTail setup](documentation/standard-setup.md)
-- [Renamed stacks](documentation/renamed-stacks.md)
-- [Free up port 53 on the Docker host](documentation/free-up-port-53.md)
-- [Install Tailscale on an OpenPLi set-top box (without Docker)](documentation/tailscale-on-arm.md)
+- [The standard ScaleTail setup](documentation/standard-setup.md): containers, addresses, data folders, and the settings in `.env`
+- [Manage your stacks](documentation/manage-stacks.md): update, change, and remove a stack
+- [Tailscale Serve and Funnel](documentation/serve-and-funnel.md): how requests reach an app, and how to make one public
+- [Renamed stacks](documentation/renamed-stacks.md): what to do when a stack moved to a new folder
+- [Free up port 53 on the Docker host](documentation/free-up-port-53.md): for DNS servers such as Pi-hole
+- [Install Tailscale on an OpenPLi set-top box](documentation/tailscale-on-arm.md): without Docker
 
 From Tailscale:
 
 - [Tailscale documentation](https://tailscale.com/docs)
-- [Docker](https://tailscale.com/docs/features/containers/docker) and its [configuration parameters](https://tailscale.com/docs/features/containers/docker/docker-params)
-- [Tailscale Serve](https://tailscale.com/docs/features/tailscale-serve)
-- [Tailscale Funnel](https://tailscale.com/docs/features/tailscale-funnel)
+- [Tailscale with Docker](https://tailscale.com/docs/features/containers/docker) and its [configuration parameters](https://tailscale.com/docs/features/containers/docker/docker-params)
 - [A deep dive into using Tailscale with Docker](https://tailscale.com/blog/docker-tailscale-guide)
 
-## Contributors
+## Get help
 
-Thank you to everyone who has contributed to ScaleTail.
-
-<a href="https://github.com/tailscale-dev/ScaleTail/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=tailscale-dev/ScaleTail" alt="ScaleTail contributors" />
-</a>
-
-Made with [contrib.rocks](https://contrib.rocks).
+- **Something does not start?** Read "Troubleshooting" in the app's README, if it has that section, and check `docker compose logs`.
+- **Have a question?** Ask in the [Tailscale Discord](https://discord.gg/tailscale).
+- **Found a problem with a stack?** Open a [GitHub issue](https://github.com/tailscale-dev/ScaleTail/issues/new/choose).
 
 ## Contributing
 
-To add or update a service, follow [CONTRIBUTING.md](CONTRIBUTING.md) and start from the [service template](templates/service-template/).
+New services, updates, and fixes are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) explains how, and the [service template](templates/service-template/) gives you a starting point.
+
+Thank you to everyone who has contributed to ScaleTail:
+
+<p align="center">
+  <a href="https://github.com/tailscale-dev/ScaleTail/graphs/contributors"><img src="https://contrib.rocks/image?repo=tailscale-dev/ScaleTail" alt="ScaleTail contributors"></a>
+</p>
+
+<p align="center"><sub>Made with <a href="https://contrib.rocks">contrib.rocks</a>.</sub></p>
 
 ## Star history
 
-[![Star History Chart](https://api.star-history.com/svg?repos=tailscale-dev/scaletail&type=Date)](https://star-history.com/#tailscale-dev/scaletail&Date)
+<a href="https://star-history.com/#tailscale-dev/scaletail&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=tailscale-dev/scaletail&type=Date&theme=dark">
+    <img src="https://api.star-history.com/svg?repos=tailscale-dev/scaletail&type=Date" alt="Star history chart">
+  </picture>
+</a>
 
 ## License
 

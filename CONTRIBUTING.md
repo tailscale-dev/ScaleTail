@@ -187,7 +187,8 @@ to meet this minimum.
    Write the bold name as the makers write it, and use the same name as the
    title of the service README. Insert the row in alphabetical order of the
    bold name, ignoring case. A space sorts before a letter, so "Open WebUI"
-   comes before "OpenClaw".
+   comes before "OpenClaw". Then update the number of services in the
+   `<summary>` line above the table.
 
 8. Rebuild the Arcane template registry from the repository root, after
    `git add`, and commit `arcane-registry.json`:
@@ -229,7 +230,8 @@ not unmaintained: update the pin instead.
 
 - Move the row of the service in the root `README.md` to "Archived and
   unmaintained", in alphabetical order, and fill in the status, such as
-  `Archived` or `No new release since March 2025`.
+  `Archived` or `No new release since March 2025`. Update the number of
+  services in the `<summary>` line of both categories.
 - Add the security notice from the template README under the introduction of
   the service README, and say what happened and when.
 - Rebuild `arcane-registry.json`, as in step 8 of "Add a service". The stack

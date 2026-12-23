@@ -41,7 +41,7 @@ To keep your device, its address, and your data, keep the previous value of `SER
 
 ## You run the stack from a copy
 
-Nothing changes for a copy outside the clone, as described in [Run the stack from a copy](../README.md#run-the-stack-from-a-copy). Compare your copy with the files in the new folder, and keep the previous `SERVICE` in your `.env`.
+Nothing changes for a copy outside the clone, as described in [Run the stack from a copy](manage-stacks.md#run-the-stack-from-a-copy). Compare your copy with the files in the new folder, and keep the previous `SERVICE` in your `.env`.
 
 ## You run the stack in the clone
 
@@ -55,7 +55,7 @@ Replace `<previous>` and `<new>` with the folders from the table.
    cd ../..
    ```
 
-2. Update the clone as described in [Update a stack](../README.md#update-a-stack). Git moves the tracked files to the new folder and applies your changes to `.env` there. When `git stash pop` reports a conflict in `.env`, keep your values, including the previous `SERVICE`.
+2. Update the clone as described in [Update a stack](manage-stacks.md#update-a-stack). Git moves the tracked files to the new folder and applies your changes to `.env` there. When `git stash pop` reports a conflict in `.env`, keep your values, including the previous `SERVICE`.
 
 3. Move the files that Git does not track, such as `./ts/state`, `./config`, and the data folder, to the new folder. The containers created some of them as `root`, so use `sudo`:
 

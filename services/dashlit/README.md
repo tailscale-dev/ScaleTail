@@ -39,7 +39,7 @@ Registration stays open after that: anyone who can reach the device on your Tail
 
 ## Configuration
 
-DashLit reads its settings from environment variables, listed in the [configuration guide](https://codewec.github.io/dashlit/guide/configuration). Add them to the `application` service in a `compose.override.yaml`, as in [Keep your changes in an override file](../../README.md#keep-your-changes-in-an-override-file). For example, to stop new password registrations:
+DashLit reads its settings from environment variables, listed in the [configuration guide](https://codewec.github.io/dashlit/guide/configuration). Add them to the `application` service in a `compose.override.yaml`, as in [Keep your changes in an override file](../../documentation/manage-stacks.md#keep-your-changes-in-an-override-file). For example, to stop new password registrations:
 
 ```yaml
 services:
