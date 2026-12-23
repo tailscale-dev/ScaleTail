@@ -10,6 +10,13 @@ on:
 permissions:
   contents: read
 
+env:
+  # These need a key, a configuration file, or a host that a runner does not have.
+  SKIP: >-
+    arcane arcane-agent artisttrackarr beszel-agent configarr dockge
+    edgewatch frigate glance home-assistant homelable homeland
+    hytale-server kasm-workspaces radicale twake-workplace
+
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
@@ -27,13 +34,17 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-          fetch-depth: 0
+          fetch-depth: 2 # The merge commit and its parents
 
+      # HEAD merges the pull request into main, so HEAD^1 is main. Do not use
+      # base.sha of the event: it can be older, and the difference then also
+      # contains stacks that changed on main.
       - name: Start the changed stacks without Tailscale
-        env:
-          BASE: ${{ github.event.pull_request.base.sha }}
         run: |
-          mapfile -t names < <(git diff --name-only --diff-filter=d "$BASE...HEAD" -- 'services/*/compose.yaml' 'services/*/.env' | cut -d/ -f2 | sort -u)
+          mapfile -t names < <(git diff --name-only --diff-filter=d HEAD^1 HEAD -- 'services/*/compose.yaml' 'services/*/.env' | cut -d/ -f2 | sort -u | grep -vxF -f <(tr ' ' '\n' <<<"$SKIP"))
+          if [ "${#names[@]}" -eq 0 ]; then
+            echo "::notice::No changed stack can start here."
+          fi
           if [ "${#names[@]}" -gt 5 ]; then
             echo "::notice::${#names[@]} stacks changed. Only the first 5 are started: ${names[*]:0:5}"
           fi
@@ -57,11 +68,6 @@ jobs:
       - name: Start the stacks without Tailscale
         env:
           PART: ${{ matrix.part }}
-          # These need a key, a configuration file, or a host that a runner does not have.
-          SKIP: >-
-            arcane arcane-agent artisttrackarr beszel-agent configarr dockge
-            edgewatch frigate glance home-assistant homelable homeland
-            hytale-server kasm-workspaces radicale twake-workplace
         run: |
           mapfile -t names < <(find services -mindepth 1 -maxdepth 1 -type d -printf '%f\n' | sort | grep -vxF -f <(tr ' ' '\n' <<<"$SKIP") | awk -v part="$PART" 'NR % 8 == part')
           bash .github/scripts/smoke-test.sh "${names[@]}"
