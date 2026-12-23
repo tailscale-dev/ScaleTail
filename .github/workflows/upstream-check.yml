@@ -1,0 +1,47 @@
+name: Check upstream versions
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 5 * * 1" # Every Monday
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}
+
+jobs:
+  report:
+    name: Upstream report
+    if: github.repository == 'tailscale-dev/ScaleTail'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      issues: write # Creates and updates the one report issue
+    steps:
+      - name: Clone this repo
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Write the report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 .github/scripts/check-upstream.py > report.md
+          [ -s report.md ] || echo "Nothing to report." > report.md
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+
+      # One issue holds the latest report. Close it to get a new one next week.
+      - name: Update the report issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: "Upstream report: images and projects to check"
+        run: |
+          number=$(gh issue list --state open --limit 200 --json number,title --jq 'map(select(.title == env.TITLE)) | .[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file report.md
+          else
+            gh issue create --title "$TITLE" --body-file report.md
+          fi

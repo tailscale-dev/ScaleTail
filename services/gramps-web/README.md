@@ -11,7 +11,7 @@ This stack runs Gramps Web with a Tailscale sidecar, as described in [the standa
 | Web interface | `https://gramps-web.<tailnet>.ts.net`                                                                              |
 | Service port  | `5000`                                                                                                             |
 | Images        | `ghcr.io/gramps-project/grampsweb:latest`                                                                          |
-|               | `docker.io/library/redis:7.2.4-alpine`                                                                             |
+|               | `docker.io/library/redis:7.2-alpine`                                                                               |
 | Data          | `./gramps-web-data/gramps_db` (family tree database)                                                               |
 |               | `./gramps-web-data/gramps_media` (media files)                                                                     |
 |               | `./gramps-web-data/gramps_users` (user database)                                                                   |

@@ -82,7 +82,7 @@ services:
       start_period: 60s # Time to wait before starting health checks
     restart: always
   mariadb:
-    image: lscr.io/linuxserver/mariadb:11.4.5
+    image: lscr.io/linuxserver/mariadb:11.4.8
     container_name: app-${SERVICE}-mariadb
     environment:
       - PUID=1000

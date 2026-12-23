@@ -75,7 +75,7 @@ services:
       retries: 3 # Number of retries before marking as unhealthy
       start_period: 30s # Time to wait before starting health checks
     restart: always
-    image: valkey/valkey@sha256:12ba4f45a7c3e1d0f076acd616cb230834e75a77e8516dde382720af32832d6d
+    image: valkey/valkey:8
     command: valkey-server --appendonly yes
     volumes:
       - ./${SERVICE}-data/redis:/data
