@@ -74,7 +74,7 @@ services:
         condition: service_healthy
         restart: true # Restart this service when Compose restarts the sidecar, whose network it uses
     healthcheck:
-      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://127.0.0.1:3000/api/health"] # Check if the service is responding
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"] # Check if the service is responding; the image has no shell or HTTP client
       interval: 1m # How often to perform the check
       timeout: 10s # Time to wait for the check to succeed
       retries: 3 # Number of retries before marking as unhealthy
