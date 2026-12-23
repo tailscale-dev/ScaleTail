@@ -15,6 +15,7 @@ This stack runs Immich with a Tailscale sidecar, as described in [the standard s
 |               | `docker.io/valkey/valkey`                                     |
 |               | `ghcr.io/immich-app/postgres`                                 |
 | Data          | `./immich-data/upload` (photos and videos)                    |
+|               | `./immich-data/cache` (temporary files of the server)         |
 |               | `./immich-data/database` (Postgres database)                  |
 |               | `./immich-data/model-cache` (machine learning models)         |
 
@@ -56,6 +57,14 @@ If you run the machine learning container on another Tailnet device, your Tailne
 Immich connects to the hostnames `database` and `redis` by default. If you rename these services in `compose.yaml`, set `DB_HOSTNAME` and `REDIS_HOSTNAME` in `.env` to the new names.
 
 ## Upgrading
+
+### Immich 4
+
+Earlier versions of this stack set `IMMICH_VERSION=release`, which moves to a new major version when you pull the images. Immich 4 came out on December 18, 2026. Before you pull it, read the [migration guide](https://immich.app/blog/v4-migration), back up the database, and update the mobile apps, because old apps cannot connect to the new server. Then set `IMMICH_VERSION=v4`, so that the next major version waits for you.
+
+The stack keeps Postgres 14, which Immich 4 supports. You do not need to change the database image now.
+
+### Variables in `.env`
 
 Earlier versions of this stack ignored `UPLOAD_LOCATION` and `DB_DATA_LOCATION` and always used the default folders. If your `.env` still contains `UPLOAD_LOCATION=./library` or `DB_DATA_LOCATION=./postgres`, replace them with the defaults from [Storage locations](#storage-locations) before you restart. Otherwise Immich starts with an empty library and a new database. Your existing files stay untouched in `./immich-data`.
 
