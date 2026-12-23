@@ -82,7 +82,7 @@ services:
       # necessary for bleve
       - MM_BLEVESETTINGS_INDEXDIR
       # additional settings
-      - MM_SERVICESETTINGS_SITEURL
+      - MM_SERVICESETTINGS_SITEURL=https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net
     # Healthcheck: defined by the image (mmctl system status --local), so this file does not override it.
     restart: always
     depends_on:
