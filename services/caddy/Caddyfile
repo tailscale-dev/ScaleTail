@@ -1,5 +1,5 @@
-# ${SERVICE}.magicDNSname.ts.net
-http://caddy.MagicDNSname.ts.net {
+# compose.yaml sets SITE_HOST to the name of the device on your Tailnet, from SERVICE and TAILNET_NAME in .env
+http://{$SITE_HOST} {
 	# respond "Hello, world!"
 	reverse_proxy http://whoami
 }
