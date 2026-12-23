@@ -10,7 +10,7 @@ This stack runs OpenCloud with a Tailscale sidecar, as described in [the standar
 | ------------- | --------------------------------------------- |
 | Web interface | `https://opencloud.<tailnet>.ts.net`          |
 | Service port  | `9200`                                        |
-| Image         | `opencloudeu/opencloud-rolling:8.1.0`         |
+| Image         | `opencloudeu/opencloud-rolling:9.3.0`         |
 | Data          | `./opencloud-data/data` (files and metadata)  |
 |               | `./opencloud-data/config` (config and secrets) |
 

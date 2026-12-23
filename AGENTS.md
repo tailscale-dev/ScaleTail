@@ -36,27 +36,15 @@ ScaleTail is a collection of Docker Compose stacks. Each directory in `services/
 
 ## Verification
 
-From each changed service directory, validate Compose. The command gives each required variable a dummy value, as CI does, so you do not edit `.env`:
+From the repository root, run the checks that CI runs. Stage new files first, because the checks see only files that Git knows:
 
 ```sh
-env $(grep -ohE '\$\{[A-Za-z0-9_]+:\?' compose.yaml .env | sed -E 's/^\$\{//; s/:\?$/=dummy/' | sort -u) docker compose config --quiet
+bash .github/scripts/check.sh
 ```
 
-It must exit with status 0. CI fails on "variable is not set" warnings.
+It checks the service list, every Compose file, the Tailscale containers, all Markdown with the pinned rumdl version, and whitespace against `origin/main`. It also rebuilds `arcane-registry.json`: commit the file when it changed. In a fork, set `BASE=upstream/main`. It gives each required variable a dummy value, so do not edit `.env` for it. To check the Compose files of one stack, run `bash .github/scripts/check-compose.sh services/<name>`.
 
-From the repository root, lint all Markdown with the rumdl version that `.github/workflows/linting.yml` pins in its `version:` input, and check your changes for whitespace errors:
-
-```sh
-version=$(sed -nE 's/.*version: "([0-9.]+)".*/\1/p' .github/workflows/linting.yml)
-uvx "rumdl@$version" check --config .markdownlint.yml .
-git diff --check origin/main
-```
-
-Without `uv`, download that version from the [rumdl releases](https://github.com/rvben/rumdl/releases) and run `rumdl check --config .markdownlint.yml .`.
-
-Rebuild `arcane-registry.json` with `python3 .github/scripts/build-arcane-registry.py`, and commit it when it changed.
-
-Lint the whole tree, because renaming a service breaks a link in the root `README.md`. `git diff --check origin/main` also covers staged and committed changes, but not untracked files, so stage new files first. In a fork, compare with the `main` branch of this repository instead, for example `upstream/main`.
+Without `uv`, download the rumdl version that `.github/workflows/linting.yml` pins from the [rumdl releases](https://github.com/rvben/rumdl/releases) and run `rumdl check --config .markdownlint.yml .`.
 
 When you have an auth key, start the copied stack and test its main function through the Tailnet. Run each health check command in its container with `docker exec`.
 
