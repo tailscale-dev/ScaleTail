@@ -13,7 +13,7 @@ This stack runs Sure with a Tailscale sidecar, as described in [the standard set
 | Images        | `ghcr.io/we-promise/sure:stable`                           |
 |               | `postgres:16`                                              |
 |               | `redis:8`                                                  |
-|               | `prodrigestivill/postgres-backup-local` (optional backups) |
+|               | `prodrigestivill/postgres-backup-local:latest` (optional backups) |
 | Data          | `./app-storage` (uploaded files)                           |
 |               | `./postgres-data` (PostgreSQL database)                    |
 |               | `./redis-data` (Redis data)                                |
