@@ -47,6 +47,10 @@ To add an article, paste its address into the add field at the top of the page. 
 
 - **`WARN: MySQL database is already configured` in the logs.** The Wallabag container found its database on a later start. The message is harmless: the entrypoint creates the database only once.
 
+## Upgrading
+
+Earlier versions of this stack pinned Wallabag `2.6.14`, which has [known vulnerabilities](https://github.com/wallabag/wallabag/security/advisories). With one of them, an imported tagging rule could run code on the server. The stack now pins `2.6.19`, which needs no database change. After you start the new version, open the tagging rules in the Wallabag settings, and delete each rule that you do not recognize.
+
 ## Links
 
 - [Wallabag documentation](https://doc.wallabag.org/)
