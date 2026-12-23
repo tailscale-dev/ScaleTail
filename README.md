@@ -332,7 +332,7 @@ Is your app missing? [Request it](https://github.com/tailscale-dev/ScaleTail/iss
 ### Food and wellness
 
 <details>
-<summary><b>5 services</b>, such as KitchenOwl, Mealie, and Tandoor Recipes</summary>
+<summary><b>6 services</b>, such as KitchenOwl, Mealie, and Tandoor Recipes</summary>
 
 | Service             | Description                                                                         | Link                           |
 | ------------------- | ----------------------------------------------------------------------------------- | ------------------------------ |

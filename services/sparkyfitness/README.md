@@ -53,7 +53,7 @@ These settings in `.env` are optional. After a change, run `docker compose up -d
 - **Email.** SparkyFitness sends password resets, sign-in links, and two-factor codes by email. Set `SPARKY_FITNESS_EMAIL_HOST` and the other `SPARKY_FITNESS_EMAIL_` values to turn it on.
 - **Logs.** The server logs only errors by default. Set `SPARKY_FITNESS_LOG_LEVEL` to `INFO` or `DEBUG` to find the cause of a problem.
 
-Upstream documents more settings, such as single sign-on, in [the environment variables reference](https://codewithcj.github.io/SparkyFitness/install/environment-variables). To use one of them, add it to the `environment` of the `server` service in a `compose.override.yaml`, as in [Keep your changes in an override file](../../README.md#keep-your-changes-in-an-override-file).
+Upstream documents more settings, such as single sign-on, in [the environment variables reference](https://codewithcj.github.io/SparkyFitness/install/environment-variables). To use one of them, add it to the `environment` of the `server` service in a `compose.override.yaml`, as in [Keep your changes in an override file](../../documentation/manage-stacks.md#keep-your-changes-in-an-override-file).
 
 ## Links
 
