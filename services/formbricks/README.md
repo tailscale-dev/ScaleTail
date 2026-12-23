@@ -12,7 +12,7 @@ This stack runs Formbricks with a Tailscale sidecar, as described in [the standa
 | Service port  | `3000`                                                   |
 | Images        | `ghcr.io/formbricks/formbricks:4.9.7`                    |
 |               | `pgvector/pgvector:pg17`                                 |
-|               | `valkey/valkey`                                          |
+|               | `valkey/valkey:8`                                        |
 | Data          | `./formbricks-data/postgres` (PostgreSQL database)       |
 |               | `./formbricks-data/redis` (Valkey data)                  |
 |               | `./formbricks-data/saml-connection` (SAML configuration) |
