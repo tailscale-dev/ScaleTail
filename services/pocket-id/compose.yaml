@@ -49,7 +49,7 @@ services:
       interval: 1m # How often to perform the check
       timeout: 10s # Time to wait for the check to succeed
       retries: 3 # Number of retries before marking as unhealthy
-      start_period: 10s # Time to wait before starting health checks
+      start_period: 60s # Time to wait before failed checks count. Until then, Docker checks every 5 seconds
     restart: always
 
   # Application
@@ -61,6 +61,7 @@ services:
     env_file: .env
     environment:
       - TS_AUTHKEY= # Empty: env_file loads all of .env, but only the tailscale container needs the auth key
+      - APP_URL=https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net # Address of the web interface. Passkeys are bound to it
       - ENCRYPTION_KEY=${ENCRYPTION_KEY:?Set ENCRYPTION_KEY in .env}
       - CACHE_PATH=/app/data/cache # Inside the data folder, because only user 65532 can write to the default folder, /app/cache
     volumes:
