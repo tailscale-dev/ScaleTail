@@ -4,7 +4,7 @@ This page describes how to update a stack, change it without conflicts in Git, a
 
 ## Update a stack
 
-Any software can become vulnerable over time, as new flaws are found in it and in what it depends on. ScaleTail does not audit the images that the stacks run. Update your stacks regularly, follow the security advisories of the applications you run, and keep them on your tailnet. The stacks under [Archived and unmaintained](../README.md#archived-and-unmaintained) get no fixes from upstream.
+Any software can become vulnerable over time, as new flaws are found in it and in what it depends on. ScaleTail does not audit the images that the stacks run. Update your stacks regularly, follow the security advisories of the applications you run, and keep them on your tailnet. Stacks that ScaleTail [removed](removed-stacks.md) get no fixes from upstream.
 
 ### Get newer images
 
@@ -27,7 +27,7 @@ docker compose up -d
 
    If `git stash pop` reports a conflict in `.env`, open the file, keep your values, and delete the `<<<<<<<`, `=======`, and `>>>>>>>` lines. Then run `git reset` and `git stash drop`.
 
-2. Read the "Upgrading" section of the service README, if it has one. When the stack moved to a new folder, follow [Renamed stacks](renamed-stacks.md) instead of the next step.
+2. Read the "Upgrading" section of the service README, if it has one. When the stack moved to a new folder, follow [Renamed stacks](renamed-stacks.md) instead of the next step. When the stack is no longer in ScaleTail, follow [Removed stacks](removed-stacks.md).
 
 3. Apply the changes. The option also rewrites the Tailscale Serve configuration, which a plain `docker compose up -d` leaves as it was:
 
