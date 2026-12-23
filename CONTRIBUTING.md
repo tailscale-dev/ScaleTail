@@ -51,6 +51,18 @@ to meet this minimum.
    `# Required: signs the sessions. Generate it with: openssl rand -hex 32`.
    Keep `TS_AUTHKEY` and optional secrets without `:?`.
 
+   When the application needs its own address, use the variable `TAILNET_NAME`
+   for the part between the service name and `.ts.net`, such as `tail1234`.
+   Leave it empty in `.env`, with a `# Required:` comment, and build the address
+   in `compose.yaml`:
+
+   ```yaml
+   - APP_URL=https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net
+   ```
+
+   Do not use a placeholder such as `<YOUR-TAILNET>`. The stack starts with it,
+   and the application then fails without a clear error.
+
 3. Adapt `compose.yaml`.
 
    - Keep the Compose service keys `tailscale` and `application`.
