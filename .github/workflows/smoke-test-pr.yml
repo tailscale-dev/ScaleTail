@@ -1,0 +1,40 @@
+name: Start changed stacks
+on:
+  pull_request:
+    branches: [main]
+    paths: ['services/*/compose.yaml', 'services/*/.env']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+# Do not make this check required. A stack that needs a device or a file with
+# your own settings cannot become healthy here.
+jobs:
+  changed:
+    name: Changed stacks (optional)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Clone this repo
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2 # The merge commit and its parents
+
+      # HEAD merges the pull request into main, so HEAD^1 is main. Do not use
+      # base.sha of the event: it can be older, and the difference then also
+      # contains stacks that changed on main.
+      - name: Start the changed stacks without Tailscale
+        run: |
+          mapfile -t names < <(git diff --name-only --diff-filter=d HEAD^1 HEAD -- 'services/*/compose.yaml' 'services/*/.env' | cut -d/ -f2 | sort -u | grep -vxF -f .github/scripts/smoke-test-skip.txt)
+          if [ "${#names[@]}" -eq 0 ]; then
+            echo "::notice::No changed stack can start here."
+          fi
+          if [ "${#names[@]}" -gt 5 ]; then
+            echo "::notice::${#names[@]} stacks changed. Only the first 5 are started: ${names[*]:0:5}"
+          fi
+          bash .github/scripts/smoke-test.sh "${names[@]:0:5}"
