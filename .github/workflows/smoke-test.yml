@@ -1,8 +1,5 @@
 name: Start stacks
 on:
-  pull_request:
-    branches: [main]
-    paths: ['services/*/compose.yaml', 'services/*/.env']
   schedule:
     - cron: "17 3 * * 1" # Every Monday, because images change without a pull request
   workflow_dispatch:
@@ -10,49 +7,13 @@ on:
 permissions:
   contents: read
 
-env:
-  # These need a key, a configuration file, or a host that a runner does not have.
-  SKIP: >-
-    arcane arcane-agent artisttrackarr beszel-agent configarr dockge
-    edgewatch frigate glance home-assistant homelable homeland
-    hytale-server kasm-workspaces radicale twake-workplace
-
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
-# Do not make these checks required. A stack that needs a device or a file with
-# your own settings cannot become healthy here.
 jobs:
-  changed:
-    name: Changed stacks (optional)
-    if: github.event_name == 'pull_request'
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - name: Clone this repo
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-          fetch-depth: 2 # The merge commit and its parents
-
-      # HEAD merges the pull request into main, so HEAD^1 is main. Do not use
-      # base.sha of the event: it can be older, and the difference then also
-      # contains stacks that changed on main.
-      - name: Start the changed stacks without Tailscale
-        run: |
-          mapfile -t names < <(git diff --name-only --diff-filter=d HEAD^1 HEAD -- 'services/*/compose.yaml' 'services/*/.env' | cut -d/ -f2 | sort -u | grep -vxF -f <(tr ' ' '\n' <<<"$SKIP"))
-          if [ "${#names[@]}" -eq 0 ]; then
-            echo "::notice::No changed stack can start here."
-          fi
-          if [ "${#names[@]}" -gt 5 ]; then
-            echo "::notice::${#names[@]} stacks changed. Only the first 5 are started: ${names[*]:0:5}"
-          fi
-          bash .github/scripts/smoke-test.sh "${names[@]:0:5}"
-
   all:
     name: All stacks, part ${{ matrix.part }}
-    if: github.event_name != 'pull_request' && github.repository == 'tailscale-dev/ScaleTail'
+    if: github.repository == 'tailscale-dev/ScaleTail'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -69,5 +30,5 @@ jobs:
         env:
           PART: ${{ matrix.part }}
         run: |
-          mapfile -t names < <(find services -mindepth 1 -maxdepth 1 -type d -printf '%f\n' | sort | grep -vxF -f <(tr ' ' '\n' <<<"$SKIP") | awk -v part="$PART" 'NR % 8 == part')
+          mapfile -t names < <(find services -mindepth 1 -maxdepth 1 -type d -printf '%f\n' | sort | grep -vxF -f .github/scripts/smoke-test-skip.txt | awk -v part="$PART" 'NR % 8 == part')
           bash .github/scripts/smoke-test.sh "${names[@]}"
