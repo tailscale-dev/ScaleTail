@@ -46,6 +46,10 @@ Open the web interface and log in with the administrator account from `.env`. To
 
 This stack moved from `services/paperless` to `services/paperless-ngx`, and the default `SERVICE` changed from `paperless` to `paperless-ngx`. To keep your device, its address, and your data, keep `SERVICE=paperless` in your `.env`. [Renamed stacks](../../documentation/renamed-stacks.md) describes how to move a stack that you run in the clone.
 
+### Database password
+
+Earlier versions of this stack did not pass `POSTGRES_PASSWORD` to Paperless-ngx, which always used the password `paperless`. The stack now passes it. If your stack works today, its database uses `paperless`, whatever `.env` says. Set `POSTGRES_PASSWORD=paperless` in `.env` before you update.
+
 ### Secrets in `.env`
 
 Earlier versions of this stack had sample values for `PAPERLESS_SECRET_KEY`, `PAPERLESS_ADMIN_PASSWORD`, and `POSTGRES_PASSWORD` in `.env`. They are now empty, and Compose stops with an error until you set them. If you already run the stack, keep the values that you use now. This is required for the database password, because the database applies it only at the first start. If you kept the sample value, set `POSTGRES_PASSWORD=paperless` again. The database still uses it.
