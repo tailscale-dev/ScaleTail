@@ -240,6 +240,11 @@ env $(grep -ohE '\$\{[A-Za-z0-9_]+:\?' compose.yaml .env | sed -E 's/^\$\{//; s/
 The command must exit with status 0 and add no "variable is not set"
 warnings. It does not prove that the application works.
 
+CI also fails when `compose.yaml` turns on Tailscale Funnel, uses an image
+without a tag, or changes the image, `TS_USERSPACE`, `TS_AUTH_ONCE`,
+`TS_ENABLE_HEALTH_CHECK`, or `TS_BOOT_TIMEOUT` of the Tailscale container, and
+when a file contains an auth key.
+
 The template leaves `SERVICE` and `IMAGE_URL` empty. To validate it, run
 `SERVICE=dummy IMAGE_URL=dummy docker compose config --quiet` from
 `templates/service-template/`.
