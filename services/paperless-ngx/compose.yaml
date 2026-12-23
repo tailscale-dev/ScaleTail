@@ -89,6 +89,8 @@ services:
       - PAPERLESS_ADMIN_PASSWORD=${PAPERLESS_ADMIN_PASSWORD:?Set PAPERLESS_ADMIN_PASSWORD in .env}
       - PAPERLESS_REDIS=redis://broker:6379
       - PAPERLESS_DBHOST=db
+      - PAPERLESS_DBUSER=${POSTGRES_USER}
+      - PAPERLESS_DBPASS=${POSTGRES_PASSWORD}
   db:
     image: docker.io/library/postgres:18
     container_name: app-${SERVICE}-db # Name for local container management

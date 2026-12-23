@@ -12,7 +12,7 @@ This stack runs Seafile with a Tailscale sidecar, as described in [the standard 
 | Service port  | `80`                                                     |
 | Images        | `seafileltd/seafile-mc:13.0-latest`                      |
 |               | `mariadb:10.11`                                          |
-|               | `memcached:1.6.29`                                       |
+|               | `memcached:1.6`                                          |
 | Data          | `./seafile-data` (Seafile, set by `SEAFILE_VOLUME`)      |
 |               | `./db` (MariaDB database, set by `SEAFILE_MYSQL_VOLUME`) |
 
