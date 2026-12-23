@@ -27,7 +27,7 @@ The Serve route does not change. Funnel only adds a way in for visitors from out
 ## Turn Funnel on
 
 > [!WARNING]
-> Anyone on the internet can then reach the application, so turn on its login first. Do not enable Funnel for a stack under [Archived and unmaintained](../README.md#archived-and-unmaintained).
+> Anyone on the internet can then reach the application, so turn on its login first. Do not enable Funnel for a [removed stack](removed-stacks.md), which gets no security fixes.
 
 1. Add `funnel` to `nodeAttrs` in your tailnet policy file for the device, as described in [Tailscale Funnel](https://tailscale.com/docs/features/tailscale-funnel).
 2. In `compose.yaml`, change `false` to `true` in the `AllowFunnel` line.
