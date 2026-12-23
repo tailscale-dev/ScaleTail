@@ -42,7 +42,7 @@ mv donetick-data/config/selfhosted.yaml "$backup/"
 git checkout -- donetick-data/config/selfhosted.yaml
 ```
 
-Then update as described in [Update a stack](../../README.md#update-a-stack), and put your copy back from the same shell:
+Then update as described in [Update a stack](../../documentation/manage-stacks.md#update-a-stack), and put your copy back from the same shell:
 
 ```bash
 mkdir -p donetick-data/config

@@ -1,80 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 532" width="1280" height="532" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 620" width="1280" height="620" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="title desc">
   <title id="title">How Tailscale Serve and Funnel reach a ScaleTail service</title>
-  <desc id="desc">Path 1, Serve: a device in your Tailnet opens https://service.tailnet.ts.net over WireGuard. Serve in the Tailscale container listens on port 443, terminates TLS, and forwards to the application at 127.0.0.1:80. Path 2, Funnel: a visitor on the internet opens the same address through a Funnel relay server run by Tailscale. The relay forwards encrypted traffic that it cannot read. It is blocked while AllowFunnel is false, which is the default.</desc>
-  <defs>
-    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
-      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1f2328" flood-opacity="0.12"/>
-    </filter>
-    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
-      <path d="M0 0 L10 5 L0 10 z" fill="#0969da"/>
-    </marker>
-    <marker id="arrow-orange" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
-      <path d="M0 0 L10 5 L0 10 z" fill="#bc4c00"/>
-    </marker>
-  </defs>
+  <desc id="desc">Path 1, Serve: a device in your tailnet opens https://service.tailnet.ts.net over WireGuard. Serve in the Tailscale container listens on port 443, terminates TLS, and forwards to the application at 127.0.0.1:80. Path 2, Funnel: a visitor on the internet opens the same address through a Funnel relay server run by Tailscale. The relay forwards encrypted traffic that it cannot read. It is blocked while AllowFunnel is false, which is the default.</desc>
+  <style>
+    .h { font-size: 22px; font-weight: 600; fill: #343433; letter-spacing: -0.3px; }
+    .l { font-size: 18px; font-weight: 600; fill: #343433; letter-spacing: -0.2px; }
+    .s { font-size: 16px; font-weight: 400; letter-spacing: 0; fill: #706e6d; }
+    .m { font-size: 16px; font-weight: 600; fill: #1f1e1e; }
+    .n { font-size: 16px; font-weight: 600; fill: #ffffff; }
+    .c { text-anchor: middle; }
+    .icon { fill: none; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+    .serve { fill: none; stroke: #487961; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+    .funnel { fill: none; stroke: #cda102; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+    .off { stroke-dasharray: 1 9; }
+  </style>
 
-  <rect width="1280" height="532" rx="16" fill="#ffffff"/>
-  <text x="640" y="46" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2328">How Serve and Funnel reach a ScaleTail service</text>
+  <rect width="1280" height="620" rx="12" fill="#ffffff"/>
 
-  <!-- Lane 1: Serve -->
-  <rect x="24" y="76" width="716" height="208" rx="14" fill="#f0f7ff" stroke="#b6d8f8"/>
-  <circle cx="54" cy="103" r="13" fill="#0969da"/>
-  <text x="54" y="108" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text>
-  <text x="76" y="109" font-size="17" font-weight="700" fill="#0969da">Serve<tspan dx="10" font-weight="400" fill="#57606a">from devices in your Tailnet, always on</tspan></text>
-  <text x="40" y="270" font-size="12" fill="#57606a">Your Tailnet policy decides which devices can connect.</text>
+  <!-- Your tailnet -->
+  <rect x="32" y="32" width="720" height="262" rx="10" fill="#faf9f8"/>
+  <text class="h" x="60" y="74">Your tailnet<tspan class="s" dx="14">Serve, always on</tspan></text>
 
-  <!-- Lane 2: Funnel -->
-  <rect x="24" y="300" width="716" height="208" rx="14" fill="#fff6ee" stroke="#f5c9a3"/>
-  <circle cx="54" cy="327" r="13" fill="#bc4c00"/>
-  <text x="54" y="332" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text>
-  <text x="76" y="333" font-size="17" font-weight="700" fill="#bc4c00">Funnel<tspan dx="10" font-weight="400" fill="#57606a">from the public internet, off by default</tspan></text>
-  <text x="40" y="494" font-size="12" fill="#57606a">To open it, set AllowFunnel to true and add the funnel attribute in your Tailnet policy.</text>
+  <!-- Public internet -->
+  <rect x="32" y="310" width="720" height="278" rx="10" fill="#faf9f8"/>
+  <text class="h" x="60" y="352">Public internet<tspan class="s" dx="14">Funnel, off by default</tspan></text>
 
   <!-- Docker host -->
-  <rect x="760" y="76" width="496" height="432" rx="14" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5"/>
-  <text x="1008" y="109" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2328">Docker host</text>
-  <rect x="776" y="124" width="464" height="368" rx="10" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="768" y="32" width="480" height="556" rx="10" fill="#faf9f8"/>
+  <text class="h" x="796" y="74">Your Docker host</text>
+  <rect x="796" y="112" width="424" height="396" rx="12" fill="none" stroke="#dfdcda" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <text class="l c" x="1008" y="541">One ScaleTail stack</text>
+  <text class="s c" x="1008" y="565">Both containers share one network</text>
 
-  <!-- Tailscale container -->
-  <rect x="792" y="136" width="220" height="328" rx="10" fill="#ffffff" stroke="#1f2328" stroke-width="2" filter="url(#shadow)"/>
-  <text x="902" y="160" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">Tailscale container</text>
-  <rect x="808" y="176" width="188" height="272" rx="8" fill="#ddf4ff" stroke="#54aeff"/>
-  <text x="902" y="266" text-anchor="middle" font-size="16" font-weight="700" fill="#0969da">Serve</text>
-  <text x="902" y="292" text-anchor="middle" font-size="13" fill="#1f2328">Listens on port 443</text>
-  <text x="902" y="312" text-anchor="middle" font-size="13" fill="#1f2328">Terminates TLS</text>
-  <text x="902" y="344" text-anchor="middle" font-size="13" fill="#57606a">Forwards to</text>
-  <text x="902" y="364" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2328">127.0.0.1:80</text>
+  <!-- Path 1: Serve -->
+  <path class="serve" d="M184 170 H826 M812 156 L826 170 L812 184"/>
+  <rect x="308" y="149" width="340" height="42" rx="21" fill="#dfdcda"/>
+  <text class="m c" x="478" y="175.500">https://&lt;service&gt;.&lt;tailnet&gt;.ts.net</text>
+  <text class="s c" x="478" y="220">Encrypted by WireGuard</text>
+  <circle cx="251" cy="170" r="17" fill="#487961"/>
+  <text class="n c" x="251" y="175.500">1</text>
 
-  <!-- Application container -->
-  <rect x="1072" y="264" width="148" height="96" rx="10" fill="#ffffff" stroke="#1f2328" stroke-width="2" filter="url(#shadow)"/>
-  <text x="1146" y="304" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">Application</text>
-  <text x="1146" y="328" text-anchor="middle" font-size="13" fill="#1f2328">Listens on port 80</text>
-  <line x1="996" y1="312" x2="1070" y2="312" stroke="#0969da" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
-  <text x="1146" y="404" text-anchor="middle" font-size="12" fill="#57606a">Both containers share</text>
-  <text x="1146" y="422" text-anchor="middle" font-size="12" fill="#57606a">one network namespace</text>
+  <!-- Path 2: Funnel -->
+  <path class="funnel" d="M184 446 H318 M304 432 L318 446 L304 460"/>
+  <path class="funnel off" d="M424 446 H502 M686 446 H820"/>
+  <path class="funnel" d="M812 432 L826 446 L812 460"/>
+  <circle cx="251" cy="446" r="17" fill="#cda102"/>
+  <text class="n c" x="251" y="451.500">2</text>
+  <rect x="506" y="417" width="176" height="58" rx="29" fill="#ffffff" stroke="#cda102" stroke-width="2.5"/>
+  <text class="s c" x="594" y="441" style="font-size:15px">Blocked while</text>
+  <text class="m c" x="594" y="462" style="font-size:15px">AllowFunnel: false</text>
 
-  <!-- Path 1 -->
-  <rect x="40" y="152" width="230" height="96" rx="10" fill="#ffffff" stroke="#0969da" stroke-width="2" filter="url(#shadow)"/>
-  <text x="155" y="190" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">Device in your Tailnet</text>
-  <text x="155" y="214" text-anchor="middle" font-size="13" fill="#57606a">Runs Tailscale</text>
-  <line x1="270" y1="200" x2="806" y2="200" stroke="#0969da" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
-  <text x="505" y="186" text-anchor="middle" font-size="15" font-weight="700" fill="#0969da">https://&lt;service&gt;.&lt;tailnet&gt;.ts.net</text>
-  <text x="505" y="224" text-anchor="middle" font-size="13" fill="#0969da">Encrypted by WireGuard</text>
+  <!-- Device in your tailnet -->
+  <rect x="88" y="122" width="96" height="96" rx="10" fill="#343433"/>
+  <g class="icon" stroke="#ffffff"><rect x="116" y="150" width="40" height="29" rx="4"/><path d="M112 188 H160"/></g>
+  <text class="l c" x="136" y="248">Your device</text>
+  <text class="s c" x="136" y="271">Runs Tailscale</text>
 
-  <!-- Path 2 -->
-  <rect x="40" y="376" width="230" height="96" rx="10" fill="#ffffff" stroke="#bc4c00" stroke-width="2" filter="url(#shadow)"/>
-  <text x="155" y="414" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">Anyone on the internet</text>
-  <text x="155" y="438" text-anchor="middle" font-size="13" fill="#57606a">No Tailscale needed</text>
-  <line x1="270" y1="424" x2="348" y2="424" stroke="#bc4c00" stroke-width="2.5" stroke-dasharray="8 5" marker-end="url(#arrow-orange)"/>
-  <text x="309" y="412" text-anchor="middle" font-size="12" font-weight="700" fill="#bc4c00">HTTPS</text>
+  <!-- Visitor -->
+  <rect x="88" y="398" width="96" height="96" rx="10" fill="#343433"/>
+  <g class="icon" stroke="#ffffff"><circle cx="136" cy="446" r="22"/><path d="M114 446 H158 M136 424 C124 436 124 456 136 468 M136 424 C148 436 148 456 136 468"/></g>
+  <text class="l c" x="136" y="524">Anyone</text>
+  <text class="s c" x="136" y="547">No Tailscale needed</text>
 
-  <rect x="350" y="376" width="220" height="96" rx="10" fill="#ffffff" stroke="#bc4c00" stroke-width="2" stroke-dasharray="8 5" filter="url(#shadow)"/>
-  <text x="460" y="406" text-anchor="middle" font-size="15" font-weight="700" fill="#1f2328">Funnel relay server</text>
-  <text x="460" y="430" text-anchor="middle" font-size="13" fill="#57606a">Run by Tailscale. Passes</text>
-  <text x="460" y="448" text-anchor="middle" font-size="13" fill="#57606a">on traffic it cannot read</text>
+  <!-- Funnel relay server -->
+  <rect x="328" y="398" width="96" height="96" rx="10" fill="#343433"/>
+  <g class="icon" stroke="#ffffff"><rect x="355" y="424" width="42" height="18" rx="5"/><rect x="355" y="450" width="42" height="18" rx="5"/></g>
+  <text class="l c" x="376" y="524">Funnel relay server</text>
+  <text class="s c" x="376" y="547">Run by Tailscale, cannot</text>
+  <text class="s c" x="376" y="568">read the traffic</text>
 
-  <line x1="570" y1="424" x2="806" y2="424" stroke="#bc4c00" stroke-width="2.5" stroke-dasharray="8 5" marker-end="url(#arrow-orange)"/>
-  <rect x="590" y="400" width="136" height="48" rx="24" fill="#ffffff" stroke="#bc4c00" stroke-width="2"/>
-  <text x="658" y="420" text-anchor="middle" font-size="11" fill="#57606a">Blocked while</text>
-  <text x="658" y="437" text-anchor="middle" font-size="11" font-weight="700" fill="#bc4c00">AllowFunnel: false</text>
+  <!-- Tailscale container: one tall tile, both paths end here -->
+  <rect x="836" y="130" width="120" height="360" rx="10" fill="#dfdcda"/>
+  <g fill="#1f1e1e">
+    <g opacity="0.3"><circle cx="880" cy="214" r="5.500"/><circle cx="896" cy="214" r="5.500"/><circle cx="912" cy="214" r="5.500"/><circle cx="880" cy="246" r="5.500"/><circle cx="912" cy="246" r="5.500"/></g>
+    <circle cx="880" cy="230" r="5.500"/><circle cx="896" cy="230" r="5.500"/><circle cx="912" cy="230" r="5.500"/><circle cx="896" cy="246" r="5.500"/>
+  </g>
+  <text class="l c" x="896" y="286">Tailscale</text>
+  <text class="l c" x="896" y="308">container</text>
+  <text class="s c" x="896" y="342">Serve on</text>
+  <text class="s c" x="896" y="363">port 443,</text>
+  <text class="s c" x="896" y="384">ends TLS</text>
+
+  <!-- Serve to the application -->
+  <path class="serve" d="M956 308 H1078 M1064 294 L1078 308 L1064 322"/>
+  <text class="m c" x="1019" y="288" style="font-size:15px">127.0.0.1:80</text>
+
+  <!-- Application -->
+  <rect x="1088" y="260" width="96" height="96" rx="10" fill="#dfdcda"/>
+  <g class="icon" stroke="#1f1e1e"><path d="M1136 285 L1158 297 V320 L1136 332 L1114 320 V297 Z M1114 297 L1136 309 L1158 297 M1136 309 V332"/></g>
+  <text class="l c" x="1136" y="386">Application</text>
+  <text class="s c" x="1136" y="409">Listens on port 80</text>
 </svg>

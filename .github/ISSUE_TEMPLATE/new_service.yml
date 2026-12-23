@@ -14,7 +14,7 @@ body:
         Put only the name of the service after "New Service:" in the title.
 
         **Before you start:**
-        Please check if the service is already in the [service list](https://github.com/tailscale-dev/ScaleTail#available-configurations), or has already been requested by searching [existing service requests](https://github.com/tailscale-dev/ScaleTail/issues?q=label%3A%22new%20service%22).
+        Please check if the service is already in the [service list](https://github.com/tailscale-dev/ScaleTail#services), or has already been requested by searching [existing service requests](https://github.com/tailscale-dev/ScaleTail/issues?q=label%3A%22new%20service%22).
 
   - type: textarea
     id: description

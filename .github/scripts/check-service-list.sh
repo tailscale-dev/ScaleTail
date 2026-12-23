@@ -97,4 +97,16 @@ done < <(LC_ALL=C awk '
     prev = l
   }' README.md)
 
+# The line that opens a category, "<summary><b>17 services</b>", states the
+# number of its rows.
+while IFS= read -r line; do
+  echo "::error file=README.md::${line}"
+  status=1
+done < <(awk '
+  function check() { if (rows != count) print "\"" category "\" has " rows " rows. Write \"<b>" rows " services</b>\" in its <summary> line, not \"" count "\"" }
+  /^##+ / { check(); category = $0; sub(/^#+ /, "", category); rows = count = 0 }
+  /^<summary><b>[0-9]+ services<\/b>/ { count = $0; gsub(/^<summary><b>| .*/, "", count) }
+  /^\| \*\*/ { rows++ }
+  END { check() }' README.md)
+
 exit "$status"

@@ -54,7 +54,7 @@ sudo chown 1001:1001 outline-data/data
 ## Configuration
 
 - **Email.** Outline sends invites and notifications by email, and offers sign-in with a link sent by email. Set `SMTP_HOST`, `SMTP_PORT`, `SMTP_USERNAME`, `SMTP_PASSWORD`, and `SMTP_FROM_EMAIL` in `.env`, and run `docker compose up -d`. `SMTP_SECURE=false` uses STARTTLS when the server offers it, usually on port `587`. `SMTP_SECURE=true` uses TLS from the start, usually on port `465`. Users that you invite need email or single sign-on for their first sign-in, because they can add a passkey only once they are signed in.
-- **Single sign-on.** Outline can also sign users in through Google, Microsoft Entra ID, Slack, Discord, or an OpenID Connect provider. Add the variables of the provider, listed in the [authentication documentation](https://docs.getoutline.com/s/hosting/doc/authentication-7ViKRmRY5o), to the `environment` of the `application` service in a `compose.override.yaml`, as in [Keep your changes in an override file](../../README.md#keep-your-changes-in-an-override-file).
+- **Single sign-on.** Outline can also sign users in through Google, Microsoft Entra ID, Slack, Discord, or an OpenID Connect provider. Add the variables of the provider, listed in the [authentication documentation](https://docs.getoutline.com/s/hosting/doc/authentication-7ViKRmRY5o), to the `environment` of the `application` service in a `compose.override.yaml`, as in [Keep your changes in an override file](../../documentation/manage-stacks.md#keep-your-changes-in-an-override-file).
 - **Changing the address.** A passkey works only for the address where you added it. Before you change `SERVICE` or `TAILNET_NAME`, set up email or single sign-on. Then add a new passkey at the new address.
 
 ## Links

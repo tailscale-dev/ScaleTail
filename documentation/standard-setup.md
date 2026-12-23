@@ -58,7 +58,7 @@ The containers use Docker's DNS by default, so the application can reach other c
 
 ## Updates and security
 
-Each stack runs the images that its upstream project publishes, and ScaleTail does not audit them. Any software can become vulnerable over time, as new flaws are found in it and in what it depends on. Update your stacks regularly, as [Update a stack](../README.md#update-a-stack) describes, and follow the security advisories of the applications you run.
+Each stack runs the images that its upstream project publishes, and ScaleTail does not audit them. Any software can become vulnerable over time, as new flaws are found in it and in what it depends on. Update your stacks regularly, as [Update a stack](manage-stacks.md#update-a-stack) describes, and follow the security advisories of the applications you run.
 
 A stack whose upstream project is archived, or has had no commit or no new image of the tag that the stack uses for 12 months, not counting nightly or development builds, is listed under [Archived and unmaintained](../README.md#archived-and-unmaintained). Its README starts with a security notice. Such a stack gets no fixes from upstream, so run it only on your Tailnet, do not enable Tailscale Funnel for it, and move to a maintained alternative when you can.
 
