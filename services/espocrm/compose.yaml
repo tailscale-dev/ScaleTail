@@ -54,7 +54,7 @@ services:
 
   # Application
   database:
-    image: mariadb:12.2
+    image: mariadb:12.3
     container_name: db-${SERVICE}
     environment:
       - MARIADB_ROOT_PASSWORD=${MARIADB_ROOT_PASSWORD:?Set MARIADB_ROOT_PASSWORD in .env}
