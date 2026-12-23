@@ -79,7 +79,7 @@ services:
       retries: 10
 
   memcached:
-    image: ${SEAFILE_MEMCACHED_IMAGE:-memcached:1.6.29}
+    image: ${SEAFILE_MEMCACHED_IMAGE:-memcached:1.6}
     container_name: app-${SERVICE}-memcached
     entrypoint: memcached -m 256
     healthcheck:
