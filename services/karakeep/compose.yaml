@@ -85,7 +85,7 @@ services:
   chrome:
     image: ghcr.io/karakeep-app/karakeep-chrome:release # Replaces the unmaintained alpine-chrome image; see Karakeep's Chrome image migration guide
     healthcheck:
-      test: ["CMD", "pidof", "headless-shell"] # Check if the browser process is running; the image has no HTTP client
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:9222/json/version"] # Check if the browser answers
       interval: 1m # How often to perform the check
       timeout: 10s # Time to wait for the check to succeed
       retries: 3 # Number of retries before marking as unhealthy
@@ -101,7 +101,7 @@ services:
       - --window-size=1440,900
 
   meilisearch:
-    image: getmeili/meilisearch:v1.11.1
+    image: getmeili/meilisearch:v1.55.0
     healthcheck:
       test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://127.0.0.1:7700/health"] # Check if Meilisearch is responding
       interval: 1m # How often to perform the check
