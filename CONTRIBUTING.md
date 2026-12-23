@@ -228,40 +228,34 @@ and remove the notice.
 
 ## Verify your change
 
-Run Compose validation from each changed service directory. Stacks that
-require your own secrets stop with "required variable ... is missing a value".
-Give those variables a dummy value on the command line, as CI does, instead of
-editing `.env`:
+Run the checks that CI runs, from the repository root. Stage new files first,
+because the checks see only files that Git knows:
 
 ```sh
-env $(grep -ohE '\$\{[A-Za-z0-9_]+:\?' compose.yaml .env | sed -E 's/^\$\{//; s/:\?$/=dummy/' | sort -u) docker compose config --quiet
+bash .github/scripts/check.sh
 ```
 
-The command must exit with status 0 and add no "variable is not set"
-warnings. It does not prove that the application works.
+It checks the service list, the Compose files, the Tailscale containers, all
+Markdown files, and whitespace, and it rebuilds `arcane-registry.json`. Commit
+that file when it changed. In a fork, compare with the `main` branch of this
+repository: `BASE=upstream/main bash .github/scripts/check.sh`.
 
-The template leaves `SERVICE` and `IMAGE_URL` empty. To validate it, run
-`SERVICE=dummy IMAGE_URL=dummy docker compose config --quiet` from
-`templates/service-template/`.
-
-From the repository root, lint all Markdown with the rumdl version that
-`.github/workflows/linting.yml` pins in its `version:` input:
-
-```sh
-version=$(sed -nE 's/.*version: "([0-9.]+)".*/\1/p' .github/workflows/linting.yml)
-uvx "rumdl@$version" check --config .markdownlint.yml .
-```
-
-Without `uv`, download that version from the
+The script needs Docker Compose, `jq`, Python 3, and
+[uv](https://docs.astral.sh/uv/), which runs the Markdown linter `rumdl`.
+Without `uv`, the Markdown check fails. Then download the version that
+`.github/workflows/linting.yml` pins from the
 [rumdl releases](https://github.com/rvben/rumdl/releases) and run
 `rumdl check --config .markdownlint.yml .`.
 
-After you stage new files, check whitespace with `git diff --check origin/main`.
-Then run `python3 .github/scripts/build-arcane-registry.py`. When
-`arcane-registry.json` changed, commit it, because CI fails while it is out of
-date.
-In a fork, compare with the `main` branch of this repository instead, for
-example `upstream/main`.
+To check only the Compose files of one stack, run
+`bash .github/scripts/check-compose.sh services/my-service`. It gives each
+required variable a dummy value, so you do not edit `.env`. These checks do not
+prove that the application works.
+
+CI fails when `compose.yaml` turns on Tailscale Funnel, uses an image without a
+tag, or changes the image, `TS_USERSPACE`, `TS_AUTH_ONCE`,
+`TS_ENABLE_HEALTH_CHECK`, or `TS_BOOT_TIMEOUT` of the Tailscale container, and
+when a file contains an auth key.
 
 When possible, start the stack from a copy outside the repository, such as
 `cp -R services/my-service /tmp/my-service`, and put real values only in the
