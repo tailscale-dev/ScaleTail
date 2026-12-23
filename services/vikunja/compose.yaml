@@ -60,7 +60,7 @@ services:
     user: "0:0"
     environment: # Variables are declared in .env file.
       - TZ=${TZ}
-      - VIKUNJA_SERVICE_PUBLICURL=${VIKUNJA_SERVICE_PUBLICURL}
+      - VIKUNJA_SERVICE_PUBLICURL=https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net/
       - VIKUNJA_DATABASE_PATH=${VIKUNJA_DATABASE_PATH}
       - VIKUNJA_SERVICE_SECRET=${VIKUNJA_SERVICE_SECRET:?Set VIKUNJA_SERVICE_SECRET in .env}
     volumes:
