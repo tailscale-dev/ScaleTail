@@ -171,7 +171,7 @@ Is your app missing? [Request it](https://github.com/tailscale-dev/ScaleTail/iss
 ### Productivity and collaboration
 
 <details>
-<summary><b>49 services</b>, such as Actual Budget, Paperless-ngx, and Syncthing</summary>
+<summary><b>48 services</b>, such as Actual Budget, Paperless-ngx, and Syncthing</summary>
 
 | Service           | Description                                                                                    | Link                              |
 | ----------------- | ---------------------------------------------------------------------------------------------- | --------------------------------- |
@@ -183,7 +183,6 @@ Is your app missing? [Request it](https://github.com/tailscale-dev/ScaleTail/iss
 | **copyparty**     | File server with resumable uploads, browser access, and WebDAV.                                | [Details](services/copyparty)     |
 | **Docmost**       | Team wiki with real-time collaborative editing.                                                | [Details](services/docmost)       |
 | **Donetick**      | Task and chore manager for households and small groups.                                        | [Details](services/donetick)      |
-| **DumbDo**        | To-do list app that keeps its lists in one file, with no database.                             | [Details](services/dumbdo)        |
 | **Eigenfocus**    | Project and task manager with boards, time tracking, and focus tools.                          | [Details](services/eigenfocus)    |
 | **EspoCRM**       | Customer relationship manager for contacts, companies, and sales opportunities.                | [Details](services/espocrm)       |
 | **Excalidraw**    | Virtual whiteboard for sketching diagrams in a hand-drawn style.                               | [Details](services/excalidraw)    |

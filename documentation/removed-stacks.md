@@ -5,6 +5,7 @@ ScaleTail removes a stack when its upstream project is archived, or has publishe
 | Stack              | Removed       | Reason                                                     | Last version           | Similar stacks in ScaleTail                                                                                                      |
 | ------------------ | ------------- | ---------------------------------------------------------- | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
 | Dockge             | December 2026 | No new image since March 2025                              | [affed11][dockge]      | [Arcane](../services/arcane/README.md), [Dockhand](../services/dockhand/README.md), [Portainer](../services/portainer/README.md) |
+| DumbDo             | December 2026 | No new image since December 2025                           | [affed11][dumbdo]      | [Donetick](../services/donetick/README.md), [Vikunja](../services/vikunja/README.md)                                             |
 | File Browser       | December 2026 | Archived in August 2026, with known security issues        | [affed11][filebrowser] | [copyparty](../services/copyparty/README.md), [NextExplorer](../services/nextexplorer/README.md)                                 |
 | Haptic             | December 2026 | No new image since September 2024                          | [affed11][haptic]      | [flatnotes](../services/flatnotes/README.md), [Memos](../services/memos/README.md), [Nanote](../services/nanote/README.md)       |
 | Hemmelig           | December 2026 | Archived in October 2026                                   | [affed11][hemmelig]    | None                                                                                                                             |
@@ -56,6 +57,7 @@ Replace `<stack>` with the folder of the stack, such as `it-tools`, and run the 
    ```
 
 [dockge]: https://github.com/tailscale-dev/ScaleTail/tree/affed114fd70da2c49859428aca930aa3fc49859/services/dockge
+[dumbdo]: https://github.com/tailscale-dev/ScaleTail/tree/affed114fd70da2c49859428aca930aa3fc49859/services/dumbdo
 [filebrowser]: https://github.com/tailscale-dev/ScaleTail/tree/affed114fd70da2c49859428aca930aa3fc49859/services/file-browser
 [haptic]: https://github.com/tailscale-dev/ScaleTail/tree/affed114fd70da2c49859428aca930aa3fc49859/services/haptic
 [hemmelig]: https://github.com/tailscale-dev/ScaleTail/tree/affed114fd70da2c49859428aca930aa3fc49859/services/hemmelig
