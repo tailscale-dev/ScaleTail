@@ -39,10 +39,10 @@ sudo chown 999:999 invoice-ninja-data/storage
 
 - **Image.** The stack uses the official Octane image, in which FrankenPHP serves the web interface on port `80`. The older `invoiceninja/invoiceninja` image is deprecated. The official Debian image runs PHP-FPM and needs a separate nginx container.
 - **Extra containers.** Two more containers run the same image, and two run its dependencies. Only the application uses the network of the `tailscale` container. The others use the default Compose network, and none is reachable from your Tailnet. Keep `TS_ACCEPT_DNS` disabled, because the containers find each other by their Compose service names.
-  - `worker` (`app-invoiceninja-worker`) runs the job queue, which sends emails and runs background jobs. The upstream Compose file runs two workers. This stack runs one, because a container with a fixed name cannot have replicas.
-  - `scheduler` (`app-invoiceninja-scheduler`) runs recurring invoices, reminders, and other scheduled tasks.
-  - `db` (`app-invoiceninja-db`) runs MySQL.
-  - `redis` (`app-invoiceninja-redis`) runs Redis, for the cache, the sessions, and the job queue. It logs each write to an append-only file, which the upstream Compose file does not, so a crash loses at most about one second of queued jobs.
+  - `worker` (`app-invoice-ninja-worker`) runs the job queue, which sends emails and runs background jobs. The upstream Compose file runs two workers. This stack runs one, because a container with a fixed name cannot have replicas.
+  - `scheduler` (`app-invoice-ninja-scheduler`) runs recurring invoices, reminders, and other scheduled tasks.
+  - `db` (`app-invoice-ninja-db`) runs MySQL.
+  - `redis` (`app-invoice-ninja-redis`) runs Redis, for the cache, the sessions, and the job queue. It logs each write to an append-only file, which the upstream Compose file does not, so a crash loses at most about one second of queued jobs.
 - **Scheduler command.** The scheduler runs `php artisan schedule:work`, not the FrankenPHP command of the upstream Compose file. Through FrankenPHP, every scheduled task fails with `unknown command "artisan" for "frankenphp"`, see [invoiceninja/dockerfiles#902](https://github.com/invoiceninja/dockerfiles/issues/902).
 - **Health checks.** The worker and the scheduler check their own process with `pgrep`, because the health check of the image calls the web server, which runs only in the application container.
 - **Settings.** `compose.yaml` passes the settings of Invoice Ninja to each container. The upstream Compose file reads the whole `.env` instead, which would also give the containers your Tailscale auth key and the root password of the database.

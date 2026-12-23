@@ -1,0 +1,18 @@
+# Stacks that the start test skips, one per line. They need a key, a
+# configuration file, or a host that a GitHub runner does not have.
+arcane
+arcane-agent
+artisttrackarr
+beszel-agent
+configarr
+dockge
+edgewatch
+frigate
+glance
+home-assistant
+homelable
+homeland
+hytale-server
+kasm-workspaces
+radicale
+twake-workplace
