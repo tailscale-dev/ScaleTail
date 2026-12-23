@@ -20,13 +20,15 @@ This stack runs Karakeep with a Tailscale sidecar, as described in [the standard
 
 Set these values in `.env`:
 
-- **`NEXTAUTH_URL`.** The address of the web interface, `https://karakeep.<tailnet>.ts.net`. Karakeep does not start with the sample value.
+- **`TAILNET_NAME`.** Your Tailnet name, the part between the service name and `.ts.net`, for example `tail1234`. `compose.yaml` builds the address `https://<SERVICE>.<TAILNET_NAME>.ts.net` from it, as `NEXTAUTH_URL`. Compose stops with an error if it is empty.
 - **`NEXTAUTH_SECRET` and `MEILI_MASTER_KEY`.** Two different random values. Generate each with `openssl rand -base64 36`. Compose stops with an error if one of them is empty.
 
 ## Deviations from the standard setup
 
 - **Service name.** The application service is called `web`, not `application`, and its container is `app-karakeep-web`.
 - **Extra containers.** The stack runs `chrome`, a headless browser that fetches the pages, and `meilisearch` for the search. They use the default Compose network, and Karakeep reaches them by their service name through Docker's DNS. Keep `TS_ACCEPT_DNS` disabled, because MagicDNS cannot resolve these names.
+- **Public address.** `compose.yaml` builds `NEXTAUTH_URL` from `SERVICE` and `TAILNET_NAME`, so keep both in line with the name of the Tailnet device. Karakeep uses this address for the login and for the links in its emails.
+- **Init process.** `init: true` runs a small init process in the `chrome` container, which cleans up finished browser processes.
 - **Images are set in `compose.yaml`.** The stack does not use `IMAGE_URL`. `KARAKEEP_VERSION` in `.env` selects the version of the Karakeep image.
 - **The containers read the whole `.env` file.** The `web` and `meilisearch` containers load `.env` through `env_file`. Every variable in that file is therefore present in their environment, except `TS_AUTHKEY`. `compose.yaml` sets it to an empty value for them, because only the `tailscale` container uses the auth key.
 
@@ -35,6 +37,19 @@ Set these values in `.env`:
 Open the web interface and sign up. The first account becomes the administrator. To stop others from registering afterwards, set `DISABLE_SIGNUPS=true` in `.env` and restart the stack.
 
 ## Upgrading
+
+### Address in `.env`
+
+`compose.yaml` now builds `NEXTAUTH_URL` from `SERVICE` and the new variable `TAILNET_NAME`, and ignores `NEXTAUTH_URL` in `.env`. Compose stops with an error until you set `TAILNET_NAME`. Use the Tailnet name from your current `NEXTAUTH_URL`.
+
+If your current address is not `https://<SERVICE>.<TAILNET_NAME>.ts.net`, such as a custom domain, keep it in a [`compose.override.yaml`](../../documentation/manage-stacks.md#keep-your-changes-in-an-override-file):
+
+```yaml
+services:
+  web:
+    environment:
+      NEXTAUTH_URL: https://karakeep.example.com
+```
 
 ### New search engine version
 
