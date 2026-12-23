@@ -95,7 +95,7 @@ Good to know:
 
 Click a category to open its list. **Details** leads to the stack and its README. For one list from A to Z, open the [services folder](services).
 
-Is your app missing? [Request it](https://github.com/tailscale-dev/ScaleTail/issues/new/choose) or [add it yourself](CONTRIBUTING.md).
+Is your app missing? [Request it](https://github.com/tailscale-dev/ScaleTail/issues/new/choose) or [add it yourself](CONTRIBUTING.md). If it was here before, look under [Removed stacks](documentation/removed-stacks.md).
 
 ### Networking and security
 
@@ -171,7 +171,7 @@ Is your app missing? [Request it](https://github.com/tailscale-dev/ScaleTail/iss
 ### Productivity and collaboration
 
 <details>
-<summary><b>49 services</b>, such as Actual Budget, Paperless-ngx, and Syncthing</summary>
+<summary><b>48 services</b>, such as Actual Budget, Paperless-ngx, and Syncthing</summary>
 
 | Service           | Description                                                                                    | Link                              |
 | ----------------- | ---------------------------------------------------------------------------------------------- | --------------------------------- |
@@ -183,7 +183,6 @@ Is your app missing? [Request it](https://github.com/tailscale-dev/ScaleTail/iss
 | **copyparty**     | File server with resumable uploads, browser access, and WebDAV.                                | [Details](services/copyparty)     |
 | **Docmost**       | Team wiki with real-time collaborative editing.                                                | [Details](services/docmost)       |
 | **Donetick**      | Task and chore manager for households and small groups.                                        | [Details](services/donetick)      |
-| **DumbDo**        | To-do list app that keeps its lists in one file, with no database.                             | [Details](services/dumbdo)        |
 | **Eigenfocus**    | Project and task manager with boards, time tracking, and focus tools.                          | [Details](services/eigenfocus)    |
 | **EspoCRM**       | Customer relationship manager for contacts, companies, and sales opportunities.                | [Details](services/espocrm)       |
 | **Excalidraw**    | Virtual whiteboard for sketching diagrams in a hand-drawn style.                               | [Details](services/excalidraw)    |
@@ -345,25 +344,6 @@ Is your app missing? [Request it](https://github.com/tailscale-dev/ScaleTail/iss
 
 </details>
 
-### Archived and unmaintained
-
-Upstream has archived these projects, or has made no commit or published no new release image of them for 12 months, not counting nightly or development builds. The images that these stacks run get no security fixes, so they become more vulnerable over time as new flaws are found. Run them only on your tailnet, do not enable Tailscale Funnel for them, and move to a maintained alternative when you can.
-
-<details>
-<summary><b>7 services</b></summary>
-
-| Service                | Description                                                                        | Status                            | Link                                   |
-| ---------------------- | ---------------------------------------------------------------------------------- | --------------------------------- | -------------------------------------- |
-| **Dockge**             | Web interface to manage Docker Compose stacks.                                     | No new release since March 2025   | [Details](services/dockge)             |
-| **File Browser**       | Web file manager for one folder on your server.                                    | Archived                          | [Details](services/file-browser)       |
-| **Haptic**             | Markdown note editor that keeps notes in the browser, not on the server.           | No commits since October 2025     | [Details](services/haptic)             |
-| **Hemmelig**           | Encrypted secret sharing by link, with secrets deleted after reading or on expiry. | Archived                          | [Details](services/hemmelig)           |
-| **IT-Tools**           | Online tools for developers and IT staff, such as converters and generators.       | No new release since October 2024 | [Details](services/it-tools)           |
-| **MusicBrainz Picard** | MusicBrainz tag editor that writes tags and cover art, used in your browser.       | No new image since March 2025     | [Details](services/musicbrainz-picard) |
-| **Pingvin Share**      | File sharing platform with links that can expire.                                  | Archived                          | [Details](services/pingvin-share)      |
-
-</details>
-
 ## Manage your stacks
 
 Run these commands from the folder of the service. [Manage your stacks](documentation/manage-stacks.md) has the full instructions.
@@ -409,6 +389,7 @@ In this repository:
 - [Manage your stacks](documentation/manage-stacks.md): update, change, and remove a stack
 - [Tailscale Serve and Funnel](documentation/serve-and-funnel.md): how requests reach an app, and how to make one public
 - [Renamed stacks](documentation/renamed-stacks.md): what to do when a stack moved to a new folder
+- [Removed stacks](documentation/removed-stacks.md): why a stack is gone, and how to keep yours or remove it
 - [Free up port 53 on the Docker host](documentation/free-up-port-53.md): for DNS servers such as Pi-hole
 - [Install Tailscale on an OpenPLi set-top box](documentation/tailscale-on-arm.md): without Docker
 

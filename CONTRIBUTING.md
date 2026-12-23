@@ -144,9 +144,6 @@ to meet this minimum.
    - **Introduction.** The paragraph under the title. Say what the service does
      in one or two sentences and link to the upstream project. Leave feature
      lists to upstream.
-   - **Security notice.** Keep the warning under the introduction only for an
-     archived or unmaintained service, as described in "Mark a service as
-     archived or unmaintained", and delete it otherwise.
    - **At a glance.** Give the Tailnet address, the port that Tailscale Serve
      forwards to, the image, and the data paths on the host. Add a row for
      each further port that users connect to, such as DNS or SMTP. Write `None`
@@ -220,25 +217,31 @@ to meet this minimum.
 
 Preserve valid service-specific exceptions.
 
-## Mark a service as archived or unmaintained
+## Remove a service
 
-A service is archived when upstream archives the project. It is unmaintained
-when upstream has made no commit for 12 months, or has published no new image
-of the tag that the stack uses for 12 months. Nightly and development builds do
-not count. A tag that the stack pins while upstream publishes newer releases is
-not unmaintained: update the pin instead.
+ScaleTail removes a service when one of these applies:
 
-- Move the row of the service in the root `README.md` to "Archived and
-  unmaintained", in alphabetical order, and fill in the status, such as
-  `Archived` or `No new release since March 2025`. Update the number of
-  services in the `<summary>` line of both categories.
-- Add the security notice from the template README under the introduction of
-  the service README, and say what happened and when.
-- Rebuild `arcane-registry.json`, as in step 8 of "Add a service". The stack
-  then has the `unmaintained` tag in Arcane.
+- Upstream archived the project.
+- Upstream has published no new image of the tag that the stack uses for 12
+  months. Nightly and development builds do not count.
 
-When upstream maintains the project again, move the row back to its category
-and remove the notice.
+Only the image of the application counts, not the images of its database or
+cache. A tag that the stack pins while upstream publishes newer releases is not
+a reason to remove the service: update the pin instead.
+
+1. Delete the directory of the service.
+2. Delete its row in the root `README.md`, and update the number of services in
+   the `<summary>` line above the table.
+3. Add a row to [Removed stacks](documentation/removed-stacks.md), in
+   alphabetical order. Link to the last commit on `main` that has the stack,
+   and name similar stacks in ScaleTail.
+4. Search for the name with `git grep -i`, and remove it from the other files
+   that use it, such as `documentation/renamed-stacks.md`,
+   `.github/scripts/smoke-test-skip.txt`, and the READMEs of other services.
+5. Rebuild `arcane-registry.json`, as in step 8 of "Add a service".
+
+When upstream maintains the project again, the service can come back as a new
+service, as described in "Add a service".
 
 ## Verify your change
 
