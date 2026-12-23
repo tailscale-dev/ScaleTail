@@ -8,7 +8,6 @@ ScaleTail writes the name of each stack as its makers write it. The folder of th
 | Unchanged                               | `services/artisttrackarr`          | `artist-trackarr`    | `artisttrackarr`          |
 | `services/changedetection`              | `services/changedetection-io`      | `changedetection`    | `changedetection-io`      |
 | `services/cleanslate`                   | `services/clean-slate`             | `cleanslate`         | `clean-slate`             |
-| `services/filebrowser`                  | `services/file-browser`            | `filebrowser`        | `file-browser`            |
 | `services/grampsweb`                    | `services/gramps-web`              | `grampsweb`          | `gramps-web`              |
 | `services/hytale`                       | `services/hytale-server`           | `hytale`             | `hytale-server`           |
 | `services/invoiceninja`                 | `services/invoice-ninja`           | `invoiceninja`       | `invoice-ninja`           |
@@ -17,7 +16,6 @@ ScaleTail writes the name of each stack as its makers write it. The folder of th
 | `services/lube-logger`                  | `services/lubelogger`              | `lubelogger`         | Unchanged                 |
 | `services/minecraft`                    | `services/minecraft-server`        | `minecraft`          | `minecraft-server`        |
 | `services/miniqr`                       | `services/mini-qr`                 | `mini-qr`            | Unchanged                 |
-| `services/picard`                       | `services/musicbrainz-picard`      | `picard`             | `musicbrainz-picard`      |
 | `services/newwallpaperwhodis`           | `services/new-wallpaper-who-dis`   | `newwallpaperwhodis` | `new-wallpaper-who-dis`   |
 | `services/next-explorer`                | `services/nextexplorer`            | `file-explorer`      | `nextexplorer`            |
 | `services/nodered`                      | `services/node-red`                | `nodered`            | `node-red`                |
