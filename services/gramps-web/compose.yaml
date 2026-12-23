@@ -104,7 +104,7 @@ services:
       start_period: 30s # Time to wait before starting health checks
 
   grampsweb_redis:
-    image: docker.io/library/redis:7.2.4-alpine
+    image: docker.io/library/redis:7.2-alpine
     container_name: app-${SERVICE}-redis
     healthcheck:
       test: ["CMD", "redis-cli", "ping"] # Check if Redis responds

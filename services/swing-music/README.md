@@ -20,7 +20,7 @@ Replace `/path/to/music` in `compose.yaml` with the absolute path of the folder 
 
 ## Deviations from the standard setup
 
-None.
+- **Music folder.** `compose.yaml` also mounts a folder of the Docker host, `/path/to/music`, at `/music`. You set it before the first start.
 
 ## First run
 
