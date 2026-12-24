@@ -49,7 +49,7 @@ services:
       interval: 1m # How often to perform the check
       timeout: 10s # Time to wait for the check to succeed
       retries: 3 # Number of retries before marking as unhealthy
-      start_period: 10s # Time to wait before starting health checks
+      start_period: 60s # Time to wait before failed checks count. Until then, Docker checks every 5 seconds
     restart: always
 
   # Application
@@ -57,10 +57,13 @@ services:
     image: ${IMAGE_URL} # Image to be used
     network_mode: service:tailscale # Sidecar configuration to route the service through Tailscale
     container_name: app-${SERVICE} # Name for local container management
+    user: "${PUID:-1000}:${PGID:-1000}" # Must own the data folder. The image does not read PUID and PGID, and does not change the owner of the folder
     env_file: .env
     environment:
       - TS_AUTHKEY= # Empty: env_file loads all of .env, but only the tailscale container needs the auth key
+      - APP_URL=https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net # Address of the web interface. Passkeys are bound to it
       - ENCRYPTION_KEY=${ENCRYPTION_KEY:?Set ENCRYPTION_KEY in .env}
+      - CACHE_PATH=/app/data/cache # Inside the data folder, because only user 65532 can write to the default folder, /app/cache
     volumes:
       - ./${SERVICE}-data:/app/data
     depends_on:
