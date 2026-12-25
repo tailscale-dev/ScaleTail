@@ -17,7 +17,7 @@ This stack runs rex with a Tailscale sidecar, as described in [the standard setu
 
 ## Before you start
 
-- **Tailnet name.** Set `TAILNET_DOMAIN` in `.env` to your tailnet's DNS name, such as `tail1234.ts.net`. The Plex apps get this address from plex.tv. Compose stops with an error until it is set.
+- **Tailnet name.** Set `TAILNET_NAME` in `.env` to your Tailnet name, the part between the service name and `.ts.net`, for example `tail1234`. You can find it on the [DNS page](https://console.tailscale.com/admin/dns) of the admin console. `compose.yaml` builds the address `https://<SERVICE>.<TAILNET_NAME>.ts.net` from it, which the Plex apps get from plex.tv. Compose stops with an error until it is set.
 - **Plex account.** Create a free Plex account just for rex. Keep your usual account for watching.
 - **Claim code.** Signed in as that account, copy a code from <https://www.plex.tv/claim>, set `REX_CLAIM` in `.env` to it, and start the stack within five minutes. Without a claim, no Plex app can use rex.
 
@@ -34,7 +34,13 @@ This stack runs rex with a Tailscale sidecar, as described in [the standard setu
 
 ## Troubleshooting
 
-**Plex apps cannot connect.** rex announces `https://<SERVICE>.<TAILNET_DOMAIN>:443` to plex.tv. Check the device name on the [Machines page](https://login.tailscale.com/admin/machines). If an older device still holds the name `rex`, Tailscale may have named this one `rex-1`. Confirm which device is obsolete, rename it to free up the name, then rename the current device to match `SERVICE` in `.env`. Run `docker compose restart` and try connecting again.
+**Plex apps cannot connect.** rex announces `https://<SERVICE>.<TAILNET_NAME>.ts.net:443` to plex.tv. Check the device name on the [Machines page](https://login.tailscale.com/admin/machines). If an older device still holds the name `rex`, Tailscale may have named this one `rex-1`. Confirm which device is obsolete, rename it to free up the name, then rename the current device to match `SERVICE` in `.env`. Run `docker compose restart` and try connecting again.
+
+## Upgrading
+
+### Address in `.env`
+
+`TAILNET_NAME` in `.env` replaces `TAILNET_DOMAIN`. Compose stops with an error until you set it. Use the value of your current `TAILNET_DOMAIN` without `.ts.net`, and delete that line. The address of rex does not change.
 
 ## Links
 
