@@ -11,6 +11,11 @@ configs:
           {"Proxy":"http://127.0.0.1:80"}}}},
       "AllowFunnel":{"$${TS_CERT_DOMAIN}:443":false}}
 
+  # Replaces the ports.conf of the image, which also has port 443. Tailscale Serve already listens there.
+  apache-ports:
+    content: |
+      Listen 80
+
 services:
 # Make sure you have updated/checked the .env file with the correct variables.
 # Every variable used in this file must be defined there.
@@ -84,6 +89,9 @@ services:
       - ESPOCRM_SITE_URL=${ESPOCRM_SITE_URL}
       - ESPOCRM_DEFAULT_CURRENCY=${ESPOCRM_DEFAULT_CURRENCY}
       - TZ=${TZ}
+    configs:
+      - source: apache-ports
+        target: /etc/apache2/ports.conf
     volumes: # EspoCRM 10 and later only need these directories mounted, not all of /var/www/html.
       - ./${SERVICE}-data/data:/var/www/html/data
       - ./${SERVICE}-data/custom:/var/www/html/custom

@@ -28,6 +28,7 @@ Set these values in `.env`:
 
 - **Extra container.** The stack runs a `database` container with MariaDB, named `db-espocrm`. It uses the default Compose network, and EspoCRM reaches it by its service name through Docker's DNS. Keep `TS_ACCEPT_DNS` disabled, because MagicDNS cannot resolve that name.
 - **Data folders.** The database is in `./espocrm-db`, outside the `./espocrm-data` folder.
+- **Only port 80.** The image lets Apache listen on ports `80` and `443`. Tailscale Serve already listens on port `443` in the same network, so Apache would exit and restart in a loop. `compose.yaml` therefore replaces the `ports.conf` of Apache with one that has only port `80`.
 
 ## First run
 
