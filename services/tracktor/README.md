@@ -17,16 +17,24 @@ This stack runs Tracktor with a Tailscale sidecar, as described in [the standard
 
 ## Before you start
 
-Set `TS_TAILNET` in `.env` to your Tailnet name without `.ts.net`, for example `tail123abc`. `compose.yaml` builds the allowed browser origin from it, such as `https://tracktor.tail123abc.ts.net`.
+Set this value in `.env`. Compose stops with an error if it is empty.
+
+- **`TAILNET_NAME`.** Your Tailnet name, the part between the service name and `.ts.net`, for example `tail1234`. `compose.yaml` builds the address `https://<SERVICE>.<TAILNET_NAME>.ts.net` from it, as `CORS_ORIGINS`.
 
 ## Deviations from the standard setup
 
-- **Allowed origin.** `CORS_ORIGINS` in `compose.yaml` only accepts requests from the Tailnet address of the web interface.
+- **Allowed origin.** `compose.yaml` builds `CORS_ORIGINS` from `SERVICE` and `TAILNET_NAME`, so keep both in line with the name of the Tailnet device. In a browser, only pages from this address can read the answers of the Tracktor API.
 - **Service port.** Tracktor listens on port `3000`. `SERVICEPORT` in `.env` is only the host port of the optional `ports` block.
 
 ## First run
 
 Open the web interface. Tracktor sends you to the registration page, where you create the first account.
+
+## Upgrading
+
+### Address in `.env`
+
+`TAILNET_NAME` in `.env` replaces `TS_TAILNET`. Compose stops with an error until you set it. Use the value of your current `TS_TAILNET`, and delete that line.
 
 ## Links
 
