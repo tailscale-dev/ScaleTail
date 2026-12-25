@@ -16,7 +16,7 @@ This stack runs the Arcane manager with a Tailscale sidecar, as described in [th
 
 ## Before you start
 
-- **Set your Tailnet name.** Set `TAILNET_NAME` in `.env` to your Tailnet name, without `.ts.net`. `compose.yaml` builds the address of the application, `ARCANE_APP_URL`, from it.
+- **Set your Tailnet name.** Set `TAILNET_NAME` in `.env` to your Tailnet name, without `.ts.net`. `compose.yaml` builds the address of the application, `ARCANE_APP_URL`, from it. Compose stops with an error while it is empty.
 - **Set the encryption key.** Set `ENCRYPTION_KEY` in `.env` to a random value of at least 32 characters. Generate it with `openssl rand -hex 32`. Compose stops with an error while it is empty.
 - **Choose the stacks folder.** Set `STACKS_DIR` in `.env` to the absolute path of the folder on the Docker host that holds your stacks, one folder per stack. The default is `/opt/stacks`. Create the folder before the first start, because Docker creates a missing folder as `root`, and Arcane cannot write to it.
 - **Set the owner.** Set `PUID` and `PGID` in `.env` to the user and group that own the stacks folder. Run `id -u` and `id -g` as that user to find them. Arcane runs as this user, and it cannot create a project in a folder that this user cannot write to.
@@ -27,6 +27,7 @@ Do not use the `services` folder of your ScaleTail clone as the stacks folder. A
 
 - **Docker socket.** Arcane mounts `/var/run/docker.sock` with write access, which it needs to manage Docker. Everyone who can log in to Arcane has full control over the Docker host.
 - **Stacks folder.** Arcane keeps the Compose projects in the folder from `STACKS_DIR`, outside this directory. The stack mounts it at the same path in the container, as the [Arcane installation guide](https://getarcane.app/docs/get-started/installation#projects-folder) recommends. Relative paths in a project, such as `./config`, then point to the folder of that project on the host.
+- **Public address.** `compose.yaml` builds `ARCANE_APP_URL` from `SERVICE` and `TAILNET_NAME`, so keep both in line with the name of the Tailnet device. Arcane uses this address for passkeys, the links in notifications, and the tokens that connect agents.
 - **User and group.** `PUID` and `PGID` in `.env` set the user that Arcane runs as and the owner of the files that it creates.
 
 ## First run
@@ -61,6 +62,10 @@ Keep in mind:
 - **Not every stack is in the registry.** Stacks that need files other than `compose.yaml` and `.env`, such as Caddy and Gatus, and the Arcane stacks themselves are left out. Copy the folder of such a stack to the stacks folder instead.
 
 ## Upgrading
+
+### Address in `.env`
+
+Compose now stops with an error while `TAILNET_NAME` in `.env` is empty. Earlier versions started without it and used an address that does not exist, `https://arcane..ts.net`. Set `TAILNET_NAME` to your Tailnet name, without `.ts.net`.
 
 ### Stacks folder
 
