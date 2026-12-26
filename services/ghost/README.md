@@ -19,6 +19,7 @@ This stack runs Ghost with a Tailscale sidecar, as described in [the standard se
 
 - **Set `GHOST_URL` in `.env`.** Use the address of the site, `https://ghost.<tailnet>.ts.net`. Ghost does not start with the sample value and reports `Invalid URL`.
 - **Set `MYSQL_ROOT_PASSWORD` in `.env`.** The password of the MySQL `root` user, which Ghost uses to connect to the database. Compose stops with an error if it is empty.
+- **Set up email, or turn off device verification.** After your first login, Ghost asks for a code from an email when you log in from a new device. Without email delivery, that login fails with `Failed to send email`. Set the values in [Configuration](#configuration), or set `STAFF_DEVICE_VERIFICATION=false`.
 
 ## Deviations from the standard setup
 
@@ -28,6 +29,12 @@ This stack runs Ghost with a Tailscale sidecar, as described in [the standard se
 ## First run
 
 Open `https://ghost.<tailnet>.ts.net/ghost` and create the first account, which becomes the owner of the site.
+
+## Configuration
+
+- **Email.** Ghost sends login codes, staff invites, password resets, and the sign-in links of members by email. Set `SMTP_HOST`, `SMTP_PORT`, `SMTP_USERNAME`, `SMTP_PASSWORD`, and `SMTP_FROM_EMAIL` in `.env`, and run `docker compose up -d`. `SMTP_SECURE=false` uses STARTTLS when the server offers it, usually on port `587`. `SMTP_SECURE=true` uses TLS from the start, usually on port `465`.
+- **Newsletters.** Ghost sends newsletters only through [Mailgun](https://docs.ghost.org/faq/mailgun-newsletters/), which you set up in the administration. The `SMTP_` values do not apply to them.
+- **Device verification.** By default, Ghost asks a staff user for a code from an email at each login from a new device, except at their first login. Without email delivery, set `STAFF_DEVICE_VERIFICATION=false` in `.env`, and run `docker compose up -d`. Users then log in with only their password, even when two-factor authentication is required in the settings of the site.
 
 ## Upgrading
 
@@ -61,6 +68,13 @@ See the [Ghost 6 changes](https://docs.ghost.org/changes) for the full list.
 ### Database password
 
 Earlier versions of this stack had the password `example` for the MySQL `root` user in `compose.yaml`. The password is now `MYSQL_ROOT_PASSWORD` in `.env`. It is empty, and Compose stops with an error until you set it. If you already run the stack, set it to the password that you use now, because the database applies it only at the first start. If you kept the sample value, set `MYSQL_ROOT_PASSWORD=example` again. The database still uses it.
+
+### Email settings
+
+`compose.yaml` now sets the email settings and the device verification of Ghost from `.env`. These values replace the ones in a `config.production.json`, also when they are empty. If you did not change either setting yourself, you do not have to do anything. Otherwise:
+
+- **Email.** Move your settings, such as `mail__` variables in a `compose.override.yaml`, to the `SMTP_` values in `.env`. If you used `mail__options__service`, set `SMTP_HOST` to the mail server of that provider.
+- **Device verification.** If you turned off `security.staffDeviceVerification` in a `config.production.json`, set `STAFF_DEVICE_VERIFICATION=false` in `.env`.
 
 ## Links
 
