@@ -58,12 +58,14 @@ services:
     network_mode: service:tailscale # Sidecar configuration to route the service through Tailscale
     container_name: app-${SERVICE} # Name for local container management
     environment:
-      - PUID=1000
-      - PGID=1000
       - TZ=${TZ}
     volumes:
       - ./${SERVICE}-data/app/config:/config
-      - /path/to/music:/music
+      - type: bind # Folder on the Docker host with your music
+        source: ${MUSIC_DIR:?Set MUSIC_DIR in .env}
+        target: /music
+        bind:
+          create_host_path: false # Fail when the folder is missing, so Docker does not create an empty one
     depends_on:
       tailscale:
         condition: service_healthy

@@ -77,7 +77,12 @@ services:
         target: /cfg/copyparty.conf
     volumes:
       - ./config:/cfg:z
-      - /path/to/your/fileshare/top/folder:/w:z # Make sure to adjust to the location you want
+      - type: bind # Folder on the Docker host that copyparty shares
+        source: ${SHARE_DIR:?Set SHARE_DIR in .env}
+        target: /w
+        bind:
+          create_host_path: false # Fail when the folder is missing, so Docker does not create an empty one
+          selinux: z
     depends_on:
       tailscale:
         condition: service_healthy
