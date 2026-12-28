@@ -170,7 +170,7 @@ services:
 
   # Database
   couchdb:
-    image: couchdb:3.3 # Major.minor tag, as the cozy-stack documentation uses
+    image: couchdb:3.5 # Major.minor tag. Upstream still uses 3.3, which gets no more security fixes
     container_name: app-${SERVICE}-db
     environment:
       - COUCHDB_USER=${COUCHDB_USER}
