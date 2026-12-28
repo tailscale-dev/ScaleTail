@@ -29,7 +29,7 @@ The `tailscale` container uses the `tailscale/tailscale:stable` image, the tag t
 | ------------- | -------------------------------------------------------------------------------------------- |
 | `SERVICE`     | Name of the Tailnet device, the containers, and the data folder. Its default is the name of the service directory. |
 | `IMAGE_URL`   | Image of the application.                                                                    |
-| `SERVICEPORT` | Port used by the optional `ports` block. The port for Tailscale Serve is set in `compose.yaml`. |
+| `SERVICEPORT` | Port on the Docker host used by the optional `ports` block. The port for Tailscale Serve is set in `compose.yaml`. |
 | `DNS_SERVER`  | DNS server used by the optional `dns` block.                                                 |
 | `TS_AUTHKEY`  | Your Tailscale auth key. Used only when the container is not logged in, for example at the first start or after you delete `./ts/state`. |
 | `TZ`          | Time zone, passed to the application when its image supports it.                             |
