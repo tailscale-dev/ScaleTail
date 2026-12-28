@@ -55,5 +55,6 @@ services:
       tailscale:
         condition: service_healthy
         restart: true # Restart this service when Compose restarts the sidecar, whose network it uses
+    stop_grace_period: 90s # The image tells the server to save the world and stop, which can take longer than the default of 10s
     # Healthcheck: defined by the image (ss checks the game UDP port), so this file does not override it.
     restart: always
