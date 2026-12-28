@@ -39,3 +39,4 @@ This stack moved from `services/tailscale-subnet-router-node` to `services/tails
 
 - [Tailscale subnet routers](https://tailscale.com/docs/features/subnet-routers)
 - [Tailscale in Docker](https://tailscale.com/kb/1282/docker)
+- [Tailscale source code](https://github.com/tailscale/tailscale)

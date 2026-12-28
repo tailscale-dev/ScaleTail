@@ -62,3 +62,4 @@ SMTP is open to the internet without authentication, so that other mail servers 
 - [Mailpit documentation](https://mailpit.axllent.org/docs/)
 - [Mailpit runtime options](https://mailpit.axllent.org/docs/configuration/runtime-options/)
 - [Mailpit email storage](https://mailpit.axllent.org/docs/configuration/email-storage/)
+- [Mailpit source code](https://github.com/axllent/mailpit)

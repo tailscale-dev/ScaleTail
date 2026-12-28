@@ -48,3 +48,4 @@ Caddy then requests a certificate through Tailscale at the first visit, which ta
 - [Caddy documentation](https://caddyserver.com/docs/)
 - [Caddy Docker image](https://github.com/caddyserver/caddy-docker)
 - [Caddy certificates on Tailscale](https://tailscale.com/kb/1190/caddy-certificates)
+- [Caddy source code](https://github.com/caddyserver/caddy)

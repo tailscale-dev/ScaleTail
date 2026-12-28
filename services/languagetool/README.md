@@ -61,3 +61,4 @@ LanguageTool can use large n-gram data sets to find errors with words that are o
 
 - [LanguageTool HTTP API](https://dev.languagetool.org/http-server)
 - [erikvl87/languagetool image](https://github.com/Erikvl87/docker-languagetool)
+- [LanguageTool source code](https://github.com/languagetool-org/languagetool)

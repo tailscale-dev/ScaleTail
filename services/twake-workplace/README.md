@@ -34,6 +34,7 @@ Remove any old devices called `twakeworkplace`, `twakeworkplace-home`, `twakewor
 - **Port 8080 on the Tailnet.** `cozy-stack` listens on all addresses of the `tailscale` container, so the sibling devices can reach it. The port is also reachable at the Tailscale IP address of the device when your Tailnet policy allows it, but `cozy-stack` needs a valid instance name in the `Host` header to answer.
 - **No mail server.** The configuration has no mail relay, and the embedded Postfix is off. Twake Workplace cannot send e-mail, for example for sharing invitations and password resets.
 - **Health check.** `cozy-stack` calls its own `/status` endpoint with `curl`. CouchDB calls its `/_up` endpoint with `curl`. Neither image defines a check.
+- **Open files.** The `couchdb` container can have up to 65536 files open at the same time, as in the upstream Compose file.
 
 ## First run
 
