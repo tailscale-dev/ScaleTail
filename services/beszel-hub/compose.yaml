@@ -57,9 +57,6 @@ services:
     image: ${IMAGE_URL} # Image to be used
     network_mode: service:tailscale # Sidecar configuration to route the service through Tailscale
     container_name: app-${SERVICE} # Name for local container management
-    environment:
-      - PUID=1000
-      - PGID=1000
     volumes:
       - ./${SERVICE}-data/beszel_data:/beszel_data  # Work directory for Beszel Hub - you may need to change the path
     depends_on:

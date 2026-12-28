@@ -85,8 +85,6 @@ services:
     network_mode: service:tailscale
     container_name: app-${SERVICE}
     environment:
-      - PUID=1000
-      - PGID=1000
       - TZ=${TZ}
       - WEBAPP_URL=${WEBAPP_URL}
       - NEXTAUTH_URL=${NEXTAUTH_URL}

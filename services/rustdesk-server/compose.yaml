@@ -48,8 +48,6 @@ services:
     volumes:
       -  ./${SERVICE}-data/hbbs:/root
     environment:
-      - PUID=1000
-      - PGID=1000
       - ALWAYS_USE_RELAY=${ALWAYS_USE_RELAY}
     depends_on:
       tailscale:
@@ -66,9 +64,6 @@ services:
     command: hbbr
     volumes:
       -  ./${SERVICE}-data/hbbr:/root
-    environment:
-      - PUID=1000
-      - PGID=1000
     network_mode: service:tailscale # Sidecar configuration to route the service through Tailscale
     # Healthcheck: none possible. The image contains only the hbbs and hbbr binaries, with no shell, HTTP client, or health command.
     restart: always
