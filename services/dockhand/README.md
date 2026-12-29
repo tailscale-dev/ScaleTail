@@ -20,6 +20,7 @@ Nothing beyond the [Quick Start](../../README.md#quickstart).
 ## Deviations from the standard setup
 
 - **Docker socket.** Dockhand mounts `/var/run/docker.sock` with write access, which it needs to manage Docker. Everyone who can reach Dockhand has full control over the Docker host.
+- **Fixed data folder.** The data folder is always `./dockhand-data`. It does not follow `SERVICE`.
 
 ## First run
 

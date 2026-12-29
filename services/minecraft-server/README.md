@@ -50,3 +50,4 @@ This stack moved from `services/minecraft` to `services/minecraft-server`, and t
 
 - [itzg/minecraft-server documentation](https://docker-minecraft-server.readthedocs.io)
 - [itzg/minecraft-server on Docker Hub](https://hub.docker.com/r/itzg/minecraft-server)
+- [itzg/minecraft-server source code](https://github.com/itzg/docker-minecraft-server)

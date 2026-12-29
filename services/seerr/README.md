@@ -25,6 +25,7 @@ sudo chown -R 1000:1000 seerr-data
 ## Deviations from the standard setup
 
 - **Log level.** `compose.yaml` sets `LOG_LEVEL=debug`.
+- **Init process.** `init: true` runs a small init process as the first process of the container. It passes on signals, and cleans up ended processes.
 
 ## First run
 

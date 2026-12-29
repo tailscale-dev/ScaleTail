@@ -23,7 +23,7 @@ Set these values in `.env`. Compose stops with an error if one of them is empty.
 
 ## Deviations from the standard setup
 
-- **Extra container.** The stack runs `database` (PostgreSQL). It uses the default Compose network, and Umami reaches it by its service name through Docker's DNS. Keep `TS_ACCEPT_DNS` disabled, because MagicDNS cannot resolve this name.
+- **Extra container.** The stack runs `database` (PostgreSQL), and its container is `db-umami`. It uses the default Compose network, and Umami reaches it by its service name through Docker's DNS. Keep `TS_ACCEPT_DNS` disabled, because MagicDNS cannot resolve this name.
 - **Two Serve configurations.** `compose.yaml` defines `ts-serve-private` and `ts-serve-public`. `SERVE_CONFIG` in `.env` selects one of them. The default is `private`, which matches the standard setup.
 - **Funnel in public mode.** With `SERVE_CONFIG=public`, Tailscale Funnel publishes `/script.js` and `/api/send` on port 443 to the public internet. The web interface moves to `https://umami.<tailnet>.ts.net:8443` and stays Tailnet-only.
 

@@ -37,3 +37,4 @@ Earlier versions of this stack had sample values for `DB_PASSWORD` and `MARIADB_
 
 - [XWiki documentation](https://www.xwiki.org/xwiki/bin/view/Documentation/)
 - [XWiki Docker image](https://github.com/xwiki/xwiki-docker)
+- [XWiki source code](https://github.com/xwiki/xwiki-platform)

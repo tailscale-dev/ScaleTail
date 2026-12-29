@@ -40,3 +40,4 @@ This stack moved from `services/tailscale-app-connector-node` to `services/tails
 
 - [Tailscale app connector setup](https://tailscale.com/docs/features/app-connectors/how-to/setup)
 - [Tailscale in Docker](https://tailscale.com/kb/1282/docker)
+- [Tailscale source code](https://github.com/tailscale/tailscale)
