@@ -18,7 +18,7 @@ This stack runs FreshRSS with a Tailscale sidecar, as described in [the standard
 
 Set these values in `.env` before the first start. FreshRSS uses them only while its data folder is empty.
 
-- **`TAILNET_NAME`.** Your Tailnet name with `.ts.net`. `compose.yaml` builds the base address of FreshRSS as `https://<SERVICE>.<TAILNET_NAME>`.
+- **`TAILNET_NAME`.** Your Tailnet name, the part between the service name and `.ts.net`, for example `tail1234`. `compose.yaml` builds the base address of FreshRSS, `https://<SERVICE>.<TAILNET_NAME>.ts.net`, from it. Compose stops with an error if it is empty.
 - **`ADMIN_USERNAME`, `ADMIN_PASSWORD`, and `ADMIN_EMAIL`.** The administrator account. The email address is optional.
 - **`ADMIN_API_PASSWORD`.** The password for clients that use the API. Compose stops with an error if `ADMIN_PASSWORD` or `ADMIN_API_PASSWORD` is empty.
 
@@ -40,6 +40,14 @@ Open the web interface and log in with the administrator account from `.env`. Ch
 - **Change the base address.** FreshRSS shows the base address read-only under **Configuration** > **System**. To change it after the first start, run `docker compose exec application ./cli/reconfigure.php --base-url https://freshrss.<tailnet>.ts.net`.
 - **Local network access.** The `ports` block stays commented out. If you enable it, the stack publishes plain HTTP on port `80` of the Docker host, which is often in use.
 - **MagicDNS.** `TS_ACCEPT_DNS=true` is only needed if FreshRSS itself must resolve MagicDNS names, such as an external database. The default SQLite setup does not need it.
+
+## Upgrading
+
+### Tailnet name in `.env`
+
+`TAILNET_NAME` is now your Tailnet name without `.ts.net`, as in the other stacks. If your `.env` has `TAILNET_NAME=tail1234.ts.net`, change it to `TAILNET_NAME=tail1234`. Compose does not warn you about the old form. It does stop with an error while the value is empty, which earlier versions accepted.
+
+The base address of an existing installation does not change, because FreshRSS uses this value only at the first start. With the old form, a new installation gets a base address that ends in `.ts.net.ts.net`.
 
 ## Links
 
