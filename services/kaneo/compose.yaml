@@ -7,14 +7,13 @@ configs:
     content: |
       {"TCP":{"443":{"HTTPS":true}},
       "Web":{"$${TS_CERT_DOMAIN}:443":
-          {"Handlers":{
-            "/":{"Proxy":"http://localhost:${SERVICEPORT}"}
-          }}},
+          {"Handlers":{"/":
+          {"Proxy":"http://127.0.0.1:5173"}}}},
       "AllowFunnel":{"$${TS_CERT_DOMAIN}:443":false}}
 
 services:
 # Make sure you have updated/checked the .env file with the correct variables.
-# Every variable used in this file must be defined there.
+# Every variable used in this file must be defined there, unless it has a default such as ${VAR:-value}.
   # Tailscale Sidecar Configuration
   tailscale:
     image: tailscale/tailscale:stable # Image to be used
@@ -41,7 +40,7 @@ services:
     cap_add:
       - net_admin # Tailscale requirement
     #ports:
-    #  - 0.0.0.0:${SERVICEPORT}:${SERVICEPORT} # Binding the service port to the local network - may be removed if only exposure to your Tailnet is required
+    #  - 0.0.0.0:${SERVICEPORT}:5173 # Binding the host port to the port of Kaneo - may be removed if only exposure to your Tailnet is required
     # If any DNS issues arise, use your preferred DNS provider by uncommenting the config below
     #dns:
     #  - ${DNS_SERVER}
@@ -50,7 +49,7 @@ services:
       interval: 1m # How often to perform the check
       timeout: 10s # Time to wait for the check to succeed
       retries: 3 # Number of retries before marking as unhealthy
-      start_period: 10s # Time to wait before starting health checks
+      start_period: 60s # Time to wait before failed checks count. Until then, Docker checks every 5 seconds
     restart: always
 
   # Database
@@ -85,8 +84,9 @@ services:
       - .env
     environment:
       TS_AUTHKEY: "" # Empty: env_file loads all of .env, but only the tailscale container needs the auth key
+      KANEO_CLIENT_URL: "https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net" # Address of the web interface; Kaneo derives the address of its API from it
       AUTH_SECRET: ${AUTH_SECRET:?Set AUTH_SECRET in .env}
-      DATABASE_URL: "postgresql://${DB_USERNAME}:${DB_PASSWORD:?Set DB_PASSWORD in .env}@localhost:${SERVICEPORT_DATABASE}/${DB_DATABASE_NAME}"
+      DATABASE_URL: "postgresql://${DB_USERNAME}:${DB_PASSWORD:?Set DB_PASSWORD in .env}@localhost:5432/${DB_DATABASE_NAME}"
     depends_on:
       tailscale:
         condition: service_healthy
