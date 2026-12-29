@@ -60,7 +60,8 @@ services:
       DATABASE_PATH: "/data/artist-tracker.db"
       MUSICBRAINZ_CONTACT: "${MUSICBRAINZ_CONTACT:?Set MUSICBRAINZ_CONTACT in .env}"
       POLL_INTERVAL: "${POLL_INTERVAL:-6h}"
-      TRUST_PROXY: "${TRUST_PROXY:-false}"
+      TRUST_PROXY: "true"
+      TRUSTED_PROXY_CIDRS: "127.0.0.1/32" # Tailscale Serve connects from the loopback address and sends the client address in X-Forwarded-For
       SETUP_TOKEN_FILE: /run/secrets/setup_token
       APP_ENCRYPTION_KEY_FILE: /run/secrets/encryption_key
       SESSION_SECRET_FILE: /run/secrets/session_secret

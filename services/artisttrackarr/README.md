@@ -32,6 +32,7 @@ This stack runs ArtistTrackarr with a Tailscale sidecar, as described in [the st
 
 - **Secrets as files.** The stack passes `SETUP_TOKEN`, `APP_ENCRYPTION_KEY`, and `SESSION_SECRET` to the container as Docker secrets, not as environment variables.
 - **Public address.** `PUBLIC_URL` is built from `SERVICE` and `TAILNET_NAME`, so keep both in line with the name of the Tailnet device. ArtistTrackarr uses it in invitation and password reset links. Its login cookies work only over HTTPS, so the optional `ports` block does not give a working sign-in from your local network.
+- **Trusted proxy.** `TRUST_PROXY=true` and `TRUSTED_PROXY_CIDRS=127.0.0.1/32` make ArtistTrackarr read the client address that Tailscale Serve sends. Without them, every request comes from `127.0.0.1`, so five wrong passwords for an email address, from any device, block its sign-in on all devices for 15 minutes.
 - **Reduced privileges.** The `application` container drops all capabilities and sets `no-new-privileges`.
 
 ## First run
@@ -42,7 +43,6 @@ Open `https://artisttrackarr.<tailnet>.ts.net/setup`, enter the value of `SETUP_
 
 - **Polling interval.** `POLL_INTERVAL` in `.env` sets how often ArtistTrackarr checks for releases. The default is `6h`, and the application rejects values below one hour.
 - **Spotify.** To use Spotify as an additional source, set `SPOTIFY_CLIENT_ID`, `SPOTIFY_CLIENT_SECRET`, and a two-letter `SPOTIFY_MARKET`, such as `NL`, in `.env`. You create the client in the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard).
-- **Client addresses.** Tailscale Serve is the reverse proxy of this stack. Set `TRUST_PROXY=true` in `.env` only if ArtistTrackarr should trust the client addresses that the proxy forwards.
 - **Backups.** Stop the stack before you back up `./artisttrackarr-data`, so that the copy of the database is consistent.
 
 ## Upgrading
