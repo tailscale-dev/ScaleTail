@@ -45,7 +45,7 @@ services:
     container_name: app-${SERVICE} # Name for local container management
     environment:
       PORT: 45876
-      KEY: "ssh-ed25519 <ADD-YOUR-beszel-agent-KEY-HERE>"
+      KEY: ${HUB_PUBLIC_KEY:?Set HUB_PUBLIC_KEY in .env} # Public key of the hub that may connect to this agent
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock:ro # The :ro flag does not limit Docker API access: the service can control Docker on the host
     depends_on:
