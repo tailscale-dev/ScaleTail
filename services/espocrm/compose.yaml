@@ -81,7 +81,7 @@ services:
       - ESPOCRM_DATABASE_PASSWORD=${ESPOCRM_DATABASE_PASSWORD:?Set ESPOCRM_DATABASE_PASSWORD in .env}
       - ESPOCRM_ADMIN_USERNAME=${ESPOCRM_ADMIN_USERNAME}
       - ESPOCRM_ADMIN_PASSWORD=${ESPOCRM_ADMIN_PASSWORD:?Set ESPOCRM_ADMIN_PASSWORD in .env}
-      - ESPOCRM_SITE_URL=${ESPOCRM_SITE_URL}
+      - ESPOCRM_SITE_URL=https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net # Only used at the first start
       - ESPOCRM_DEFAULT_CURRENCY=${ESPOCRM_DEFAULT_CURRENCY}
       - TZ=${TZ}
     volumes: # EspoCRM 10 and later only need these directories mounted, not all of /var/www/html.

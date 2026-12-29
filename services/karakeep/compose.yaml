@@ -62,6 +62,7 @@ services:
     environment:
       TS_AUTHKEY: "" # Empty: env_file loads all of .env, but only the tailscale container needs the auth key
       MEILI_ADDR: http://meilisearch:7700
+      NEXTAUTH_URL: https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net
       NEXTAUTH_SECRET: ${NEXTAUTH_SECRET:?Set NEXTAUTH_SECRET in .env}
       MEILI_MASTER_KEY: ${MEILI_MASTER_KEY:?Set MEILI_MASTER_KEY in .env}
       BROWSER_WEB_URL: http://chrome:9222
@@ -101,7 +102,7 @@ services:
       - --window-size=1440,900
 
   meilisearch:
-    image: getmeili/meilisearch:v1.55.0
+    image: getmeili/meilisearch:v1.55.0 # Version of the upstream Compose file. Another version cannot read the existing search index
     healthcheck:
       test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://127.0.0.1:7700/health"] # Check if Meilisearch is responding
       interval: 1m # How often to perform the check

@@ -67,7 +67,7 @@ services:
       PUID: 1000
       PGID: 1000
       TZ: ${TZ}
-      BASE_URL: https://mealie.yourdomain.ts.net # Alter to your domain
+      BASE_URL: https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net
     volumes:
       - ./${SERVICE}-data:/app/data/
     depends_on:
