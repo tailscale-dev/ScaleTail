@@ -54,7 +54,7 @@ services:
     network_mode: service:tailscale # Sidecar configuration to route the service through Tailscale
     container_name: app-${SERVICE} # Name for local container management
     # The address the Plex apps on your Tailnet get from plex.tv for this server.
-    command: --announce-url https://${SERVICE}.${TAILNET_DOMAIN:?Set TAILNET_DOMAIN in .env}:443
+    command: --announce-url https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net:443
     environment: # Variables are declared in .env file.
       - TZ=${TZ}
       - REX_CLAIM=${REX_CLAIM}

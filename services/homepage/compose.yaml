@@ -58,7 +58,7 @@ services:
     network_mode: service:tailscale # Sidecar configuration to route the service through Tailscale
     container_name: app-${SERVICE} # Name for local container management
     environment:
-      - HOMEPAGE_ALLOWED_HOSTS=homepage.${TAILNET_NAME}.ts.net
+      - HOMEPAGE_ALLOWED_HOSTS=${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net
       - TZ=${TZ}
     volumes:
       - ./${SERVICE}-data/config:/app/config
