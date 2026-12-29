@@ -32,7 +32,7 @@ services:
       interval: 1m # How often to perform the check
       timeout: 10s # Time to wait for the check to succeed
       retries: 3 # Number of retries before marking as unhealthy
-      start_period: 10s # Time to wait before starting health checks
+      start_period: 60s # Time to wait before failed checks count. Until then, Docker checks every 5 seconds
     restart: always
 
   # Application
@@ -55,5 +55,6 @@ services:
       tailscale:
         condition: service_healthy
         restart: true # Restart this service when Compose restarts the sidecar, whose network it uses
+    stop_grace_period: 90s # The image tells the server to save the world and stop, which can take longer than the default of 10s
     # Healthcheck: defined by the image (ss checks the game UDP port), so this file does not override it.
     restart: always
