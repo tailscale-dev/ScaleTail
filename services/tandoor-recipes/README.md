@@ -18,16 +18,17 @@ This stack runs Tandoor Recipes with a Tailscale sidecar, as described in [the s
 
 ## Before you start
 
-Set these values in `.env`:
+Set these values in `.env`. Compose stops with an error if one of them is empty:
 
-- **`SECRET_KEY`.** A long random value. Generate one with `openssl rand -hex 32`. Compose stops with an error if it is empty.
-- **`POSTGRES_PASSWORD`.** A random password of letters and digits. Compose stops with an error if it is empty.
-- **`ALLOWED_HOSTS`.** The name of the device on your Tailnet, `tandoor-recipes.<tailnet>.ts.net`. Tandoor answers requests for other host names with error `400`.
+- **`SECRET_KEY`.** A long random value. Generate one with `openssl rand -hex 32`.
+- **`POSTGRES_PASSWORD`.** A random password of letters and digits.
+- **`TAILNET_NAME`.** Your Tailnet name, the part between the service name and `.ts.net`, for example `tail1234`. `compose.yaml` builds the allowed host name `<SERVICE>.<TAILNET_NAME>.ts.net` from it.
 
 ## Deviations from the standard setup
 
 - **Extra container.** The stack runs a `database` container with PostgreSQL. It uses the network of the `tailscale` container as well, so Tandoor reaches it at `127.0.0.1`. PostgreSQL listens only on the loopback address of the device, so other devices on your Tailnet cannot reach it.
-- **Service port.** `TANDOOR_PORT` makes Tandoor listen on the port from `SERVICEPORT`, which is `9001`.
+- **Service port.** `TANDOOR_PORT` in `compose.yaml` makes Tandoor listen on port `9001` instead of port `80`.
+- **Allowed host name.** `ALLOWED_HOSTS` is built from `SERVICE` and `TAILNET_NAME`, so keep both in line with the name of the Tailnet device. Tandoor answers requests for other host names with error `400`, so the optional `ports` block does not work until you add the address of the Docker host, as described in [Upgrading](#allowed-host-name).
 - **The container reads the whole `.env` file.** The `application` container loads `.env` through `env_file`. Every variable in that file is therefore present in its environment, except `TS_AUTHKEY`. `compose.yaml` sets it to an empty value for it, because only the `tailscale` container uses the auth key.
 
 ## First run
@@ -35,6 +36,17 @@ Set these values in `.env`:
 The first start can take a few minutes, because Tandoor prepares its database. Then open the web interface. Tandoor sends you to the setup page, where you create the first account.
 
 ## Upgrading
+
+### Allowed host name
+
+`compose.yaml` now builds `ALLOWED_HOSTS` from `SERVICE` and the new variable `TAILNET_NAME`, and ignores an `ALLOWED_HOSTS` in `.env`. Compose stops with an error until you set `TAILNET_NAME`. Use the Tailnet name from your current `ALLOWED_HOSTS`. If you use another host name, or more than one, set the whole list in a [`compose.override.yaml`](../../documentation/manage-stacks.md#keep-your-changes-in-an-override-file):
+
+```yaml
+services:
+  application:
+    environment:
+      - ALLOWED_HOSTS=tandoor-recipes.<tailnet>.ts.net,recipes.example.com
+```
 
 ### New folder name
 

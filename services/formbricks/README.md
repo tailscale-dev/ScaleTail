@@ -21,8 +21,7 @@ This stack runs Formbricks with a Tailscale sidecar, as described in [the standa
 
 Set these values in `.env`:
 
-- **`TS_URL`.** The name of the device on your Tailnet, `formbricks.<tailnet>.ts.net`.
-- **`WEBAPP_URL`.** The address that you use to open Formbricks. The sample value is `http://${TS_URL}:3000`, which is the direct port on the Tailnet. To use the HTTPS address of Tailscale Serve, change it to `https://${TS_URL}`. `NEXTAUTH_URL` and `PUBLIC_URL` follow this value.
+- **`TAILNET_NAME`.** Your Tailnet name, the part between the service name and `.ts.net`, for example `tail1234`. `compose.yaml` builds the address `https://<SERVICE>.<TAILNET_NAME>.ts.net` from it, as `WEBAPP_URL` and `NEXTAUTH_URL`. Compose stops with an error if it is empty.
 - **`POSTGRES_PASSWORD`.** The password of the database, with letters and digits only. `DATABASE_URL` in `.env` contains it. Compose stops with an error if it is empty.
 - **`NEXTAUTH_SECRET`, `ENCRYPTION_KEY`, and `CRON_SECRET`.** Three different random values. Generate each with `openssl rand -hex 32`. Compose stops with an error if one of them is empty.
 - **The `SMTP_*` and `MAIL_FROM` values.** The details of your mail server, if Formbricks should send email. The sample values do not work.
@@ -32,13 +31,39 @@ Set these values in `.env`:
 - **Service name.** The application service is called `formbricks`, not `application`.
 - **Extra containers.** The stack runs `postgres` and `redis` (Valkey). They use the default Compose network, and Formbricks reaches them by their service name through Docker's DNS. Keep `TS_ACCEPT_DNS` disabled, because MagicDNS cannot resolve these names.
 - **Pinned version.** The stack pins Formbricks to `4.9.7`. Formbricks 5.0 and later also need the Cube, Hub, and SpiceDB services, which this stack does not include. See the [upstream Compose file](https://github.com/formbricks/formbricks/blob/main/docker/docker-compose.yml) before you upgrade.
+- **Public address.** `compose.yaml` builds `WEBAPP_URL` and `NEXTAUTH_URL` from `SERVICE` and `TAILNET_NAME`, so keep both in line with the name of the Tailnet device. Formbricks uses this address for the login, for survey links, and for the links in its emails.
+- **No separate address for surveys.** The stack does not set `PUBLIC_URL`. Upstream uses it for a second domain that shows only surveys. When `PUBLIC_URL` is the same as `WEBAPP_URL`, Formbricks answers `404` for the login and for all administration pages.
 - **Email verification and password reset are off.** `.env` sets `EMAIL_VERIFICATION_DISABLED="1"` and `PASSWORD_RESET_DISABLED="1"`, so Formbricks works without a mail server.
 
 ## First run
 
-The first start takes about three minutes, because Formbricks prepares its database. Then open the web interface at the address from `WEBAPP_URL` and create the first account, which becomes the owner of the organisation.
+The first start takes about three minutes, because Formbricks prepares its database. Then open the web interface and create the first account, which becomes the owner of the organisation.
 
 ## Upgrading
+
+### Address in `.env`
+
+`compose.yaml` now builds `WEBAPP_URL` and `NEXTAUTH_URL` from `SERVICE` and the new variable `TAILNET_NAME`, and ignores `TS_URL`, `WEBAPP_URL`, `NEXTAUTH_URL`, and `PUBLIC_URL` in `.env`. Compose stops with an error until you set `TAILNET_NAME`. Use the Tailnet name from your current `TS_URL`.
+
+If you kept `WEBAPP_URL=http://${TS_URL}:3000`, the address changes from `http://<SERVICE>.<TAILNET_NAME>.ts.net:3000` to `https://<SERVICE>.<TAILNET_NAME>.ts.net`:
+
+- Everyone has to open the new address and log in again.
+- Formbricks creates new survey links with the new address. Change the `appUrl` of websites and apps that load surveys from the old address.
+- If you use a login provider, such as GitHub or Google, change the callback address there.
+
+If your current address is another one, such as a custom domain, keep it in a [`compose.override.yaml`](../../documentation/manage-stacks.md#keep-your-changes-in-an-override-file):
+
+```yaml
+services:
+  formbricks:
+    environment:
+      - WEBAPP_URL=https://formbricks.example.com
+      - NEXTAUTH_URL=https://formbricks.example.com
+```
+
+If you use a second domain for surveys, add `PUBLIC_URL` with that address to the same list.
+
+### Secrets in `.env`
 
 Earlier versions of this stack shipped sample values for `NEXTAUTH_SECRET`, `ENCRYPTION_KEY`, and `CRON_SECRET` in `.env`. They are now empty, and you must set them.
 

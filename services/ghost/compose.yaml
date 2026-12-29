@@ -13,7 +13,7 @@ configs:
 
 services:
 # Make sure you have updated/checked the .env file with the correct variables.
-# Every variable used in this file must be defined there.
+# Every variable used in this file must be defined there, unless it has a default such as ${VAR:-value}.
   # Tailscale Sidecar Configuration
   tailscale:
     image: tailscale/tailscale:stable # Image to be used
@@ -49,7 +49,7 @@ services:
       interval: 1m # How often to perform the check
       timeout: 10s # Time to wait for the check to succeed
       retries: 3 # Number of retries before marking as unhealthy
-      start_period: 10s # Time to wait before starting health checks
+      start_period: 60s # Time to wait before failed checks count. Until then, Docker checks every 5 seconds
     restart: always
 
   # Application
@@ -65,11 +65,21 @@ services:
       database__connection__password: ${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in .env}
       database__connection__database: ghost
 
-      # this url value is just an example, and is likely wrong for your environment!
-      url: ${GHOST_URL}
+      # Ghost builds its links and redirects from this address
+      url: https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net
 
       # contrary to the default mentioned in the linked documentation, this image defaults to NODE_ENV=production (so development mode needs to be explicitly specified if desired)
       #NODE_ENV: development
+
+      # Email delivery, such as the code for a login from a new device. Ghost cannot send email while SMTP_HOST is empty.
+      mail__transport: SMTP
+      mail__options__host: ${SMTP_HOST:-}
+      mail__options__port: ${SMTP_PORT:-587}
+      mail__options__secure: ${SMTP_SECURE:-false}
+      mail__options__auth__user: ${SMTP_USERNAME:-}
+      mail__options__auth__pass: ${SMTP_PASSWORD:-}
+      mail__from: ${SMTP_FROM_EMAIL:-}
+      security__staffDeviceVerification: ${STAFF_DEVICE_VERIFICATION:-true} # Ask for an emailed code when a user logs in from a new device
     volumes:
       - ./${SERVICE}-data/app/config:/config
       - ./${SERVICE}-data/ghost:/var/lib/ghost/content

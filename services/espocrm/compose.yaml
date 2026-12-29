@@ -11,6 +11,11 @@ configs:
           {"Proxy":"http://127.0.0.1:80"}}}},
       "AllowFunnel":{"$${TS_CERT_DOMAIN}:443":false}}
 
+  # Replaces the ports.conf of the image, which also has port 443. Tailscale Serve already listens there.
+  apache-ports:
+    content: |
+      Listen 80
+
 services:
 # Make sure you have updated/checked the .env file with the correct variables.
 # Every variable used in this file must be defined there.
@@ -49,7 +54,7 @@ services:
       interval: 1m # How often to perform the check
       timeout: 10s # Time to wait for the check to succeed
       retries: 3 # Number of retries before marking as unhealthy
-      start_period: 10s # Time to wait before starting health checks
+      start_period: 60s # Time to wait before failed checks count. Until then, Docker checks every 5 seconds
     restart: always
 
   # Application
@@ -81,9 +86,12 @@ services:
       - ESPOCRM_DATABASE_PASSWORD=${ESPOCRM_DATABASE_PASSWORD:?Set ESPOCRM_DATABASE_PASSWORD in .env}
       - ESPOCRM_ADMIN_USERNAME=${ESPOCRM_ADMIN_USERNAME}
       - ESPOCRM_ADMIN_PASSWORD=${ESPOCRM_ADMIN_PASSWORD:?Set ESPOCRM_ADMIN_PASSWORD in .env}
-      - ESPOCRM_SITE_URL=${ESPOCRM_SITE_URL}
+      - ESPOCRM_SITE_URL=https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net # Only used at the first start
       - ESPOCRM_DEFAULT_CURRENCY=${ESPOCRM_DEFAULT_CURRENCY}
       - TZ=${TZ}
+    configs:
+      - source: apache-ports
+        target: /etc/apache2/ports.conf
     volumes: # EspoCRM 10 and later only need these directories mounted, not all of /var/www/html.
       - ./${SERVICE}-data/data:/var/www/html/data
       - ./${SERVICE}-data/custom:/var/www/html/custom
