@@ -40,7 +40,7 @@ services:
     cap_add:
       - net_admin # Tailscale requirement
     #ports:
-    #  - 0.0.0.0:${SERVICEPORT}:${SERVICEPORT} # Binding the service port to the local network - may be removed if only exposure to your Tailnet is required
+    #  - 0.0.0.0:${SERVICEPORT}:7745 # Binding the host port to the port of the service - may be removed if only exposure to your Tailnet is required
     # If any DNS issues arise, use your preferred DNS provider by uncommenting the config below
     #dns:
     #  - ${DNS_SERVER}
@@ -59,8 +59,6 @@ services:
     container_name: app-${SERVICE} # Name for local container management
     user: "65532:65532"
     environment:
-      - PUID=1000
-      - PGID=1000
       - HBOX_AUTH_API_KEY_PEPPER=${HBOX_AUTH_API_KEY_PEPPER:?Set HBOX_AUTH_API_KEY_PEPPER in .env}
     volumes:
       - ./${SERVICE}-data:/data

@@ -24,6 +24,8 @@ This stack runs copyparty with a Tailscale sidecar, as described in [the standar
 - **Configuration in `compose.yaml`.** The `copyparty-config` block is the copyparty configuration file. It defines the account and gives it read and write access to the shared folder. Compose writes it to `./config/copyparty.conf` when it creates the container. That file holds the password as plain text, and every user of the Docker host can read it.
 - **Fixed user.** The `application` container runs as user and group `1000` through the `user` setting.
 - **Shared configuration folder.** copyparty mounts `./config`, the folder that also holds the Tailscale configuration files.
+- **Memory allocator.** `LD_PRELOAD` in `compose.yaml` names a library that does not exist, so it has no effect. Replace `NOPE` with `2` to make copyparty faster, at the cost of more memory.
+- **Time to stop.** The container gets 15 seconds to stop instead of 10, so that copyparty can finish the thumbnails that it is making.
 
 ## First run
 

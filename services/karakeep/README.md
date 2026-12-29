@@ -31,6 +31,7 @@ Set these values in `.env`:
 - **Init process.** `init: true` runs a small init process in the `chrome` container, which cleans up finished browser processes.
 - **Images are set in `compose.yaml`.** The stack does not use `IMAGE_URL`. `KARAKEEP_VERSION` in `.env` selects the version of the Karakeep image.
 - **The containers read the whole `.env` file.** The `web` and `meilisearch` containers load `.env` through `env_file`. Every variable in that file is therefore present in their environment, except `TS_AUTHKEY`. `compose.yaml` sets it to an empty value for them, because only the `tailscale` container uses the auth key.
+- **Init process.** `init: true` runs a small init process as the first process of the `chrome` container, as in the upstream Compose file. It cleans up the processes that the browser starts.
 
 ## First run
 

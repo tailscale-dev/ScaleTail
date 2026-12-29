@@ -40,7 +40,7 @@ services:
     cap_add:
       - net_admin # Tailscale requirement
     #ports:
-    #  - 0.0.0.0:${SERVICEPORT}:${SERVICEPORT} # Binding the Kasm web port to the local network - may be removed if only exposure to your Tailnet is required
+    #  - 0.0.0.0:${SERVICEPORT}:4443 # Binding the Kasm web port to the local network - may be removed if only exposure to your Tailnet is required
     #  - 0.0.0.0:3000:3000 # Binding the install wizard port to the local network - add it only while you install or upgrade
     # If any DNS issues arise, use your preferred DNS provider by uncommenting the config below
     #dns:

@@ -71,3 +71,4 @@ This stack moved from `services/hytale` to `services/hytale-server`, and the def
 ## Links
 
 - [Hytale server container documentation](https://deinfreu.github.io/hytale-server-container/installation/container_installation/)
+- [Hytale server container source code](https://github.com/deinfreu/hytale-server-container)
