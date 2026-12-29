@@ -65,7 +65,7 @@ services:
     restart: always
     environment:
       - NODE_ENV=production
-      - PUBLIC_URL=${PUBLIC_URL} # Optional: Set this to the public URL of your service if needed for correct URL generation in the app. For example, if you are exposing the service at https://example.com, set PUBLIC_URL=https://example.com.
+      - PUBLIC_URL=https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net # Address that you open in the browser
 
       # Optional: lock sessions to a known secret
       - SESSION_SECRET=${SESSION_SECRET:?Set SESSION_SECRET in .env}
