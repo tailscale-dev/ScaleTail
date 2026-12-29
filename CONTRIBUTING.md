@@ -107,8 +107,10 @@ to meet this minimum.
    Serve must proxy to. Keep runtime variables escaped, such as
    `$${TS_CERT_DOMAIN}`.
 
-   Keep the `ports` block commented for Tailnet-only access. Document any LAN
-   port you expose. When nothing in the stack uses Tailscale Serve, remove the
+   Keep the `ports` block commented for Tailnet-only access. Write the
+   application's internal port on the right, such as `${SERVICEPORT}:80`, so
+   that a user can choose another `SERVICEPORT`. Document any LAN port you
+   expose. When nothing in the stack uses Tailscale Serve, remove the
    Serve configuration: the `TS_SERVE_CONFIG` line, the `configs` entry of the
    `tailscale` service, and the top-level `configs` block.
 
