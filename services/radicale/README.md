@@ -62,3 +62,4 @@ Open the web interface and log in with a user from the user file. Create your ca
 
 - [Radicale documentation](https://radicale.org/v3.html)
 - [tomsquest/docker-radicale image](https://github.com/tomsquest/docker-radicale)
+- [Radicale source code](https://github.com/Kozea/Radicale)

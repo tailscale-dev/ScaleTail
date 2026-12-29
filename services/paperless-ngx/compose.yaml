@@ -49,7 +49,7 @@ services:
       interval: 1m # How often to perform the check
       timeout: 10s # Time to wait for the check to succeed
       retries: 3 # Number of retries before marking as unhealthy
-      start_period: 10s # Time to wait before starting health checks
+      start_period: 60s # Time to wait before failed checks count. Until then, Docker checks every 5 seconds
     restart: always
 
   application:
@@ -77,8 +77,6 @@ services:
       - ./${SERVICE}-data/export:/usr/src/paperless/export
       - ./${SERVICE}-data/consume:/usr/src/paperless/consume
     environment:
-      - PUID=1000
-      - PGID=1000
       - TZ=${TZ}
       - PAPERLESS_TIME_ZONE=${PAPERLESS_TIME_ZONE}
       - PAPERLESS_OCR_LANGUAGE=${PAPERLESS_OCR_LANGUAGE}
@@ -104,8 +102,6 @@ services:
     volumes:
       - ./${SERVICE}-data/pgdata:/var/lib/postgresql
     environment:
-      - PUID=1000
-      - PGID=1000
       - TZ=${TZ}
       - POSTGRES_DB=paperless
       - POSTGRES_USER=${POSTGRES_USER}
@@ -123,6 +119,4 @@ services:
     volumes:
       - ./${SERVICE}-data/redisdata:/data
     environment:
-      - PUID=1000
-      - PGID=1000
       - TZ=${TZ}

@@ -20,6 +20,7 @@ Nothing beyond the [Quick Start](../../README.md#quickstart).
 ## Deviations from the standard setup
 
 - **No application data.** Excalidraw keeps your drawings in the browser and stores nothing on the server. The `./excalidraw-data/app/config` volume from the template stays empty.
+- **Open input.** `stdin_open: true` keeps the standard input of the container open, as in the upstream Compose file.
 
 ## First run
 

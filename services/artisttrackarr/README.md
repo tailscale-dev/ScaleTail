@@ -22,15 +22,16 @@ This stack runs ArtistTrackarr with a Tailscale sidecar, as described in [the st
    sudo chown -R 10001:10001 ./artisttrackarr-data
    ```
 
-2. Set these values in `.env`:
+2. Set these values in `.env`. Compose stops with an error if one of them is empty:
 
    - **`SETUP_TOKEN`, `APP_ENCRYPTION_KEY`, and `SESSION_SECRET`.** Three different random values of at least 32 characters each. Generate each with `openssl rand -hex 32`.
    - **`MUSICBRAINZ_CONTACT`.** A real email address or project address. ArtistTrackarr sends it to MusicBrainz with each request.
-   - **`PUBLIC_URL`.** The address of the web interface, `https://artisttrackarr.<tailnet>.ts.net`.
+   - **`TAILNET_NAME`.** Your Tailnet name, the part between the service name and `.ts.net`, for example `tail1234`. `compose.yaml` builds the address `https://<SERVICE>.<TAILNET_NAME>.ts.net` from it, as `PUBLIC_URL`.
 
 ## Deviations from the standard setup
 
 - **Secrets as files.** The stack passes `SETUP_TOKEN`, `APP_ENCRYPTION_KEY`, and `SESSION_SECRET` to the container as Docker secrets, not as environment variables.
+- **Public address.** `PUBLIC_URL` is built from `SERVICE` and `TAILNET_NAME`, so keep both in line with the name of the Tailnet device. ArtistTrackarr uses it in invitation and password reset links. Its login cookies work only over HTTPS, so the optional `ports` block does not give a working sign-in from your local network.
 - **Reduced privileges.** The `application` container drops all capabilities and sets `no-new-privileges`.
 
 ## First run
@@ -46,13 +47,28 @@ Open `https://artisttrackarr.<tailnet>.ts.net/setup`, enter the value of `SETUP_
 
 ## Upgrading
 
+### Address and contact in `.env`
+
+`compose.yaml` now builds `PUBLIC_URL` from `SERVICE` and the new variable `TAILNET_NAME`, and ignores a `PUBLIC_URL` in `.env`. Compose stops with an error until you set `TAILNET_NAME`. If you use another address, such as a custom domain, keep it in a [`compose.override.yaml`](../../documentation/manage-stacks.md#keep-your-changes-in-an-override-file):
+
+```yaml
+services:
+  application:
+    environment:
+      PUBLIC_URL: https://artisttrackarr.example.com
+```
+
+If you kept the old default `http://localhost:8080` and sign in over plain HTTP through the `ports` block, use the Tailnet address from now on. With an HTTPS address in `PUBLIC_URL`, the login cookies work only over HTTPS.
+
+`MUSICBRAINZ_CONTACT` had the sample value `you@example.com`. It is now empty, and Compose stops with an error until you set it. If you kept the sample value, set your own address.
+
 ### New default `SERVICE`
 
 The default `SERVICE` changed from `artist-trackarr` to `artisttrackarr`, the name of this folder. To keep your device, its address, and your data, keep `SERVICE=artist-trackarr` in your `.env`. [Renamed stacks](../../documentation/renamed-stacks.md) lists all renamed stacks.
 
 ### Secrets in `.env`
 
-Earlier versions of this stack had sample values for `SETUP_TOKEN`, `APP_ENCRYPTION_KEY`, and `SESSION_SECRET` in `.env`. They are now empty, and ArtistTrackarr stops with `SETUP_TOKEN must be at least 32 characters` until you set them. If you already run the stack, keep the values that you use now. If you kept the sample value, set `APP_ENCRYPTION_KEY=replace-with-at-least-32-random-characters` again. A new key cannot decrypt the data that ArtistTrackarr stored with the old one.
+Earlier versions of this stack had sample values for `SETUP_TOKEN`, `APP_ENCRYPTION_KEY`, and `SESSION_SECRET` in `.env`. They are now empty, and Compose stops with an error until you set them. If you already run the stack, keep the values that you use now. If you kept the sample value, set `APP_ENCRYPTION_KEY=replace-with-at-least-32-random-characters` again. A new key cannot decrypt the data that ArtistTrackarr stored with the old one.
 
 ## Links
 

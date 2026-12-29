@@ -39,3 +39,4 @@ The default `SERVICE` changed from `exit-node` to `tailscale-exit-node`, the nam
 
 - [Tailscale exit nodes](https://tailscale.com/kb/1103/exit-nodes)
 - [Tailscale in Docker](https://tailscale.com/kb/1282/docker)
+- [Tailscale source code](https://github.com/tailscale/tailscale)

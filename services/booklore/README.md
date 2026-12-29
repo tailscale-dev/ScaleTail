@@ -31,6 +31,17 @@ This stack runs BookLore with a Tailscale sidecar, as described in [the standard
 
 Open the web interface and create the administrator account. Then create a library with `/books1` as its folder.
 
+## Upgrading
+
+Earlier versions of this stack used MariaDB 11.4. LinuxServer.io no longer updates its image for that version, so the stack now uses MariaDB 11.8. Your data stays in `./mariadb_config`, but MariaDB needs one extra command after the update:
+
+1. Run `docker compose down` and make a copy of the `./mariadb_config` folder. MariaDB cannot go back to an older version with the upgraded folder, so you need this copy if you want to return to 11.4.
+2. Start only the database with `docker compose up -d --wait mariadb`.
+3. Run `docker compose exec mariadb mariadb-upgrade -u root`.
+4. Start the rest of the stack with `docker compose up -d`.
+
+If you already started the whole stack on the new version, run only step 3. The log of the container does not remind you of this step.
+
 ## Links
 
 - [BookLore documentation and source code](https://github.com/booklore-app/booklore)

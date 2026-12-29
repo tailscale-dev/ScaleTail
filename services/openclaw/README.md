@@ -33,6 +33,7 @@ This stack runs OpenClaw with a Tailscale sidecar, as described in [the standard
 - **Hardening.** The application drops `NET_RAW` and `NET_ADMIN` and sets `no-new-privileges`, as upstream's `docker-compose.yml` does.
 - **No CLI container.** Upstream's compose file has a separate `openclaw-cli` container. Run the CLI in the application container instead, for example `docker exec app-openclaw node dist/index.js <command>`.
 - **Gateway port on the Tailnet.** The Gateway also listens on `18789` without HTTPS, reachable at the Tailscale IP address of the device, when your Tailnet policy allows it. It requires the token.
+- **Init process.** `init: true` runs a small init process as the first process of the container, as in the upstream Compose file. It cleans up the processes that OpenClaw starts.
 
 ## First run
 
