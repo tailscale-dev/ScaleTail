@@ -59,8 +59,6 @@ services:
     container_name: app-${SERVICE} # Name for local container management
     privileged: true
     environment:
-      - PUID=1000
-      - PGID=1000
       - TZ=${TZ}
     volumes:
       - ./${SERVICE}-data/config:/config
