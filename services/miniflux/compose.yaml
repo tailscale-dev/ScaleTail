@@ -63,7 +63,7 @@ services:
       - CREATE_ADMIN=1
       - ADMIN_USERNAME=${ADMIN_USERNAME}
       - ADMIN_PASSWORD=${ADMIN_PASSWORD:?Set ADMIN_PASSWORD in .env}
-      - BASE_URL=https://${SERVICE}.${TAILNET_NAME} # Change to your tailnet name
+      - BASE_URL=https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net
       - TZ=${TZ}
     depends_on:
       tailscale:

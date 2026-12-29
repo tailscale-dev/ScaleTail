@@ -62,7 +62,7 @@ services:
       - CRON_MIN=${CRON_MIN} # Crontab minute field for the built-in feed refresh; leave empty in .env to disable
       - TRUSTED_PROXY=127.0.0.1 # Tailscale Serve reaches FreshRSS over the shared loopback, so trust it for X-Forwarded-For
       # The two variables below are only read on the very first start (empty data volume).
-      - FRESHRSS_INSTALL=--api-enabled --base-url https://${SERVICE}.${TAILNET_NAME} --db-type sqlite --default-user ${ADMIN_USERNAME} --language en
+      - FRESHRSS_INSTALL=--api-enabled --base-url https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net --db-type sqlite --default-user ${ADMIN_USERNAME} --language en
       - FRESHRSS_USER=--api-password ${ADMIN_API_PASSWORD:?Set ADMIN_API_PASSWORD in .env} ${ADMIN_EMAIL:+--email ${ADMIN_EMAIL}} --language en --password ${ADMIN_PASSWORD:?Set ADMIN_PASSWORD in .env} --user ${ADMIN_USERNAME}
     volumes:
       - ./${SERVICE}-data/app/data:/var/www/FreshRSS/data # Configuration, SQLite database, feeds and articles
