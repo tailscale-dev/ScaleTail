@@ -26,8 +26,12 @@ services:
       - /dev/net/tun:/dev/net/tun # Network configuration for Tailscale to work
     cap_add:
       - net_admin # Tailscale requirement
+    # Only required for clients outside your Tailnet. Keep the port numbers, because the clients derive them from the port of the ID server
     #ports:
-    #  - 0.0.0.0:${SERVICEPORT}:${SERVICEPORT} # Binding the service port to the local network - may be removed if only exposure to your Tailnet is required
+    #  - 0.0.0.0:21115:21115/tcp # ID server: NAT type test
+    #  - 0.0.0.0:21116:21116/tcp # ID server: connections between clients
+    #  - 0.0.0.0:21116:21116/udp # ID server: registration of clients
+    #  - 0.0.0.0:21117:21117/tcp # Relay server
     # If any DNS issues arise, use your preferred DNS provider by uncommenting the config below
     #dns:
     #  - ${DNS_SERVER}
