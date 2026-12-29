@@ -9,7 +9,7 @@ configs:
 
 services:
 # Make sure you have updated/checked the .env file with the correct variables.
-# Every variable used in this file must be defined there.
+# Every variable used in this file must be defined there, unless it has a default such as ${VAR:-value}.
   # Tailscale Sidecar Configuration
   tailscale:
     image: tailscale/tailscale:stable # Image to be used
@@ -45,7 +45,7 @@ services:
       interval: 1m # How often to perform the check
       timeout: 10s # Time to wait for the check to succeed
       retries: 3 # Number of retries before marking as unhealthy
-      start_period: 10s # Time to wait before starting health checks
+      start_period: 60s # Time to wait before failed checks count. Until then, Docker checks every 5 seconds
     restart: always
 
   # Application
@@ -56,7 +56,7 @@ services:
     environment: # Variables are declared in .env file.
       TZ: ${TZ}
       LISTEN_ADDR: ":8080"
-      PUBLIC_URL: "${PUBLIC_URL:-http://localhost:8080}"
+      PUBLIC_URL: "https://${SERVICE}.${TAILNET_NAME:?Set TAILNET_NAME in .env}.ts.net" # Address of the web interface
       DATABASE_PATH: "/data/artist-tracker.db"
       MUSICBRAINZ_CONTACT: "${MUSICBRAINZ_CONTACT:?Set MUSICBRAINZ_CONTACT in .env}"
       POLL_INTERVAL: "${POLL_INTERVAL:-6h}"
@@ -89,10 +89,14 @@ services:
       start_period: 30s # Time to wait before starting health checks
     restart: always
 
+# Compose accepts an empty variable under "environment", so x-required stops it with an error until the value is set.
 secrets:
   setup_token:
     environment: SETUP_TOKEN
+    x-required: ${SETUP_TOKEN:?Set SETUP_TOKEN in .env}
   encryption_key:
     environment: APP_ENCRYPTION_KEY
+    x-required: ${APP_ENCRYPTION_KEY:?Set APP_ENCRYPTION_KEY in .env}
   session_secret:
     environment: SESSION_SECRET
+    x-required: ${SESSION_SECRET:?Set SESSION_SECRET in .env}

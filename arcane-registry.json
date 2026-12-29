@@ -1185,6 +1185,22 @@
       ]
     },
     {
+      "id": "may",
+      "name": "May",
+      "description": "Tracker for vehicle fuel, EV charging, expenses, and maintenance, with service reminders.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/may/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/may/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/may",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/may-vehicles.png",
+      "content_hash": "ac72eaa6738cd68c7ea0e98cdb118ef88bc00164e6bc3156739fa6d79cca8a06",
+      "tags": [
+        "tailscale",
+        "tools"
+      ]
+    },
+    {
       "id": "mealie",
       "name": "Mealie",
       "description": "Recipe manager and meal planner with shopping lists and imports from web addresses.",
