@@ -26,6 +26,7 @@ Set `FRIGATE_RTSP_PASSWORD` in `.env` to the password of your cameras, if you wa
 - **Privileged container.** The `application` container runs with `privileged: true`, so that Frigate can use the hardware of the Docker host for decoding and detection.
 - **Shared memory and cache.** The stack gives Frigate 512 MB of shared memory and a 1 GB temporary file system for its cache. Increase the shared memory when you add many cameras.
 - **Time zone.** The stack mounts `/etc/localtime` of the Docker host read-only, in addition to `TZ`.
+- **Time to stop.** The container gets 30 seconds to stop instead of 10, because Frigate runs several processes.
 
 ## First run
 

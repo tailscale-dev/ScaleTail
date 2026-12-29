@@ -37,6 +37,7 @@ Also set `TZ` to your own time zone, because it decides on which day SparkyFitne
 - **Client addresses.** `SPARKY_FITNESS_TRUSTED_PROXY_HOPS=2` counts Tailscale Serve and the web server, so the server sees the Tailscale IP address of each device and limits failed sign-ins per device.
 - **Database image.** Upstream pins PostgreSQL to `18.3-alpine`. This stack uses `18-alpine`, which also gets the later fixes for version 18.
 - **No Garmin container.** Upstream has an optional container for Garmin Connect, which its Compose file leaves disabled as work in progress. This stack does not include it.
+- **Time to stop.** The `server` container gets 20 seconds to stop instead of 10, because it takes up to 15 seconds to finish running work.
 
 ## First run
 
