@@ -17,7 +17,7 @@ This stack runs FossFLOW with a Tailscale sidecar, as described in [the standard
 
 ## Before you start
 
-Set `PUBLIC_URL` in `compose.yaml` to the address of the web interface, `https://fossflow.<tailnet>.ts.net`.
+Nothing beyond the [Quick Start](../../README.md#quickstart).
 
 ## Deviations from the standard setup
 

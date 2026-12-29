@@ -18,7 +18,7 @@ This stack runs Beszel Agent with a Tailscale sidecar, as described in [the stan
 The agent only starts with the public key of your hub.
 
 1. In the web interface of the hub, select **Add System** and copy the public key.
-2. In `compose.yaml`, replace the value of `KEY` with that key.
+2. Set `HUB_PUBLIC_KEY` in `.env` to that key. Compose stops with an error if it is empty.
 
 Without a valid key, the `application` container keeps restarting.
 
@@ -31,6 +31,10 @@ Without a valid key, the `application` container keeps restarting.
 ## First run
 
 In the **Add System** dialog of the hub, enter the Tailscale IP address of the `beszel-agent` device and port `45876`. Your Tailnet policy must allow the hub to reach the agent on that port.
+
+## Upgrading
+
+Earlier versions of this stack had the public key of the hub in `compose.yaml`. It is now `HUB_PUBLIC_KEY` in `.env`, and Compose stops with an error until you set it. Set it to the value of `KEY` in your current `compose.yaml`.
 
 ## Links
 
