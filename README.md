@@ -311,7 +311,7 @@ Is your app missing? [Request it](https://github.com/tailscale-dev/ScaleTail/iss
 ### Utilities
 
 <details>
-<summary><b>10 services</b>, such as Gotify, Homebox, and ntfy</summary>
+<summary><b>11 services</b>, such as Gotify, Homebox, and ntfy</summary>
 
 | Service            | Description                                                                                          | Link                               |
 | ------------------ | ---------------------------------------------------------------------------------------------------- | ---------------------------------- |
@@ -321,6 +321,7 @@ Is your app missing? [Request it](https://github.com/tailscale-dev/ScaleTail/iss
 | **Kasm Workspaces** | Platform that streams desktops and apps to your browser, each in a container.                        | [Details](services/kasm-workspaces) |
 | **LibreTranslate** | Machine translation service with a web interface and an API, running on your own server.             | [Details](services/libretranslate) |
 | **LubeLogger**     | Tracker for vehicle maintenance and fuel use.                                                        | [Details](services/lubelogger)     |
+| **May**            | Tracker for vehicle fuel, EV charging, expenses, and maintenance, with service reminders.            | [Details](services/may)            |
 | **Mini QR**        | Web app to create, style, and scan QR codes.                                                         | [Details](services/mini-qr)        |
 | **ntfy**           | Notification service that lets scripts and apps push messages to phones and browsers over HTTP.      | [Details](services/ntfy)           |
 | **Tracktor**       | Tracker for vehicle fuel use, maintenance, insurance, and documents, with renewal dates.             | [Details](services/tracktor)       |
