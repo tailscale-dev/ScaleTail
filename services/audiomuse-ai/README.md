@@ -10,7 +10,7 @@ This stack runs AudioMuse-AI with a Tailscale sidecar, as described in [the stan
 | ------------- | ------------------------------------------------------------------------------------------------------------------ |
 | Web interface | `https://audiomuse-ai.<tailnet>.ts.net`                                                                            |
 | Service port  | `8000`                                                                                                             |
-| Images        | `ghcr.io/neptunehub/audiomuse-ai:3.8.4`                                                                            |
+| Images        | `ghcr.io/neptunehub/audiomuse-ai:3.9.0`                                                                            |
 |               | `postgres:15-alpine`                                                                                               |
 | Data          | `./audiomuse-ai-data/db` (PostgreSQL database)                                                                     |
 |               | `./audiomuse-ai-data/app` and `./audiomuse-ai-data/worker` (temporary audio files, installed plugins, and backups) |
@@ -18,7 +18,7 @@ This stack runs AudioMuse-AI with a Tailscale sidecar, as described in [the stan
 ## Before you start
 
 - **A media server.** AudioMuse-AI reads your library from Navidrome, Jellyfin, Emby, Lyrion, or Plex. Set one up first.
-- **Hardware.** Upstream asks for a 4-core Intel CPU with AVX2 or an ARM CPU, 8 GB of RAM, and an SSD. On a virtual machine, pass the host CPU through, because the default virtual CPU lacks AVX2 and the application does not start. The amd64 image is about 7 GB.
+- **Hardware.** Upstream asks for a 4-core Intel CPU with AVX2 or an ARM CPU, 8 GB of RAM, and an SSD. On a virtual machine, pass the host CPU through, because the default virtual CPU lacks AVX2 and the application does not start. The amd64 image is about 6 GB.
 - **`POSTGRES_PASSWORD`.** Set the database password in `.env`. Compose stops with an error until you do. Generate one with `openssl rand -hex 32`. PostgreSQL applies it only when it first creates the database.
 
 ## Deviations from the standard setup
