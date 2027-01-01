@@ -38,7 +38,7 @@ jobs:
           fi
 
       - name: Lint Markdown
-        uses: rvben/rumdl@8c360f36fec04dc001084f05b52d739b6ff66764 # v0.3.6
+        uses: rvben/rumdl@fd5cb6dbca46cf91637c55567dbda6bfcdc20b06 # v0.4.4
         with:
           version: "0.3.6" # Keep in line with the pinned action above
           path: "."
