@@ -15,6 +15,14 @@ The application uses `network_mode: service:tailscale` and starts only after the
 
 The `tailscale` container uses the `tailscale/tailscale:stable` image, the tag that [Tailscale recommends for containers](https://tailscale.com/kb/1067/update#auto-updates-for-docker-containers). Tailscale moves `stable` to a new release when it starts the auto-updates for that release, which can be weeks after the release itself.
 
+Docker Compose labels each container with its project, which is the name of the service directory by default. To list the running containers of all your stacks, sorted by stack, run:
+
+```sh
+docker ps --format '{{.Label "com.docker.compose.project"}}  {{.Names}}  {{.Status}}' | sort
+```
+
+To see only the containers of one stack, run `docker compose ps` in its service directory.
+
 ## Tailnet access
 
 - **Web interface.** [Tailscale Serve](https://tailscale.com/kb/1312/serve) publishes the web interface at `https://<service>.<tailnet>.ts.net` and forwards it to the internal port of the application. `<service>` is the value of `SERVICE`, and `<tailnet>.ts.net` is your [Tailnet DNS name](https://tailscale.com/kb/1217/tailnet-name), for example `tail1234.ts.net`.
